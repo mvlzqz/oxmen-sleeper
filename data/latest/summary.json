@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T11:40:14+00:00",
+ "fetched_at": "2026-11-28T18:23:50+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -207,7 +207,6 @@
    },
    {
     "id": "2505",
-    "inj": "Questionable (Knee)",
     "name": "Darren Waller",
     "pos": "TE",
     "season": {
@@ -269,8 +268,7 @@
    }
   ],
   "lineup_flags": [
-   "WR Mike Evans is Questionable (Achilles)",
-   "TE Darren Waller is Questionable (Knee)"
+   "WR Mike Evans is Questionable (Achilles)"
   ],
   "owner": "mvlzqz",
   "owner_id": "1134465499829592064",
@@ -2717,22 +2715,41 @@
   {
    "bench": [
     {
-     "id": "12469",
-     "name": "Dylan Sampson",
-     "pos": "RB",
+     "id": "12483",
+     "name": "Jack Bech",
+     "pos": "WR",
      "season": {
-      "gp": 5.0,
-      "off_snp": 153.0,
-      "pts_ppr": 39.1,
+      "gp": 7.0,
+      "off_snp": 202.0,
+      "pts_ppr": 43.5,
       "rec": 16.0,
-      "rec_tgt": 22.0,
-      "rec_yd": 152.0,
-      "rush_att": 19.0,
-      "rush_yd": 79.0,
+      "rec_td": 2.0,
+      "rec_tgt": 24.0,
+      "rec_yd": 155.0,
       "snap_pct": 46,
-      "tm_off_snp": 332.0
+      "tm_off_snp": 443.0
      },
-     "team": "CLE"
+     "team": "LV"
+    },
+    {
+     "id": "12545",
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 688.0,
+      "pass_att": 385.0,
+      "pass_int": 8.0,
+      "pass_td": 16.0,
+      "pass_yd": 2395.0,
+      "pts_ppr": 177.9,
+      "rush_att": 43.0,
+      "rush_td": 2.0,
+      "rush_yd": 221.0,
+      "snap_pct": 100,
+      "tm_off_snp": 690.0
+     },
+     "team": "NO"
     },
     {
      "id": "13394",
@@ -2767,23 +2784,6 @@
       "tm_off_snp": 552.0
      },
      "team": "MIN"
-    },
-    {
-     "id": "7527",
-     "name": "Mac Jones",
-     "pos": "QB",
-     "season": {
-      "gp": 3.0,
-      "off_snp": 20.0,
-      "pass_att": 1.0,
-      "pass_yd": 5.0,
-      "pts_ppr": -0.4,
-      "rush_att": 8.0,
-      "rush_yd": -6.0,
-      "snap_pct": 3,
-      "tm_off_snp": 617.0
-     },
-     "team": "SF"
     }
    ],
    "ir": [
@@ -2818,25 +2818,22 @@
    ],
    "lineup": [
     {
-     "id": "12545",
-     "name": "Tyler Shough",
+     "id": "7527",
+     "name": "Mac Jones",
      "pos": "QB",
      "season": {
-      "gp": 10.0,
-      "off_snp": 688.0,
-      "pass_att": 385.0,
-      "pass_int": 8.0,
-      "pass_td": 16.0,
-      "pass_yd": 2395.0,
-      "pts_ppr": 177.9,
-      "rush_att": 43.0,
-      "rush_td": 2.0,
-      "rush_yd": 221.0,
-      "snap_pct": 100,
-      "tm_off_snp": 690.0
+      "gp": 3.0,
+      "off_snp": 20.0,
+      "pass_att": 1.0,
+      "pass_yd": 5.0,
+      "pts_ppr": -0.4,
+      "rush_att": 8.0,
+      "rush_yd": -6.0,
+      "snap_pct": 3,
+      "tm_off_snp": 617.0
      },
      "slot": "QB",
-     "team": "NO"
+     "team": "SF"
     },
     {
      "id": "7588",
@@ -2881,7 +2878,6 @@
     },
     {
      "id": "12526",
-     "inj": "Questionable (Foot)",
      "name": "Tetairoa McMillan",
      "pos": "WR",
      "season": {
@@ -2981,7 +2977,6 @@
     }
    ],
    "lineup_flags": [
-    "WR Tetairoa McMillan is Questionable (Foot)",
     "TE Colston Loveland is Out (Knee)"
    ],
    "owner": "pauliv8811",
@@ -2992,7 +2987,7 @@
     "10219",
     "11583",
     "11638",
-    "12469",
+    "12483",
     "12517",
     "12526",
     "12545",
@@ -3216,7 +3211,6 @@
     },
     {
      "id": "2505",
-     "inj": "Questionable (Knee)",
      "name": "Darren Waller",
      "pos": "TE",
      "season": {
@@ -3278,8 +3272,7 @@
     }
    ],
    "lineup_flags": [
-    "WR Mike Evans is Questionable (Achilles)",
-    "TE Darren Waller is Questionable (Knee)"
+    "WR Mike Evans is Questionable (Achilles)"
    ],
    "owner": "mvlzqz",
    "owner_id": "1134465499829592064",
