@@ -337,9 +337,6 @@
   "depth_chart_position": "SWR",
   "first_name": "Andrei",
   "full_name": "Andrei Iosivas",
-  "injury_body_part": "Thumb",
-  "injury_notes": "Surgery",
-  "injury_status": "Questionable",
   "last_name": "Iosivas",
   "last_week": null,
   "position": "WR",
@@ -1356,20 +1353,6 @@
   "team": "NYG",
   "years_exp": 3
  },
- "11311": {
-  "active": true,
-  "age": 27,
-  "first_name": "Jason",
-  "full_name": "Jason Brownlee",
-  "last_name": "Brownlee",
-  "last_week": null,
-  "position": "WR",
-  "search_rank": 336,
-  "season": null,
-  "status": "Active",
-  "team": "TEN",
-  "years_exp": 3
- },
  "11320": {
   "active": true,
   "age": 27,
@@ -1579,31 +1562,6 @@
   },
   "status": "Active",
   "team": "SEA",
-  "years_exp": 3
- },
- "11439": {
-  "active": true,
-  "age": 26,
-  "first_name": "Jaleel",
-  "full_name": "Jaleel McLaughlin",
-  "last_name": "McLaughlin",
-  "position": "RB",
-  "search_rank": 698,
-  "season": {
-   "gp": 8.0,
-   "off_snp": 69.0,
-   "pts_ppr": 18.6,
-   "rec": 4.0,
-   "rec_tgt": 6.0,
-   "rec_yd": 14.0,
-   "rush_att": 11.0,
-   "rush_td": 1.0,
-   "rush_yd": 72.0,
-   "snap_pct": 11,
-   "tm_off_snp": 603.0
-  },
-  "status": "Active",
-  "team": "CLE",
   "years_exp": 3
  },
  "11474": {
@@ -2563,6 +2521,8 @@
   "depth_chart_position": "TE",
   "first_name": "Theo",
   "full_name": "Theo Johnson",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Johnson",
   "last_week": {
    "gp": 1.0,
@@ -2730,6 +2690,8 @@
   "depth_chart_position": "SWR",
   "first_name": "Malik",
   "full_name": "Malik Washington",
+  "injury_body_part": "Knee",
+  "injury_status": "Questionable",
   "last_name": "Washington",
   "last_week": {
    "gp": 1.0,
@@ -3358,36 +3320,6 @@
   },
   "status": "Active",
   "team": "MIA",
-  "years_exp": 2
- },
- "11644": {
-  "active": true,
-  "age": 27,
-  "first_name": "Cody",
-  "full_name": "Cody Schrader",
-  "last_name": "Schrader",
-  "last_week": {
-   "gp": 1.0,
-   "off_snp": 2.0,
-   "pts_ppr": 0.3,
-   "rush_att": 1.0,
-   "rush_yd": 3.0,
-   "snap_pct": 3,
-   "tm_off_snp": 73.0
-  },
-  "position": "RB",
-  "search_rank": 665,
-  "season": {
-   "gp": 4.0,
-   "off_snp": 4.0,
-   "pts_ppr": 3.0,
-   "rush_att": 8.0,
-   "rush_yd": 30.0,
-   "snap_pct": 2,
-   "tm_off_snp": 210.0
-  },
-  "status": "Active",
-  "team": "DEN",
   "years_exp": 2
  },
  "11646": {
@@ -6945,6 +6877,8 @@
   "depth_chart_position": "QB",
   "first_name": "Max",
   "full_name": "Max Brosmer",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Brosmer",
   "position": "QB",
   "search_rank": 499,
@@ -7996,6 +7930,8 @@
   "depth_chart_position": "LWR",
   "first_name": "Elijah",
   "full_name": "Elijah Sarratt",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Sarratt",
   "position": "WR",
   "search_rank": 201,
@@ -8232,6 +8168,8 @@
   "depth_chart_position": "RB",
   "first_name": "CJ",
   "full_name": "CJ Donaldson",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Donaldson",
   "last_week": {
    "gp": 1.0,
@@ -8791,6 +8729,8 @@
   "depth_chart_position": "RB",
   "first_name": "Adam",
   "full_name": "Adam Randall",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Randall",
   "position": "RB",
   "search_rank": 412,
@@ -9829,6 +9769,8 @@
   "depth_chart_position": "TE",
   "first_name": "Justin",
   "full_name": "Justin Joly",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Joly",
   "position": "TE",
   "search_rank": 482,
@@ -10886,6 +10828,8 @@
   "depth_chart_position": "QB",
   "first_name": "Jack",
   "full_name": "Jack Strand",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Strand",
   "position": "QB",
   "search_rank": 688,
@@ -12370,6 +12314,8 @@
   "depth_chart_position": "QB",
   "first_name": "Carson",
   "full_name": "Carson Wentz",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Wentz",
   "last_week": {
    "gp": 1.0,
@@ -14583,29 +14529,6 @@
   "team": "DEN",
   "years_exp": 8
  },
- "5086": {
-  "active": true,
-  "age": 32,
-  "first_name": "Marquez",
-  "full_name": "Marquez Valdes-Scantling",
-  "last_name": "Valdes-Scantling",
-  "last_week": null,
-  "position": "WR",
-  "search_rank": 630,
-  "season": {
-   "gp": 3.0,
-   "off_snp": 79.0,
-   "pts_ppr": 4.2,
-   "rec": 2.0,
-   "rec_tgt": 5.0,
-   "rec_yd": 22.0,
-   "snap_pct": 38,
-   "tm_off_snp": 207.0
-  },
-  "status": "Active",
-  "team": "PIT",
-  "years_exp": 8
- },
  "5095": {
   "active": true,
   "age": 31,
@@ -15099,8 +15022,6 @@
   "depth_chart_position": "TE",
   "first_name": "Noah",
   "full_name": "Noah Fant",
-  "injury_body_part": "Calf",
-  "injury_status": "Questionable",
   "last_name": "Fant",
   "last_week": {
    "gp": 1.0,
@@ -15895,6 +15816,8 @@
   "depth_chart_position": "K",
   "first_name": "Matthew",
   "full_name": "Matthew Wright",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Wright",
   "position": "K",
   "search_rank": 500,
@@ -16202,28 +16125,6 @@
   "team": "NYG",
   "years_exp": 7
  },
- "6768": {
-  "active": true,
-  "age": 28,
-  "first_name": "Tua",
-  "full_name": "Tua Tagovailoa",
-  "last_name": "Tagovailoa",
-  "position": "QB",
-  "search_rank": 237,
-  "season": {
-   "gp": 1.0,
-   "off_snp": 3.0,
-   "pass_att": 3.0,
-   "pass_int": 1.0,
-   "pass_yd": 34.0,
-   "pts_ppr": 0.36,
-   "snap_pct": 1,
-   "tm_off_snp": 503.0
-  },
-  "status": "Active",
-  "team": "ATL",
-  "years_exp": 6
- },
  "6770": {
   "active": true,
   "age": 29,
@@ -16478,7 +16379,7 @@
   "first_name": "Tee",
   "full_name": "Tee Higgins",
   "injury_body_part": "Hamstring",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "last_name": "Higgins",
   "last_week": {
    "gp": 1.0,
@@ -17092,35 +16993,6 @@
   "team": "PIT",
   "years_exp": 6
  },
- "7039": {
-  "active": true,
-  "age": 28,
-  "first_name": "Cody",
-  "full_name": "Cody White",
-  "last_name": "White",
-  "last_week": {
-   "gp": 1.0,
-   "off_snp": 12.0,
-   "snap_pct": 17,
-   "tm_off_snp": 70.0
-  },
-  "position": "WR",
-  "search_rank": 529,
-  "season": {
-   "gp": 11.0,
-   "off_snp": 171.0,
-   "pts_ppr": 42.4,
-   "rec": 9.0,
-   "rec_td": 3.0,
-   "rec_tgt": 20.0,
-   "rec_yd": 134.0,
-   "snap_pct": 26,
-   "tm_off_snp": 658.0
-  },
-  "status": "Active",
-  "team": "LV",
-  "years_exp": 6
- },
  "7042": {
   "active": true,
   "age": 29,
@@ -17693,6 +17565,8 @@
   "depth_chart_position": "QB",
   "first_name": "Zach",
   "full_name": "Zach Wilson",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Wilson",
   "position": "QB",
   "search_rank": 684,
@@ -18934,6 +18808,8 @@
   "depth_chart_position": "QB",
   "first_name": "Shane",
   "full_name": "Shane Buechele",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Buechele",
   "last_week": null,
   "position": "QB",
@@ -20651,6 +20527,8 @@
   "depth_chart_position": "TE",
   "first_name": "Jelani",
   "full_name": "Jelani Woods",
+  "injury_body_part": "Coach's Decision",
+  "injury_status": "Out",
   "last_name": "Woods",
   "position": "TE",
   "search_rank": 243,
@@ -21122,8 +21000,6 @@
   "depth_chart_position": "TE",
   "first_name": "Drew",
   "full_name": "Drew Ogletree",
-  "injury_body_part": "Knee",
-  "injury_status": "Questionable",
   "last_name": "Ogletree",
   "last_week": {
    "gp": 1.0,

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T11:40:16+00:00",
+ "fetched_at": "2026-11-29T18:50:32+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -294,13 +294,13 @@
   "roster_id": 10,
   "taxi": [],
   "team_name": "Cockermouth Castle",
-  "waiver_position": 8
+  "waiver_position": 7
  },
  "opponent_this_week": {
-  "my_points": 19.0,
+  "my_points": 41.88,
   "owner": "coltierney",
   "roster_id": 1,
-  "their_points": 69.74
+  "their_points": 89.54
  },
  "rosters": [
   {
@@ -608,7 +608,7 @@
    "roster_id": 1,
    "taxi": [],
    "team_name": "Peacocks",
-   "waiver_position": 5
+   "waiver_position": 4
   },
   {
    "bench": [
@@ -953,6 +953,7 @@
     },
     {
      "id": "11610",
+     "inj": "Questionable (Knee)",
      "name": "Malik Washington",
      "pos": "WR",
      "season": {
@@ -1233,7 +1234,7 @@
    "roster_id": 3,
    "taxi": [],
    "team_name": "The NPC & Me",
-   "waiver_position": 11
+   "waiver_position": 10
   },
   {
    "bench": [
@@ -1551,28 +1552,27 @@
    "roster_id": 4,
    "taxi": [],
    "team_name": "Chug Jesus Heals All ⭐️⭐️",
-   "waiver_position": 13
+   "waiver_position": 12
   },
   {
    "bench": [
     {
-     "id": "11579",
-     "name": "Audric Estime",
+     "id": "12469",
+     "name": "Dylan Sampson",
      "pos": "RB",
      "season": {
-      "gp": 3.0,
-      "off_snp": 62.0,
-      "pts_ppr": 24.7,
-      "rec": 2.0,
-      "rec_tgt": 2.0,
-      "rec_yd": 10.0,
-      "rush_att": 31.0,
-      "rush_td": 2.0,
-      "rush_yd": 97.0,
-      "snap_pct": 21,
-      "tm_off_snp": 290.0
+      "gp": 5.0,
+      "off_snp": 153.0,
+      "pts_ppr": 39.1,
+      "rec": 16.0,
+      "rec_tgt": 22.0,
+      "rec_yd": 152.0,
+      "rush_att": 19.0,
+      "rush_yd": 79.0,
+      "snap_pct": 46,
+      "tm_off_snp": 332.0
      },
-     "team": "NO"
+     "team": "CLE"
     },
     {
      "id": "13276",
@@ -1838,7 +1838,7 @@
    "pa": 1258.22,
    "pf": 1362.72,
    "player_ids": [
-    "11579",
+    "12469",
     "13276",
     "13287",
     "13294",
@@ -1858,7 +1858,7 @@
    "roster_id": 5,
    "taxi": [],
    "team_name": "Glizzy man",
-   "waiver_position": 4
+   "waiver_position": 14
   },
   {
    "bench": [
@@ -2132,7 +2132,7 @@
    "roster_id": 6,
    "taxi": [],
    "team_name": "Strong Side",
-   "waiver_position": 10
+   "waiver_position": 9
   },
   {
    "bench": [
@@ -2406,7 +2406,7 @@
    "roster_id": 7,
    "taxi": [],
    "team_name": "Philly Special",
-   "waiver_position": 9
+   "waiver_position": 8
   },
   {
    "bench": [
@@ -2486,26 +2486,6 @@
       "tm_off_snp": 727.0
      },
      "team": "ARI"
-    },
-    {
-     "id": "8155",
-     "name": "Breece Hall",
-     "pos": "RB",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 225.0,
-      "pts_ppr": 88.0,
-      "rec": 20.0,
-      "rec_td": 1.0,
-      "rec_tgt": 21.0,
-      "rec_yd": 209.0,
-      "rush_att": 97.0,
-      "rush_td": 1.0,
-      "rush_yd": 351.0,
-      "snap_pct": 56,
-      "tm_off_snp": 401.0
-     },
-     "team": "NYJ"
     }
    ],
    "ir": [
@@ -2574,8 +2554,25 @@
      "team": "SEA"
     },
     {
-     "empty": true,
-     "slot": "RB"
+     "id": "8155",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "season": {
+      "gp": 6.0,
+      "off_snp": 225.0,
+      "pts_ppr": 88.0,
+      "rec": 20.0,
+      "rec_td": 1.0,
+      "rec_tgt": 21.0,
+      "rec_yd": 209.0,
+      "rush_att": 97.0,
+      "rush_td": 1.0,
+      "rush_yd": 351.0,
+      "snap_pct": 56,
+      "tm_off_snp": 401.0
+     },
+     "slot": "RB",
+     "team": "NYJ"
     },
     {
      "id": "6790",
@@ -2702,9 +2699,7 @@
      "team": "CLE"
     }
    ],
-   "lineup_flags": [
-    "RB slot is EMPTY"
-   ],
+   "lineup_flags": [],
    "owner": "NikoGs",
    "owner_id": "1130659599352180736",
    "pa": 1224.82,
@@ -2730,7 +2725,7 @@
    "roster_id": 8,
    "taxi": [],
    "team_name": "💩🏟Escape Artists",
-   "waiver_position": 14
+   "waiver_position": 13
   },
   {
    "bench": [
@@ -3024,7 +3019,7 @@
    "roster_id": 9,
    "taxi": [],
    "team_name": "Man of Michigan",
-   "waiver_position": 12
+   "waiver_position": 11
   },
   {
    "bench": [
@@ -3318,7 +3313,7 @@
    "roster_id": 10,
    "taxi": [],
    "team_name": "Cockermouth Castle",
-   "waiver_position": 8
+   "waiver_position": 7
   },
   {
    "bench": [
@@ -3522,7 +3517,7 @@
     },
     {
      "id": "6801",
-     "inj": "Questionable (Hamstring)",
+     "inj": "Out (Hamstring)",
      "name": "Tee Higgins",
      "pos": "WR",
      "season": {
@@ -3603,7 +3598,7 @@
     }
    ],
    "lineup_flags": [
-    "WR Tee Higgins is Questionable (Hamstring)"
+    "WR Tee Higgins is Out (Hamstring)"
    ],
    "owner": "erictheleghel",
    "owner_id": "730759755336929280",
@@ -3935,7 +3930,7 @@
    "roster_id": 12,
    "taxi": [],
    "team_name": "Kneecap Biters",
-   "waiver_position": 6
+   "waiver_position": 5
   },
   {
    "bench": [
@@ -4522,7 +4517,7 @@
    "roster_id": 14,
    "taxi": [],
    "team_name": " Kitty? Please?",
-   "waiver_position": 7
+   "waiver_position": 6
   }
  ],
  "season": "2026",
@@ -4544,59 +4539,59 @@
    "roster_id": 2
   },
   {
-   "owner": "brendonferreira",
-   "pos": 4,
-   "roster_id": 5
-  },
-  {
    "owner": "coltierney",
-   "pos": 5,
+   "pos": 4,
    "roster_id": 1
   },
   {
    "owner": "wmont",
-   "pos": 6,
+   "pos": 5,
    "roster_id": 12
   },
   {
    "owner": "chopkins30",
-   "pos": 7,
+   "pos": 6,
    "roster_id": 14
   },
   {
    "owner": "mvlzqz",
-   "pos": 8,
+   "pos": 7,
    "roster_id": 10
   },
   {
    "owner": "dleach16",
-   "pos": 9,
+   "pos": 8,
    "roster_id": 7
   },
   {
    "owner": "TheDudePlayingADude",
-   "pos": 10,
+   "pos": 9,
    "roster_id": 6
   },
   {
    "owner": "PawtucketPatriot",
-   "pos": 11,
+   "pos": 10,
    "roster_id": 3
   },
   {
    "owner": "pauliv8811",
-   "pos": 12,
+   "pos": 11,
    "roster_id": 9
   },
   {
    "owner": "kitano",
-   "pos": 13,
+   "pos": 12,
    "roster_id": 4
   },
   {
    "owner": "NikoGs",
-   "pos": 14,
+   "pos": 13,
    "roster_id": 8
+  },
+  {
+   "owner": "brendonferreira",
+   "pos": 14,
+   "roster_id": 5
   }
  ],
  "week": 12
