@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T18:23:50+00:00",
+ "fetched_at": "2026-11-29T11:40:16+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -311,14 +311,14 @@
      "pos": "WR",
      "season": {
       "gp": 11.0,
-      "off_snp": 492.0,
+      "off_snp": 542.0,
       "pts_ppr": 65.0,
       "rec": 26.0,
       "rec_td": 2.0,
       "rec_tgt": 56.0,
       "rec_yd": 270.0,
-      "snap_pct": 77,
-      "tm_off_snp": 638.0
+      "snap_pct": 76,
+      "tm_off_snp": 709.0
      },
      "team": "DEN"
     },
@@ -633,21 +633,23 @@
      "team": "MIN"
     },
     {
-     "id": "3214",
-     "name": "Hunter Henry",
-     "pos": "TE",
+     "id": "12540",
+     "name": "Chimere Dike",
+     "pos": "WR",
      "season": {
       "gp": 10.0,
-      "off_snp": 410.0,
-      "pts_ppr": 84.3,
-      "rec": 34.0,
-      "rec_td": 2.0,
-      "rec_tgt": 40.0,
-      "rec_yd": 383.0,
-      "snap_pct": 64,
-      "tm_off_snp": 644.0
+      "off_snp": 223.0,
+      "pts_ppr": 42.8,
+      "rec": 19.0,
+      "rec_td": 1.0,
+      "rec_tgt": 24.0,
+      "rec_yd": 209.0,
+      "rush_att": 2.0,
+      "rush_yd": 9.0,
+      "snap_pct": 37,
+      "tm_off_snp": 602.0
      },
-     "team": "NE"
+     "team": "TEN"
     },
     {
      "id": "4663",
@@ -858,24 +860,22 @@
      "team": "DET"
     },
     {
-     "id": "12540",
-     "name": "Chimere Dike",
-     "pos": "WR",
+     "id": "3214",
+     "name": "Hunter Henry",
+     "pos": "TE",
      "season": {
       "gp": 10.0,
-      "off_snp": 223.0,
-      "pts_ppr": 42.8,
-      "rec": 19.0,
-      "rec_td": 1.0,
-      "rec_tgt": 24.0,
-      "rec_yd": 209.0,
-      "rush_att": 2.0,
-      "rush_yd": 9.0,
-      "snap_pct": 37,
-      "tm_off_snp": 602.0
+      "off_snp": 410.0,
+      "pts_ppr": 84.3,
+      "rec": 34.0,
+      "rec_td": 2.0,
+      "rec_tgt": 40.0,
+      "rec_yd": 383.0,
+      "snap_pct": 64,
+      "tm_off_snp": 644.0
      },
      "slot": "FLEX",
-     "team": "TEN"
+     "team": "NE"
     },
     {
      "id": "11533",
@@ -932,6 +932,48 @@
   {
    "bench": [
     {
+     "id": "11604",
+     "inj": "Questionable (Ankle)",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "season": {
+      "gp": 8.0,
+      "off_snp": 403.0,
+      "pts_ppr": 149.8,
+      "rec": 50.0,
+      "rec_td": 6.0,
+      "rec_tgt": 72.0,
+      "rec_yd": 676.0,
+      "rush_att": 1.0,
+      "rush_yd": 2.0,
+      "snap_pct": 78,
+      "tm_off_snp": 520.0
+     },
+     "team": "LV"
+    },
+    {
+     "id": "11610",
+     "name": "Malik Washington",
+     "pos": "WR",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 501.0,
+      "pass_att": 1.0,
+      "pass_td": 1.0,
+      "pass_yd": 34.0,
+      "pts_ppr": 96.26,
+      "rec": 39.0,
+      "rec_td": 1.0,
+      "rec_tgt": 57.0,
+      "rec_yd": 430.0,
+      "rush_att": 11.0,
+      "rush_yd": 49.0,
+      "snap_pct": 83,
+      "tm_off_snp": 606.0
+     },
+     "team": "MIA"
+    },
+    {
      "id": "11625",
      "name": "Adonai Mitchell",
      "pos": "WR",
@@ -948,6 +990,18 @@
      },
      "team": "NYJ"
     },
+    {
+     "id": "LAR",
+     "name": "LAR DEF",
+     "pos": "DEF",
+     "season": {
+      "gp": 11.0,
+      "pts_ppr": 89.0
+     },
+     "team": "LAR"
+    }
+   ],
+   "ir": [
     {
      "id": "12490",
      "inj": "Out (Ankle)",
@@ -969,34 +1023,6 @@
      },
      "team": "JAX"
     },
-    {
-     "id": "8210",
-     "name": "Chig Okonkwo",
-     "pos": "TE",
-     "season": {
-      "gp": 8.0,
-      "off_snp": 353.0,
-      "pts_ppr": 61.9,
-      "rec": 31.0,
-      "rec_tgt": 44.0,
-      "rec_yd": 329.0,
-      "snap_pct": 68,
-      "tm_off_snp": 522.0
-     },
-     "team": "WAS"
-    },
-    {
-     "id": "LAR",
-     "name": "LAR DEF",
-     "pos": "DEF",
-     "season": {
-      "gp": 11.0,
-      "pts_ppr": 89.0
-     },
-     "team": "LAR"
-    }
-   ],
-   "ir": [
     {
      "id": "9756",
      "inj": "Out (Thumb)",
@@ -1124,48 +1150,38 @@
      "team": "SEA"
     },
     {
-     "id": "11604",
-     "inj": "Questionable (Ankle)",
-     "name": "Brock Bowers",
+     "id": "8210",
+     "name": "Chig Okonkwo",
      "pos": "TE",
      "season": {
       "gp": 8.0,
-      "off_snp": 403.0,
-      "pts_ppr": 149.8,
-      "rec": 50.0,
-      "rec_td": 6.0,
-      "rec_tgt": 72.0,
-      "rec_yd": 676.0,
-      "rush_att": 1.0,
-      "rush_yd": 2.0,
-      "snap_pct": 78,
-      "tm_off_snp": 520.0
+      "off_snp": 353.0,
+      "pts_ppr": 61.9,
+      "rec": 31.0,
+      "rec_tgt": 44.0,
+      "rec_yd": 329.0,
+      "snap_pct": 68,
+      "tm_off_snp": 522.0
      },
      "slot": "TE",
-     "team": "LV"
+     "team": "WAS"
     },
     {
-     "id": "11610",
-     "name": "Malik Washington",
+     "id": "12496",
+     "name": "Tai Felton",
      "pos": "WR",
      "season": {
       "gp": 10.0,
-      "off_snp": 501.0,
-      "pass_att": 1.0,
-      "pass_td": 1.0,
-      "pass_yd": 34.0,
-      "pts_ppr": 96.26,
-      "rec": 39.0,
-      "rec_td": 1.0,
-      "rec_tgt": 57.0,
-      "rec_yd": 430.0,
-      "rush_att": 11.0,
-      "rush_yd": 49.0,
-      "snap_pct": 83,
-      "tm_off_snp": 606.0
+      "off_snp": 247.0,
+      "pts_ppr": 23.6,
+      "rec": 12.0,
+      "rec_tgt": 24.0,
+      "rec_yd": 116.0,
+      "snap_pct": 40,
+      "tm_off_snp": 621.0
      },
      "slot": "FLEX",
-     "team": "MIA"
+     "team": "MIN"
     },
     {
      "id": "2020",
@@ -1191,9 +1207,7 @@
      "team": "WAS"
     }
    ],
-   "lineup_flags": [
-    "TE Brock Bowers is Questionable (Ankle)"
-   ],
+   "lineup_flags": [],
    "owner": "PawtucketPatriot",
    "owner_id": "1129839158073237504",
    "pa": 1198.08,
@@ -1203,6 +1217,7 @@
     "11610",
     "11625",
     "12490",
+    "12496",
     "12501",
     "2020",
     "6770",
@@ -1248,7 +1263,7 @@
      "pos": "WR",
      "season": {
       "gp": 7.0,
-      "off_snp": 233.0,
+      "off_snp": 275.0,
       "pts_ppr": 61.9,
       "rec": 20.0,
       "rec_td": 2.0,
@@ -1257,7 +1272,7 @@
       "rush_att": 1.0,
       "rush_yd": 16.0,
       "snap_pct": 59,
-      "tm_off_snp": 393.0
+      "tm_off_snp": 464.0
      },
      "team": "DEN"
     },
@@ -1954,7 +1969,7 @@
      "pos": "RB",
      "season": {
       "gp": 11.0,
-      "off_snp": 457.0,
+      "off_snp": 489.0,
       "pts_ppr": 160.4,
       "rec": 33.0,
       "rec_td": 1.0,
@@ -1964,7 +1979,7 @@
       "rush_td": 2.0,
       "rush_yd": 793.0,
       "snap_pct": 69,
-      "tm_off_snp": 665.0
+      "tm_off_snp": 713.0
      },
      "slot": "RB",
      "team": "PIT"
@@ -2208,7 +2223,7 @@
      "pos": "QB",
      "season": {
       "gp": 11.0,
-      "off_snp": 638.0,
+      "off_snp": 709.0,
       "pass_att": 362.0,
       "pass_int": 7.0,
       "pass_td": 12.0,
@@ -2218,7 +2233,7 @@
       "rush_td": 2.0,
       "rush_yd": 128.0,
       "snap_pct": 100,
-      "tm_off_snp": 638.0
+      "tm_off_snp": 709.0
      },
      "slot": "QB",
      "team": "DEN"
@@ -2471,6 +2486,26 @@
       "tm_off_snp": 727.0
      },
      "team": "ARI"
+    },
+    {
+     "id": "8155",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "season": {
+      "gp": 6.0,
+      "off_snp": 225.0,
+      "pts_ppr": 88.0,
+      "rec": 20.0,
+      "rec_td": 1.0,
+      "rec_tgt": 21.0,
+      "rec_yd": 209.0,
+      "rush_att": 97.0,
+      "rush_td": 1.0,
+      "rush_yd": 351.0,
+      "snap_pct": 56,
+      "tm_off_snp": 401.0
+     },
+     "team": "NYJ"
     }
    ],
    "ir": [
@@ -2539,25 +2574,8 @@
      "team": "SEA"
     },
     {
-     "id": "9509",
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "season": {
-      "gp": 10.0,
-      "off_snp": 461.0,
-      "pts_ppr": 197.7,
-      "rec": 35.0,
-      "rec_td": 1.0,
-      "rec_tgt": 45.0,
-      "rec_yd": 256.0,
-      "rush_att": 185.0,
-      "rush_td": 6.0,
-      "rush_yd": 951.0,
-      "snap_pct": 73,
-      "tm_off_snp": 632.0
-     },
-     "slot": "RB",
-     "team": "ATL"
+     "empty": true,
+     "slot": "RB"
     },
     {
      "id": "6790",
@@ -2684,7 +2702,9 @@
      "team": "CLE"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "RB slot is EMPTY"
+   ],
    "owner": "NikoGs",
    "owner_id": "1130659599352180736",
    "pa": 1224.82,
@@ -2703,7 +2723,7 @@
     "5872",
     "6790",
     "8132",
-    "9509",
+    "8155",
     "CLE"
    ],
    "record": "5-6",
@@ -2959,7 +2979,7 @@
      "season": {
       "gp": 11.0,
       "pts_ppr": 105.0,
-      "tm_off_snp": 665.0
+      "tm_off_snp": 713.0
      },
      "slot": "K",
      "team": "PIT"
@@ -3303,26 +3323,6 @@
   {
    "bench": [
     {
-     "id": "11584",
-     "name": "Bucky Irving",
-     "pos": "RB",
-     "season": {
-      "gp": 10.0,
-      "off_snp": 422.0,
-      "pts_ppr": 178.1,
-      "rec": 25.0,
-      "rec_td": 1.0,
-      "rec_tgt": 32.0,
-      "rec_yd": 138.0,
-      "rush_att": 185.0,
-      "rush_td": 8.0,
-      "rush_yd": 893.0,
-      "snap_pct": 64,
-      "tm_off_snp": 661.0
-     },
-     "team": "TB"
-    },
-    {
      "id": "11635",
      "name": "Ladd McConkey",
      "pos": "WR",
@@ -3360,6 +3360,26 @@
      "team": "CLE"
     },
     {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 570.0,
+      "pts_ppr": 206.8,
+      "rec": 31.0,
+      "rec_td": 2.0,
+      "rec_tgt": 36.0,
+      "rec_yd": 247.0,
+      "rush_att": 188.0,
+      "rush_td": 9.0,
+      "rush_yd": 831.0,
+      "snap_pct": 81,
+      "tm_off_snp": 701.0
+     },
+     "team": "CAR"
+    },
+    {
      "id": "9228",
      "name": "Bryce Young",
      "pos": "QB",
@@ -3383,7 +3403,7 @@
    "ir": [
     {
      "id": "5859",
-     "inj": "Out (Hamstring)",
+     "inj": "IR (Hamstring)",
      "name": "A.J. Brown",
      "pos": "WR",
      "season": {
@@ -3396,6 +3416,7 @@
       "snap_pct": 63,
       "tm_off_snp": 252.0
      },
+     "status": "Inactive",
      "team": "NE"
     },
     {
@@ -3441,46 +3462,45 @@
      "team": "KC"
     },
     {
-     "id": "7594",
-     "name": "Chuba Hubbard",
+     "id": "13345",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "season": {
+      "gp": 7.0,
+      "off_snp": 266.0,
+      "pts_ppr": 113.0,
+      "rec": 25.0,
+      "rec_tgt": 29.0,
+      "rec_yd": 192.0,
+      "rush_att": 86.0,
+      "rush_td": 6.0,
+      "rush_yd": 328.0,
+      "snap_pct": 58,
+      "tm_off_snp": 455.0
+     },
+     "slot": "RB",
+     "team": "DEN"
+    },
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
      "pos": "RB",
      "season": {
       "gp": 10.0,
-      "off_snp": 570.0,
-      "pts_ppr": 206.8,
-      "rec": 31.0,
-      "rec_td": 2.0,
-      "rec_tgt": 36.0,
-      "rec_yd": 247.0,
-      "rush_att": 188.0,
-      "rush_td": 9.0,
-      "rush_yd": 831.0,
-      "snap_pct": 81,
-      "tm_off_snp": 701.0
-     },
-     "slot": "RB",
-     "team": "CAR"
-    },
-    {
-     "id": "8155",
-     "name": "Breece Hall",
-     "pos": "RB",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 225.0,
-      "pts_ppr": 88.0,
-      "rec": 20.0,
+      "off_snp": 461.0,
+      "pts_ppr": 197.7,
+      "rec": 35.0,
       "rec_td": 1.0,
-      "rec_tgt": 21.0,
-      "rec_yd": 209.0,
-      "rush_att": 97.0,
-      "rush_td": 1.0,
-      "rush_yd": 351.0,
-      "snap_pct": 56,
-      "tm_off_snp": 401.0
+      "rec_tgt": 45.0,
+      "rec_yd": 256.0,
+      "rush_att": 185.0,
+      "rush_td": 6.0,
+      "rush_yd": 951.0,
+      "snap_pct": 73,
+      "tm_off_snp": 632.0
      },
      "slot": "RB",
-     "team": "NYJ"
+     "team": "ATL"
     },
     {
      "id": "7564",
@@ -3538,24 +3558,25 @@
      "team": "SF"
     },
     {
-     "id": "13345",
-     "name": "Jonah Coleman",
+     "id": "11584",
+     "name": "Bucky Irving",
      "pos": "RB",
      "season": {
-      "gp": 7.0,
-      "off_snp": 219.0,
-      "pts_ppr": 113.0,
+      "gp": 10.0,
+      "off_snp": 422.0,
+      "pts_ppr": 178.1,
       "rec": 25.0,
-      "rec_tgt": 29.0,
-      "rec_yd": 192.0,
-      "rush_att": 86.0,
-      "rush_td": 6.0,
-      "rush_yd": 328.0,
-      "snap_pct": 57,
-      "tm_off_snp": 384.0
+      "rec_td": 1.0,
+      "rec_tgt": 32.0,
+      "rec_yd": 138.0,
+      "rush_att": 185.0,
+      "rush_td": 8.0,
+      "rush_yd": 893.0,
+      "snap_pct": 64,
+      "tm_off_snp": 661.0
      },
      "slot": "FLEX",
-     "team": "DEN"
+     "team": "TB"
     },
     {
      "id": "11786",
@@ -3601,8 +3622,8 @@
     "7564",
     "7594",
     "8121",
-    "8155",
     "9228",
+    "9509",
     "DEN"
    ],
    "record": "10-1",
@@ -3636,7 +3657,7 @@
      "pos": "WR",
      "season": {
       "gp": 11.0,
-      "off_snp": 466.0,
+      "off_snp": 503.0,
       "pts_ppr": 84.6,
       "rec": 39.0,
       "rec_td": 1.0,
@@ -3644,8 +3665,8 @@
       "rec_yd": 382.0,
       "rush_att": 2.0,
       "rush_yd": 14.0,
-      "snap_pct": 70,
-      "tm_off_snp": 665.0
+      "snap_pct": 71,
+      "tm_off_snp": 713.0
      },
      "team": "PIT"
     },
@@ -3675,13 +3696,13 @@
      "pos": "WR",
      "season": {
       "gp": 4.0,
-      "off_snp": 156.0,
+      "off_snp": 174.0,
       "pts_ppr": 17.6,
       "rec": 8.0,
       "rec_tgt": 14.0,
       "rec_yd": 96.0,
-      "snap_pct": 78,
-      "tm_off_snp": 201.0
+      "snap_pct": 70,
+      "tm_off_snp": 249.0
      },
      "team": "PIT"
     }
@@ -4107,7 +4128,7 @@
      "pos": "WR",
      "season": {
       "gp": 11.0,
-      "off_snp": 598.0,
+      "off_snp": 636.0,
       "pts_ppr": 107.1,
       "rec": 39.0,
       "rec_td": 3.0,
@@ -4115,8 +4136,8 @@
       "rec_yd": 470.0,
       "rush_att": 1.0,
       "rush_yd": 11.0,
-      "snap_pct": 90,
-      "tm_off_snp": 665.0
+      "snap_pct": 89,
+      "tm_off_snp": 713.0
      },
      "slot": "WR",
      "team": "PIT"
@@ -4277,7 +4298,7 @@
      "pos": "WR",
      "season": {
       "gp": 11.0,
-      "off_snp": 364.0,
+      "off_snp": 411.0,
       "pts_ppr": 101.4,
       "rec": 38.0,
       "rec_td": 2.0,
@@ -4285,8 +4306,8 @@
       "rec_yd": 451.0,
       "rush_att": 2.0,
       "rush_yd": 23.0,
-      "snap_pct": 57,
-      "tm_off_snp": 638.0
+      "snap_pct": 58,
+      "tm_off_snp": 709.0
      },
      "team": "DEN"
     }
