@@ -2,19 +2,21 @@
  "counts": {
   "expected_rosters": 14,
   "last_week_stats": 1955,
-  "players_trimmed": 903,
-  "rostered_players": 202,
+  "players_trimmed": 910,
+  "rostered_players": 203,
   "rosters": 14,
   "season_stats": 8217,
-  "transactions": 84
+  "transactions": 85
  },
- "fetched_at": "2026-11-30T11:40:15+00:00",
+ "fetched_at": "2026-11-30T23:38:15+00:00",
  "kind": "daily",
  "ok": true,
  "season": "2026",
  "trigger": {
-  "event": "workflow_dispatch",
-  "kind": "daily"
+  "cron_lag_min": 778,
+  "event": "schedule",
+  "kind": "daily",
+  "schedule": "40 10 * * *"
  },
  "warnings": [],
  "week": 12
