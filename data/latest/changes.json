@@ -4,26 +4,282 @@
  "injury_baseline": "2026-12-01_1140Z",
  "injury_changes": [
   {
-   "body_part": "Shoulder - AC Joint",
+   "body_part": "Hamstring",
+   "from": "Out",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Juwan Johnson",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Knee - Meniscus",
    "from": "Questionable",
    "mine": false,
-   "owner": "pauliv8811",
-   "player": "Tyler Shough",
-   "to": "Out"
+   "owner": "TheDudePlayingADude",
+   "player": "Antonio Williams",
+   "to": "Doubtful"
+  },
+  {
+   "body_part": "Ankle",
+   "from": "Out",
+   "mine": false,
+   "owner": "PawtucketPatriot",
+   "player": "Bhayshul Tuten",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Concussion",
+   "from": "Out",
+   "mine": false,
+   "owner": "coltierney",
+   "player": "Brenton Strange",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Ankle",
+   "from": "Out",
+   "mine": false,
+   "owner": "chopkins30",
+   "player": "Brock Purdy",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Concussion",
+   "from": "Out",
+   "mine": false,
+   "owner": "coltierney",
+   "player": "Christian Watson",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Shoulder",
+   "from": "Out",
+   "mine": false,
+   "owner": "dleach16",
+   "player": "Dallas Goedert",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Quadriceps",
+   "from": "Out",
+   "mine": false,
+   "owner": "dleach16",
+   "player": "Denzel Boston",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Thumb",
+   "from": "Out",
+   "mine": false,
+   "owner": "PawtucketPatriot",
+   "player": "Jordan Addison",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Finger",
+   "from": "Out",
+   "mine": false,
+   "owner": "NikoGs",
+   "player": "Josh Jacobs",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Concussion",
+   "from": "Out",
+   "mine": false,
+   "owner": "dleach16",
+   "player": "Justin Herbert",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Out",
+   "mine": false,
+   "owner": "coltierney",
+   "player": "Kenneth Walker III",
+   "to": null
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "kitano",
+   "player": "Ollie Gordon II",
+   "to": null
+  },
+  {
+   "body_part": "Shoulder",
+   "from": "Out",
+   "mine": false,
+   "owner": "wmont",
+   "player": "Parker Washington",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Hamstring",
+   "from": "Out",
+   "mine": false,
+   "owner": "erictheleghel",
+   "player": "Tee Higgins",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "kitano",
+   "player": "Zach Charbonnet",
+   "to": null
   }
  ],
  "my_team_changed": true,
  "rosters": [
   {
-   "added": [],
+   "added": [
+    "Joe Milton",
+    "Drew Stevens",
+    "Rico Dowdle"
+   ],
+   "dropped": [
+    "Jason Sanders"
+   ],
+   "moved_to_ir": [],
+   "owner": "coltierney",
+   "roster_id": 1
+  },
+  {
+   "added": [
+    "Devaughn Vele"
+   ],
+   "dropped": [],
+   "moved_to_ir": [
+    "Brock Bowers"
+   ],
+   "owner": "PawtucketPatriot",
+   "roster_id": 3
+  },
+  {
+   "added": [
+    "Shedeur Sanders",
+    "Sam Roush",
+    "Jerry Jeudy",
+    "GB DEF"
+   ],
+   "dropped": [
+    "Kimani Vidal",
+    "Fernando Mendoza",
+    "Mark Andrews",
+    "NE DEF"
+   ],
+   "moved_to_ir": [],
+   "owner": "kitano",
+   "roster_id": 4
+  },
+  {
+   "added": [
+    "Baker Mayfield",
+    "Michael Mayer"
+   ],
+   "dropped": [
+    "Ricky Pearsall",
+    "Tyler Shough"
+   ],
+   "moved_to_ir": [],
+   "owner": "pauliv8811",
+   "roster_id": 9
+  },
+  {
+   "added": [
+    "Malachi Fields"
+   ],
    "dropped": [],
    "moved_to_ir": [
     "Juwan Johnson"
    ],
    "owner": "mvlzqz",
    "roster_id": 10
+  },
+  {
+   "added": [
+    "Will Shipley"
+   ],
+   "dropped": [
+    "Seth McGowan"
+   ],
+   "moved_to_ir": [],
+   "owner": "wmont",
+   "roster_id": 12
+  },
+  {
+   "added": [
+    "Tyrone Tracy Jr."
+   ],
+   "dropped": [
+    "Geno Smith"
+   ],
+   "moved_to_ir": [
+    "Tyrone Tracy Jr."
+   ],
+   "owner": "chopkins30",
+   "roster_id": 14
   }
  ],
  "since": "2026-12-01T11:40:15+00:00",
- "waiver_moves": []
+ "waiver_moves": [
+  {
+   "from": 4,
+   "owner": "coltierney",
+   "to": 13
+  },
+  {
+   "from": 10,
+   "owner": "PawtucketPatriot",
+   "to": 11
+  },
+  {
+   "from": 12,
+   "owner": "kitano",
+   "to": 14
+  },
+  {
+   "from": 14,
+   "owner": "brendonferreira",
+   "to": 7
+  },
+  {
+   "from": 9,
+   "owner": "TheDudePlayingADude",
+   "to": 5
+  },
+  {
+   "from": 8,
+   "owner": "dleach16",
+   "to": 4
+  },
+  {
+   "from": 13,
+   "owner": "NikoGs",
+   "to": 6
+  },
+  {
+   "from": 11,
+   "owner": "pauliv8811",
+   "to": 12
+  },
+  {
+   "from": 7,
+   "owner": "mvlzqz",
+   "to": 10
+  },
+  {
+   "from": 5,
+   "owner": "wmont",
+   "to": 8
+  },
+  {
+   "from": 6,
+   "owner": "chopkins30",
+   "to": 9
+  }
+ ]
 }

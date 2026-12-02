@@ -3,6 +3,22 @@
   "DEF": [
    {
     "depth": null,
+    "id": "NE",
+    "last_week": {
+     "gp": 1.0,
+     "pts_ppr": 14.0
+    },
+    "name": "NE DEF",
+    "pos": "DEF",
+    "rank": null,
+    "season": {
+     "gp": 11.0,
+     "pts_ppr": 74.0
+    },
+    "team": "NE"
+   },
+   {
+    "depth": null,
     "id": "BAL",
     "last_week": {
      "gp": 1.0,
@@ -176,22 +192,6 @@
      "pts_ppr": 62.0
     },
     "team": "NO"
-   },
-   {
-    "depth": null,
-    "id": "GB",
-    "last_week": {
-     "gp": 1.0,
-     "pts_ppr": 3.0
-    },
-    "name": "GB DEF",
-    "pos": "DEF",
-    "rank": null,
-    "season": {
-     "gp": 11.0,
-     "pts_ppr": 81.0
-    },
-    "team": "GB"
    }
   ],
   "K": [
@@ -437,41 +437,6 @@
     "team": "LAR"
    },
    {
-    "depth": "QB1",
-    "id": "4892",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 71.0,
-     "pass_att": 46.0,
-     "pass_int": 2.0,
-     "pass_td": 1.0,
-     "pass_yd": 323.0,
-     "pts_ppr": 16.92,
-     "rush_att": 2.0,
-     "rush_yd": 20.0,
-     "snap_pct": 100,
-     "tm_off_snp": 71.0
-    },
-    "name": "Baker Mayfield",
-    "pos": "QB",
-    "rank": 77,
-    "season": {
-     "gp": 8.0,
-     "off_snp": 441.0,
-     "pass_att": 221.0,
-     "pass_int": 6.0,
-     "pass_td": 6.0,
-     "pass_yd": 1432.0,
-     "pts_ppr": 90.88,
-     "rush_att": 25.0,
-     "rush_td": 1.0,
-     "rush_yd": 136.0,
-     "snap_pct": 98,
-     "tm_off_snp": 451.0
-    },
-    "team": "TB"
-   },
-   {
     "depth": "QB3",
     "id": "5849",
     "last_week": {
@@ -494,6 +459,40 @@
      "tm_off_snp": 449.0
     },
     "team": "MIN"
+   },
+   {
+    "depth": "QB1",
+    "id": "13269",
+    "last_week": {
+     "gp": 1.0,
+     "off_snp": 55.0,
+     "pass_att": 15.0,
+     "pass_td": 1.0,
+     "pass_yd": 174.0,
+     "pts_ppr": 11.96,
+     "rush_att": 8.0,
+     "rush_yd": 10.0,
+     "snap_pct": 100,
+     "tm_off_snp": 55.0
+    },
+    "name": "Fernando Mendoza",
+    "pos": "QB",
+    "rank": 108,
+    "season": {
+     "gp": 4.0,
+     "off_snp": 194.0,
+     "pass_att": 89.0,
+     "pass_int": 1.0,
+     "pass_td": 4.0,
+     "pass_yd": 632.0,
+     "pts_ppr": 51.98,
+     "rush_att": 19.0,
+     "rush_td": 1.0,
+     "rush_yd": 57.0,
+     "snap_pct": 25,
+     "tm_off_snp": 776.0
+    },
+    "team": "LV"
    },
    {
     "depth": null,
@@ -566,6 +565,39 @@
    },
    {
     "depth": "QB1",
+    "id": "1373",
+    "last_week": {
+     "gp": 1.0,
+     "off_snp": 54.0,
+     "pass_att": 22.0,
+     "pass_td": 1.0,
+     "pass_yd": 243.0,
+     "pts_ppr": 13.52,
+     "rush_att": 2.0,
+     "rush_yd": -2.0,
+     "snap_pct": 100,
+     "tm_off_snp": 54.0
+    },
+    "name": "Geno Smith",
+    "pos": "QB",
+    "rank": 210,
+    "season": {
+     "gp": 12.0,
+     "off_snp": 705.0,
+     "pass_att": 335.0,
+     "pass_int": 3.0,
+     "pass_td": 16.0,
+     "pass_yd": 2645.0,
+     "pts_ppr": 172.4,
+     "rush_att": 27.0,
+     "rush_yd": 56.0,
+     "snap_pct": 95,
+     "tm_off_snp": 742.0
+    },
+    "team": "NYJ"
+   },
+   {
+    "depth": "QB1",
     "id": "11565",
     "last_week": {
      "gp": 1.0,
@@ -597,33 +629,6 @@
      "tm_off_snp": 609.0
     },
     "team": "NYG"
-   },
-   {
-    "depth": "QB1",
-    "id": "12524",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 1.0,
-     "pass_att": 1.0,
-     "snap_pct": 1,
-     "tm_off_snp": 67.0
-    },
-    "name": "Shedeur Sanders",
-    "pos": "QB",
-    "rank": 227,
-    "season": {
-     "gp": 4.0,
-     "off_snp": 79.0,
-     "pass_att": 35.0,
-     "pass_td": 2.0,
-     "pass_yd": 299.0,
-     "pts_ppr": 22.76,
-     "rush_att": 10.0,
-     "rush_yd": 28.0,
-     "snap_pct": 11,
-     "tm_off_snp": 721.0
-    },
-    "team": "CLE"
    },
    {
     "depth": "QB1",
@@ -670,6 +675,40 @@
     "team": "GB"
    },
    {
+    "depth": "QB3",
+    "id": "13275",
+    "last_week": null,
+    "name": "Ty Simpson",
+    "pos": "QB",
+    "rank": 242,
+    "season": {
+     "tm_off_snp": 86.0
+    },
+    "team": "LAR"
+   },
+   {
+    "depth": "QB1",
+    "id": "13272",
+    "inj": "Questionable (Back)",
+    "last_week": null,
+    "name": "Carson Beck",
+    "pos": "QB",
+    "rank": 287,
+    "season": {
+     "gp": 1.0,
+     "off_snp": 35.0,
+     "pass_att": 18.0,
+     "pass_int": 2.0,
+     "pass_yd": 108.0,
+     "pts_ppr": 2.42,
+     "rush_att": 1.0,
+     "rush_yd": 1.0,
+     "snap_pct": 40,
+     "tm_off_snp": 88.0
+    },
+    "team": "ARI"
+   },
+   {
     "depth": "QB2",
     "id": "6136",
     "last_week": {
@@ -681,6 +720,24 @@
     "season": {
      "tm_off_snp": 709.0
     },
+    "team": "DEN"
+   },
+   {
+    "depth": "QB3",
+    "id": "13289",
+    "last_week": null,
+    "name": "Drew Allar",
+    "pos": "QB",
+    "rank": 362,
+    "team": "PIT"
+   },
+   {
+    "depth": "QB3",
+    "id": "7583",
+    "last_week": null,
+    "name": "Sam Ehlinger",
+    "pos": "QB",
+    "rank": 371,
     "team": "DEN"
    },
    {
@@ -807,137 +864,30 @@
     "pos": "QB",
     "rank": 478,
     "team": "NYG"
-   },
-   {
-    "depth": "QB2",
-    "id": "19",
-    "last_week": {
-     "tm_off_snp": 59.0
-    },
-    "name": "Joe Flacco",
-    "pos": "QB",
-    "rank": 493,
-    "season": {
-     "gp": 3.0,
-     "off_snp": 6.0,
-     "snap_pct": 1,
-     "tm_off_snp": 689.0
-    },
-    "team": "CIN"
-   },
-   {
-    "depth": "QB2",
-    "id": "12511",
-    "last_week": {
-     "tm_off_snp": 48.0
-    },
-    "name": "Will Howard",
-    "pos": "QB",
-    "rank": 497,
-    "season": {
-     "tm_off_snp": 48.0
-    },
-    "team": "PIT"
-   },
-   {
-    "depth": "QB1",
-    "id": "11557",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 60.0,
-     "pass_att": 31.0,
-     "pass_int": 1.0,
-     "pass_td": 3.0,
-     "pass_yd": 331.0,
-     "pts_ppr": 31.74,
-     "rush_att": 3.0,
-     "rush_td": 1.0,
-     "rush_yd": 15.0,
-     "snap_pct": 100,
-     "tm_off_snp": 60.0
-    },
-    "name": "Joe Milton",
-    "pos": "QB",
-    "rank": 503,
-    "season": {
-     "gp": 3.0,
-     "off_snp": 183.0,
-     "pass_att": 86.0,
-     "pass_int": 1.0,
-     "pass_td": 3.0,
-     "pass_yd": 641.0,
-     "pts_ppr": 51.24,
-     "rush_att": 17.0,
-     "rush_td": 1.0,
-     "rush_yd": 86.0,
-     "snap_pct": 58,
-     "tm_off_snp": 318.0
-    },
-    "team": "PHI"
-   },
-   {
-    "depth": "QB2",
-    "id": "2307",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 3.0,
-     "pts_ppr": -0.3,
-     "rush_att": 3.0,
-     "rush_yd": -3.0,
-     "snap_pct": 5,
-     "tm_off_snp": 61.0
-    },
-    "name": "Marcus Mariota",
-    "pos": "QB",
-    "rank": 508,
-    "season": {
-     "gp": 4.0,
-     "off_snp": 114.0,
-     "pass_att": 51.0,
-     "pass_td": 4.0,
-     "pass_yd": 340.0,
-     "pts_ppr": 34.2,
-     "rush_att": 10.0,
-     "rush_yd": 46.0,
-     "snap_pct": 19,
-     "tm_off_snp": 594.0
-    },
-    "team": "WAS"
    }
   ],
   "RB": [
    {
     "depth": "RB2",
-    "id": "7021",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 18.0,
-     "pts_ppr": 6.4,
-     "rec": 1.0,
-     "rec_tgt": 1.0,
-     "rec_yd": 3.0,
-     "rush_att": 11.0,
-     "rush_yd": 71.0,
-     "snap_pct": 38,
-     "tm_off_snp": 48.0
-    },
-    "name": "Rico Dowdle",
+    "id": "6806",
+    "last_week": null,
+    "name": "J.K. Dobbins",
     "pos": "RB",
-    "rank": 65,
+    "rank": 68,
     "season": {
-     "gp": 8.0,
-     "off_snp": 205.0,
-     "pts_ppr": 63.8,
-     "rec": 20.0,
-     "rec_tgt": 25.0,
-     "rec_yd": 112.0,
-     "rush_att": 67.0,
-     "rush_td": 1.0,
-     "rush_yd": 286.0,
-     "snap_pct": 39,
-     "tm_off_snp": 519.0
+     "gp": 10.0,
+     "off_snp": 199.0,
+     "pts_ppr": 62.5,
+     "rec": 9.0,
+     "rec_tgt": 10.0,
+     "rec_yd": 31.0,
+     "rush_att": 99.0,
+     "rush_td": 3.0,
+     "rush_yd": 324.0,
+     "snap_pct": 31,
+     "tm_off_snp": 638.0
     },
-    "team": "PIT"
+    "team": "DEN"
    },
    {
     "depth": "RB2",
@@ -1005,6 +955,29 @@
     "team": "LV"
    },
    {
+    "depth": "RB2",
+    "id": "9511",
+    "inj": "Questionable (Knee)",
+    "last_week": null,
+    "name": "Keaton Mitchell",
+    "pos": "RB",
+    "rank": 148,
+    "season": {
+     "gp": 10.0,
+     "off_snp": 178.0,
+     "pts_ppr": 52.1,
+     "rec": 19.0,
+     "rec_td": 1.0,
+     "rec_tgt": 24.0,
+     "rec_yd": 109.0,
+     "rush_att": 49.0,
+     "rush_yd": 182.0,
+     "snap_pct": 27,
+     "tm_off_snp": 648.0
+    },
+    "team": "LAC"
+   },
+   {
     "depth": "RB3",
     "id": "9506",
     "last_week": {
@@ -1022,7 +995,7 @@
     "rank": 155,
     "season": {
      "gp": 9.0,
-     "off_snp": 20.0,
+     "off_snp": 28.0,
      "pts_ppr": 21.9,
      "rec": 1.0,
      "rec_tgt": 1.0,
@@ -1030,8 +1003,8 @@
      "rush_att": 15.0,
      "rush_td": 2.0,
      "rush_yd": 80.0,
-     "snap_pct": 4,
-     "tm_off_snp": 530.0
+     "snap_pct": 5,
+     "tm_off_snp": 601.0
     },
     "team": "TB"
    },
@@ -1058,6 +1031,29 @@
      "tm_off_snp": 660.0
     },
     "team": "MIA"
+   },
+   {
+    "depth": "RB3",
+    "id": "11435",
+    "last_week": null,
+    "name": "Emanuel Wilson",
+    "pos": "RB",
+    "rank": 161,
+    "season": {
+     "gp": 8.0,
+     "off_snp": 189.0,
+     "pts_ppr": 74.8,
+     "rec": 6.0,
+     "rec_td": 1.0,
+     "rec_tgt": 9.0,
+     "rec_yd": 65.0,
+     "rush_att": 111.0,
+     "rush_td": 3.0,
+     "rush_yd": 403.0,
+     "snap_pct": 32,
+     "tm_off_snp": 594.0
+    },
+    "team": "SEA"
    },
    {
     "depth": "RB2",
@@ -1221,13 +1217,13 @@
     "rank": 189,
     "season": {
      "gp": 4.0,
-     "off_snp": 9.0,
+     "off_snp": 8.0,
      "pts_ppr": -0.1,
      "rec": 1.0,
      "rec_tgt": 1.0,
      "rec_yd": 9.0,
-     "snap_pct": 5,
-     "tm_off_snp": 182.0
+     "snap_pct": 7,
+     "tm_off_snp": 122.0
     },
     "team": "PHI"
    },
@@ -1402,6 +1398,42 @@
     "pos": "RB",
     "rank": 454,
     "team": "NE"
+   },
+   {
+    "depth": "RB4",
+    "id": "13277",
+    "last_week": null,
+    "name": "CJ Donaldson",
+    "pos": "RB",
+    "rank": 466,
+    "season": {
+     "gp": 8.0,
+     "off_snp": 154.0,
+     "pts_ppr": 14.8,
+     "rec": 8.0,
+     "rec_tgt": 10.0,
+     "rec_yd": 22.0,
+     "rush_att": 18.0,
+     "rush_yd": 86.0,
+     "snap_pct": 28,
+     "tm_off_snp": 552.0
+    },
+    "team": "NO"
+   },
+   {
+    "depth": "RB5",
+    "id": "13423",
+    "last_week": null,
+    "name": "Eli Heidenreich",
+    "pos": "RB",
+    "rank": 488,
+    "season": {
+     "gp": 2.0,
+     "off_snp": 3.0,
+     "snap_pct": 1,
+     "tm_off_snp": 209.0
+    },
+    "team": "PIT"
    },
    {
     "depth": null,
@@ -1677,6 +1709,24 @@
     "team": "PHI"
    },
    {
+    "depth": "RB4",
+    "id": "13418",
+    "last_week": null,
+    "name": "Robert Henry Jr.",
+    "pos": "RB",
+    "rank": 534,
+    "season": {
+     "gp": 1.0,
+     "off_snp": 3.0,
+     "pts_ppr": 0.4,
+     "rush_att": 2.0,
+     "rush_yd": 4.0,
+     "snap_pct": 2,
+     "tm_off_snp": 131.0
+    },
+    "team": "WAS"
+   },
+   {
     "depth": "RB2",
     "id": "6039",
     "last_week": {
@@ -1799,87 +1849,6 @@
      "tm_off_snp": 188.0
     },
     "team": "NYG"
-   },
-   {
-    "depth": "RB3",
-    "id": "12939",
-    "last_week": {
-     "gp": 1.0,
-     "tm_off_snp": 61.0
-    },
-    "name": "Anthony Tyus III",
-    "pos": "RB",
-    "rank": 572,
-    "season": {
-     "gp": 9.0,
-     "off_snp": 9.0,
-     "pts_ppr": 8.3,
-     "rush_att": 3.0,
-     "rush_td": 1.0,
-     "rush_yd": 23.0,
-     "snap_pct": 2,
-     "tm_off_snp": 492.0
-    },
-    "team": "CAR"
-   },
-   {
-    "depth": null,
-    "id": "6175",
-    "last_week": null,
-    "name": "Kerrith Whyte",
-    "pos": "RB",
-    "rank": 575,
-    "team": "GB"
-   },
-   {
-    "depth": "RB3",
-    "id": "2359",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 19.0,
-     "pts_ppr": 8.5,
-     "rec": 2.0,
-     "rec_tgt": 2.0,
-     "rec_yd": 22.0,
-     "rush_att": 8.0,
-     "rush_yd": 43.0,
-     "snap_pct": 32,
-     "tm_off_snp": 59.0
-    },
-    "name": "Ameer Abdullah",
-    "pos": "RB",
-    "rank": 599,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 55.0,
-     "pts_ppr": 19.5,
-     "rec": 4.0,
-     "rec_tgt": 5.0,
-     "rec_yd": 24.0,
-     "rush_att": 31.0,
-     "rush_yd": 131.0,
-     "snap_pct": 8,
-     "tm_off_snp": 696.0
-    },
-    "team": "JAX"
-   },
-   {
-    "depth": null,
-    "id": "11384",
-    "last_week": null,
-    "name": "Owen Wright",
-    "pos": "RB",
-    "rank": 602,
-    "team": "LV"
-   },
-   {
-    "depth": null,
-    "id": "12797",
-    "last_week": null,
-    "name": "Ahmani Marshall",
-    "pos": "RB",
-    "rank": 605,
-    "team": "CAR"
    }
   ],
   "TE": [
@@ -1910,6 +1879,57 @@
      "tm_off_snp": 721.0
     },
     "team": "LAC"
+   },
+   {
+    "depth": "TE1",
+    "id": "5012",
+    "last_week": {
+     "gp": 1.0,
+     "off_snp": 32.0,
+     "pts_ppr": 4.0,
+     "rec": 2.0,
+     "rec_tgt": 3.0,
+     "rec_yd": 20.0,
+     "snap_pct": 52,
+     "tm_off_snp": 62.0
+    },
+    "name": "Mark Andrews",
+    "pos": "TE",
+    "rank": 96,
+    "season": {
+     "gp": 12.0,
+     "off_snp": 467.0,
+     "pts_ppr": 82.3,
+     "rec": 43.0,
+     "rec_td": 1.0,
+     "rec_tgt": 57.0,
+     "rec_yd": 353.0,
+     "rush_att": 2.0,
+     "snap_pct": 62,
+     "tm_off_snp": 757.0
+    },
+    "team": "BAL"
+   },
+   {
+    "depth": "TE1",
+    "id": "8110",
+    "inj": "Questionable (Knee)",
+    "last_week": null,
+    "name": "Jake Ferguson",
+    "pos": "TE",
+    "rank": 97,
+    "season": {
+     "gp": 9.0,
+     "off_snp": 344.0,
+     "pts_ppr": 54.6,
+     "rec": 19.0,
+     "rec_td": 4.0,
+     "rec_tgt": 27.0,
+     "rec_yd": 136.0,
+     "snap_pct": 55,
+     "tm_off_snp": 624.0
+    },
+    "team": "DAL"
    },
    {
     "depth": "TE1",
@@ -2113,6 +2133,26 @@
     "team": "PHI"
    },
    {
+    "depth": "TE2",
+    "id": "11597",
+    "last_week": null,
+    "name": "Theo Johnson",
+    "pos": "TE",
+    "rank": 144,
+    "season": {
+     "gp": 8.0,
+     "off_snp": 168.0,
+     "pts_ppr": 19.8,
+     "rec": 6.0,
+     "rec_td": 1.0,
+     "rec_tgt": 13.0,
+     "rec_yd": 78.0,
+     "snap_pct": 31,
+     "tm_off_snp": 549.0
+    },
+    "team": "NYG"
+   },
+   {
     "depth": "TE1",
     "id": "8111",
     "last_week": {
@@ -2130,13 +2170,13 @@
     "rank": 148,
     "season": {
      "gp": 11.0,
-     "off_snp": 627.0,
+     "off_snp": 686.0,
      "pts_ppr": 56.9,
      "rec": 29.0,
      "rec_tgt": 49.0,
      "rec_yd": 279.0,
-     "snap_pct": 95,
-     "tm_off_snp": 661.0
+     "snap_pct": 94,
+     "tm_off_snp": 732.0
     },
     "team": "TB"
    },
@@ -2379,64 +2419,6 @@
     "pos": "TE",
     "rank": 351,
     "team": "JAX"
-   },
-   {
-    "depth": "TE3",
-    "id": "13122",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 6.0,
-     "snap_pct": 11,
-     "tm_off_snp": 55.0
-    },
-    "name": "Carter Runyon",
-    "pos": "TE",
-    "rank": 355,
-    "season": {
-     "gp": 3.0,
-     "off_snp": 8.0,
-     "snap_pct": 4,
-     "tm_off_snp": 184.0
-    },
-    "team": "LV"
-   },
-   {
-    "depth": null,
-    "id": "11245",
-    "last_week": null,
-    "name": "Patrick Murtagh",
-    "pos": "TE",
-    "rank": 355,
-    "team": "NO"
-   },
-   {
-    "depth": "TE2",
-    "id": "13421",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 35.0,
-     "pts_ppr": 9.9,
-     "rec": 3.0,
-     "rec_tgt": 3.0,
-     "rec_yd": 69.0,
-     "snap_pct": 61,
-     "tm_off_snp": 57.0
-    },
-    "name": "Eli Raridon",
-    "pos": "TE",
-    "rank": 363,
-    "season": {
-     "gp": 10.0,
-     "off_snp": 367.0,
-     "pts_ppr": 62.0,
-     "rec": 20.0,
-     "rec_td": 2.0,
-     "rec_tgt": 30.0,
-     "rec_yd": 300.0,
-     "snap_pct": 58,
-     "tm_off_snp": 638.0
-    },
-    "team": "NE"
    }
   ],
   "WR": [
@@ -2585,34 +2567,25 @@
     "team": "SEA"
    },
    {
-    "depth": "RWR3",
-    "id": "6783",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 45.0,
-     "pts_ppr": 18.0,
-     "rec": 5.0,
-     "rec_td": 1.0,
-     "rec_tgt": 8.0,
-     "rec_yd": 70.0,
-     "snap_pct": 67,
-     "tm_off_snp": 67.0
-    },
-    "name": "Jerry Jeudy",
+    "depth": "RWR5",
+    "id": "9504",
+    "inj": "Questionable (Hip)",
+    "last_week": null,
+    "name": "Kayshon Boutte",
     "pos": "WR",
-    "rank": 160,
+    "rank": 164,
     "season": {
-     "gp": 11.0,
-     "off_snp": 437.0,
-     "pts_ppr": 66.2,
-     "rec": 25.0,
-     "rec_td": 1.0,
-     "rec_tgt": 40.0,
-     "rec_yd": 352.0,
-     "snap_pct": 61,
-     "tm_off_snp": 721.0
+     "gp": 10.0,
+     "off_snp": 353.0,
+     "pts_ppr": 74.9,
+     "rec": 21.0,
+     "rec_td": 3.0,
+     "rec_tgt": 31.0,
+     "rec_yd": 359.0,
+     "snap_pct": 53,
+     "tm_off_snp": 661.0
     },
-    "team": "CLE"
+    "team": "HOU"
    },
    {
     "depth": "LWR3",
@@ -2796,6 +2769,28 @@
     "team": "DET"
    },
    {
+    "depth": "SWR4",
+    "id": "13320",
+    "inj": "Questionable (Hamstring)",
+    "last_week": null,
+    "name": "Zachariah Branch",
+    "pos": "WR",
+    "rank": 185,
+    "season": {
+     "gp": 8.0,
+     "off_snp": 117.0,
+     "pts_ppr": 15.2,
+     "rec": 10.0,
+     "rec_tgt": 12.0,
+     "rec_yd": 64.0,
+     "rush_att": 1.0,
+     "rush_yd": 8.0,
+     "snap_pct": 23,
+     "tm_off_snp": 498.0
+    },
+    "team": "ATL"
+   },
+   {
     "depth": "RWR2",
     "id": "9502",
     "last_week": {
@@ -2962,14 +2957,14 @@
     "rank": 196,
     "season": {
      "gp": 11.0,
-     "off_snp": 343.0,
+     "off_snp": 390.0,
      "pts_ppr": 64.0,
      "rec": 19.0,
      "rec_td": 3.0,
      "rec_tgt": 38.0,
      "rec_yd": 270.0,
-     "snap_pct": 52,
-     "tm_off_snp": 661.0
+     "snap_pct": 53,
+     "tm_off_snp": 732.0
     },
     "team": "TB"
    },
@@ -3029,36 +3024,6 @@
     "team": "SEA"
    },
    {
-    "depth": "RWR2",
-    "id": "13285",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 49.0,
-     "pts_ppr": 24.0,
-     "rec": 4.0,
-     "rec_td": 1.0,
-     "rec_tgt": 8.0,
-     "rec_yd": 140.0,
-     "snap_pct": 88,
-     "tm_off_snp": 56.0
-    },
-    "name": "Malachi Fields",
-    "pos": "WR",
-    "rank": 201,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 594.0,
-     "pts_ppr": 91.5,
-     "rec": 28.0,
-     "rec_td": 2.0,
-     "rec_tgt": 53.0,
-     "rec_yd": 515.0,
-     "snap_pct": 79,
-     "tm_off_snp": 748.0
-    },
-    "team": "NYG"
-   },
-   {
     "depth": "LWR2",
     "id": "7571",
     "inj": "Questionable (Undisclosed)",
@@ -3110,36 +3075,6 @@
      "tm_off_snp": 755.0
     },
     "team": "BUF"
-   },
-   {
-    "depth": "SWR3",
-    "id": "11834",
-    "last_week": {
-     "gp": 1.0,
-     "off_snp": 64.0,
-     "pts_ppr": 11.7,
-     "rec": 3.0,
-     "rec_td": 1.0,
-     "rec_tgt": 8.0,
-     "rec_yd": 27.0,
-     "snap_pct": 90,
-     "tm_off_snp": 71.0
-    },
-    "name": "Devaughn Vele",
-    "pos": "WR",
-    "rank": 209,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 691.0,
-     "pts_ppr": 119.2,
-     "rec": 47.0,
-     "rec_td": 4.0,
-     "rec_tgt": 69.0,
-     "rec_yd": 482.0,
-     "snap_pct": 91,
-     "tm_off_snp": 761.0
-    },
-    "team": "NO"
    },
    {
     "depth": null,
@@ -3322,6 +3257,22 @@
     "pos": "WR",
     "rank": 377,
     "team": "ATL"
+   },
+   {
+    "depth": "SWR6",
+    "id": "13402",
+    "last_week": null,
+    "name": "Skyler Bell",
+    "pos": "WR",
+    "rank": 392,
+    "season": {
+     "gp": 3.0,
+     "off_snp": 89.0,
+     "rec_tgt": 3.0,
+     "snap_pct": 36,
+     "tm_off_snp": 247.0
+    },
+    "team": "BUF"
    },
    {
     "depth": null,
@@ -3559,16 +3510,16 @@
    }
   ]
  },
- "fetched_at": "2026-12-02T08:12:33+00:00",
+ "fetched_at": "2026-12-02T11:40:15+00:00",
  "note": "Unrostered in this league at fetch time. Healthy first (Out/IR/Doubtful/etc. last), then Sleeper search_rank.",
  "trending_24h": {
   "adds": [
    {
-    "count": 2408105,
+    "count": 2401980,
     "id": "13322",
     "name": "Sam Roush",
     "pos": "TE",
-    "rostered_by": null,
+    "rostered_by": "kitano",
     "season": {
      "gp": 11.0,
      "off_snp": 279.0,
@@ -3582,26 +3533,7 @@
     "team": "CHI"
    },
    {
-    "count": 1087960,
-    "id": "13285",
-    "name": "Malachi Fields",
-    "pos": "WR",
-    "rostered_by": null,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 594.0,
-     "pts_ppr": 91.5,
-     "rec": 28.0,
-     "rec_td": 2.0,
-     "rec_tgt": 53.0,
-     "rec_yd": 515.0,
-     "snap_pct": 79,
-     "tm_off_snp": 748.0
-    },
-    "team": "NYG"
-   },
-   {
-    "count": 1060464,
+    "count": 1137232,
     "id": "11562",
     "name": "Spencer Rattler",
     "pos": "QB",
@@ -3616,11 +3548,30 @@
     "team": "NO"
    },
    {
-    "count": 818336,
+    "count": 1106875,
+    "id": "13285",
+    "name": "Malachi Fields",
+    "pos": "WR",
+    "rostered_by": "mvlzqz",
+    "season": {
+     "gp": 11.0,
+     "off_snp": 594.0,
+     "pts_ppr": 91.5,
+     "rec": 28.0,
+     "rec_td": 2.0,
+     "rec_tgt": 53.0,
+     "rec_yd": 515.0,
+     "snap_pct": 79,
+     "tm_off_snp": 748.0
+    },
+    "team": "NYG"
+   },
+   {
+    "count": 819216,
     "id": "12524",
     "name": "Shedeur Sanders",
     "pos": "QB",
-    "rostered_by": null,
+    "rostered_by": "kitano",
     "season": {
      "gp": 4.0,
      "off_snp": 79.0,
@@ -3636,11 +3587,11 @@
     "team": "CLE"
    },
    {
-    "count": 724368,
+    "count": 732888,
     "id": "11557",
     "name": "Joe Milton",
     "pos": "QB",
-    "rostered_by": null,
+    "rostered_by": "coltierney",
     "season": {
      "gp": 3.0,
      "off_snp": 183.0,
@@ -3658,7 +3609,7 @@
     "team": "PHI"
    },
    {
-    "count": 446526,
+    "count": 459855,
     "id": "12718",
     "name": "Konata Mumpfield",
     "pos": "WR",
@@ -3677,47 +3628,7 @@
     "team": "LAR"
    },
    {
-    "count": 420570,
-    "id": "6783",
-    "name": "Jerry Jeudy",
-    "pos": "WR",
-    "rostered_by": null,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 437.0,
-     "pts_ppr": 66.2,
-     "rec": 25.0,
-     "rec_td": 1.0,
-     "rec_tgt": 40.0,
-     "rec_yd": 352.0,
-     "snap_pct": 61,
-     "tm_off_snp": 721.0
-    },
-    "team": "CLE"
-   },
-   {
-    "count": 394002,
-    "id": "4943",
-    "name": "Sam Darnold",
-    "pos": "QB",
-    "rostered_by": "NikoGs",
-    "season": {
-     "gp": 8.0,
-     "off_snp": 479.0,
-     "pass_att": 238.0,
-     "pass_int": 11.0,
-     "pass_td": 12.0,
-     "pass_yd": 1689.0,
-     "pts_ppr": 118.36,
-     "rush_att": 13.0,
-     "rush_yd": 98.0,
-     "snap_pct": 91,
-     "tm_off_snp": 524.0
-    },
-    "team": "SEA"
-   },
-   {
-    "count": 391725,
+    "count": 456678,
     "id": "12540",
     "name": "Chimere Dike",
     "pos": "WR",
@@ -3738,7 +3649,26 @@
     "team": "TEN"
    },
    {
-    "count": 388416,
+    "count": 445491,
+    "id": "6783",
+    "name": "Jerry Jeudy",
+    "pos": "WR",
+    "rostered_by": "kitano",
+    "season": {
+     "gp": 11.0,
+     "off_snp": 437.0,
+     "pts_ppr": 66.2,
+     "rec": 25.0,
+     "rec_td": 1.0,
+     "rec_tgt": 40.0,
+     "rec_yd": 352.0,
+     "snap_pct": 61,
+     "tm_off_snp": 721.0
+    },
+    "team": "CLE"
+   },
+   {
+    "count": 433216,
     "id": "1433",
     "name": "Brandon McManus",
     "pos": "K",
@@ -3751,7 +3681,28 @@
     "team": "LAR"
    },
    {
-    "count": 325296,
+    "count": 404313,
+    "id": "4943",
+    "name": "Sam Darnold",
+    "pos": "QB",
+    "rostered_by": "NikoGs",
+    "season": {
+     "gp": 8.0,
+     "off_snp": 479.0,
+     "pass_att": 238.0,
+     "pass_int": 11.0,
+     "pass_td": 12.0,
+     "pass_yd": 1689.0,
+     "pts_ppr": 118.36,
+     "rush_att": 13.0,
+     "rush_yd": 98.0,
+     "snap_pct": 91,
+     "tm_off_snp": 524.0
+    },
+    "team": "SEA"
+   },
+   {
+    "count": 351984,
     "id": "11603",
     "name": "AJ Barner",
     "pos": "TE",
@@ -3773,7 +3724,7 @@
     "team": "SEA"
    },
    {
-    "count": 324715,
+    "count": 348255,
     "id": "TB",
     "name": "TB DEF",
     "pos": "DEF",
@@ -3785,7 +3736,7 @@
     "team": "TB"
    },
    {
-    "count": 322956,
+    "count": 329274,
     "id": "12533",
     "name": "Jacory Croskey-Merritt",
     "pos": "RB",
@@ -3806,7 +3757,7 @@
     "team": "WAS"
    },
    {
-    "count": 294441,
+    "count": 313852,
     "id": "7553",
     "name": "Kyle Pitts Sr.",
     "pos": "TE",
@@ -3825,11 +3776,11 @@
     "team": "ATL"
    },
    {
-    "count": 268408,
+    "count": 282226,
     "id": "11577",
     "name": "Will Shipley",
     "pos": "RB",
-    "rostered_by": null,
+    "rostered_by": "wmont",
     "season": {
      "gp": 7.0,
      "off_snp": 173.0,
@@ -3846,7 +3797,7 @@
     "team": "PHI"
    },
    {
-    "count": 259798,
+    "count": 270669,
     "id": "8135",
     "inj": "Questionable (Hip)",
     "name": "Treylon Burks",
@@ -3866,7 +3817,29 @@
     "team": "WAS"
    },
    {
-    "count": 230648,
+    "count": 236799,
+    "id": "9756",
+    "inj": "Questionable (Thumb)",
+    "name": "Jordan Addison",
+    "pos": "WR",
+    "rostered_by": "PawtucketPatriot",
+    "season": {
+     "gp": 7.0,
+     "off_snp": 380.0,
+     "pts_ppr": 53.9,
+     "rec": 18.0,
+     "rec_td": 1.0,
+     "rec_tgt": 36.0,
+     "rec_yd": 277.0,
+     "rush_att": 2.0,
+     "rush_yd": 2.0,
+     "snap_pct": 92,
+     "tm_off_snp": 414.0
+    },
+    "team": "MIN"
+   },
+   {
+    "count": 231784,
     "id": "13294",
     "name": "Makai Lemon",
     "pos": "WR",
@@ -3887,29 +3860,26 @@
     "team": "PHI"
    },
    {
-    "count": 226143,
-    "id": "9756",
-    "inj": "Out (Thumb)",
-    "name": "Jordan Addison",
+    "count": 217356,
+    "id": "4039",
+    "name": "Cooper Kupp",
     "pos": "WR",
-    "rostered_by": "PawtucketPatriot",
+    "rostered_by": null,
     "season": {
-     "gp": 7.0,
-     "off_snp": 380.0,
-     "pts_ppr": 53.9,
-     "rec": 18.0,
-     "rec_td": 1.0,
-     "rec_tgt": 36.0,
-     "rec_yd": 277.0,
-     "rush_att": 2.0,
-     "rush_yd": 2.0,
-     "snap_pct": 92,
-     "tm_off_snp": 414.0
+     "gp": 11.0,
+     "off_snp": 512.0,
+     "pts_ppr": 82.0,
+     "rec": 27.0,
+     "rec_td": 4.0,
+     "rec_tgt": 40.0,
+     "rec_yd": 310.0,
+     "snap_pct": 71,
+     "tm_off_snp": 718.0
     },
-    "team": "MIN"
+    "team": "SEA"
    },
    {
-    "count": 219165,
+    "count": 217080,
     "id": "8132",
     "name": "Tyler Allgeier",
     "pos": "RB",
@@ -3931,26 +3901,7 @@
     "team": "ARI"
    },
    {
-    "count": 207570,
-    "id": "4039",
-    "name": "Cooper Kupp",
-    "pos": "WR",
-    "rostered_by": null,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 512.0,
-     "pts_ppr": 82.0,
-     "rec": 27.0,
-     "rec_td": 4.0,
-     "rec_tgt": 40.0,
-     "rec_yd": 310.0,
-     "snap_pct": 71,
-     "tm_off_snp": 718.0
-    },
-    "team": "SEA"
-   },
-   {
-    "count": 201135,
+    "count": 202935,
     "id": "SF",
     "name": "SF DEF",
     "pos": "DEF",
@@ -3962,11 +3913,11 @@
     "team": "SF"
    },
    {
-    "count": 184358,
+    "count": 192794,
     "id": "13968",
     "name": "Drew Stevens",
     "pos": "K",
-    "rostered_by": null,
+    "rostered_by": "coltierney",
     "season": {
      "gp": 11.0,
      "pts_ppr": 103.0,
@@ -3975,7 +3926,7 @@
     "team": "WAS"
    },
    {
-    "count": 174464,
+    "count": 189524,
     "id": "13394",
     "name": "Josh Cameron",
     "pos": "WR",
@@ -3994,11 +3945,19 @@
     "team": "JAX"
    },
    {
-    "count": 161672,
+    "count": 176010,
+    "id": "1264",
+    "name": "Justin Tucker",
+    "pos": "K",
+    "rostered_by": null,
+    "team": "KC"
+   },
+   {
+    "count": 175581,
     "id": "11834",
     "name": "Devaughn Vele",
     "pos": "WR",
-    "rostered_by": null,
+    "rostered_by": "PawtucketPatriot",
     "season": {
      "gp": 11.0,
      "off_snp": 691.0,
@@ -4013,7 +3972,7 @@
     "team": "NO"
    },
    {
-    "count": 149229,
+    "count": 166500,
     "id": "DET",
     "name": "DET DEF",
     "pos": "DEF",
@@ -4025,7 +3984,7 @@
     "team": "DET"
    },
    {
-    "count": 137368,
+    "count": 141072,
     "id": "4147",
     "name": "Samaje Perine",
     "pos": "RB",
@@ -4047,15 +4006,7 @@
     "team": "CIN"
    },
    {
-    "count": 137328,
-    "id": "1264",
-    "name": "Justin Tucker",
-    "pos": "K",
-    "rostered_by": null,
-    "team": "KC"
-   },
-   {
-    "count": 123880,
+    "count": 139368,
     "id": "7812",
     "name": "Simi Fehoko",
     "pos": "WR",
@@ -4076,11 +4027,11 @@
     "team": "ARI"
    },
    {
-    "count": 120404,
+    "count": 129848,
     "id": "GB",
     "name": "GB DEF",
     "pos": "DEF",
-    "rostered_by": null,
+    "rostered_by": "kitano",
     "season": {
      "gp": 11.0,
      "pts_ppr": 81.0
@@ -4088,57 +4039,7 @@
     "team": "GB"
    },
    {
-    "count": 116802,
-    "id": "10226",
-    "name": "Andrei Iosivas",
-    "pos": "WR",
-    "rostered_by": null,
-    "season": {
-     "gp": 3.0,
-     "off_snp": 107.0,
-     "pts_ppr": 12.0,
-     "rec": 5.0,
-     "rec_tgt": 7.0,
-     "rec_yd": 70.0,
-     "snap_pct": 58,
-     "tm_off_snp": 183.0
-    },
-    "team": "CIN"
-   },
-   {
-    "count": 112584,
-    "id": "11628",
-    "name": "Marvin Harrison Jr.",
-    "pos": "WR",
-    "rostered_by": null,
-    "season": {
-     "gp": 8.0,
-     "off_snp": 315.0,
-     "pts_ppr": 53.8,
-     "rec": 15.0,
-     "rec_td": 3.0,
-     "rec_tgt": 28.0,
-     "rec_yd": 208.0,
-     "snap_pct": 57,
-     "tm_off_snp": 549.0
-    },
-    "team": "HOU"
-   },
-   {
-    "count": 105864,
-    "id": "13545",
-    "name": "Trey Smack",
-    "pos": "K",
-    "rostered_by": null,
-    "season": {
-     "gp": 11.0,
-     "pts_ppr": 78.0,
-     "tm_off_snp": 692.0
-    },
-    "team": "GB"
-   },
-   {
-    "count": 105648,
+    "count": 121280,
     "id": "8121",
     "inj": "IR (Shoulder)",
     "name": "Romeo Doubs",
@@ -4159,7 +4060,57 @@
     "team": "NE"
    },
    {
-    "count": 105200,
+    "count": 121086,
+    "id": "10226",
+    "name": "Andrei Iosivas",
+    "pos": "WR",
+    "rostered_by": null,
+    "season": {
+     "gp": 3.0,
+     "off_snp": 107.0,
+     "pts_ppr": 12.0,
+     "rec": 5.0,
+     "rec_tgt": 7.0,
+     "rec_yd": 70.0,
+     "snap_pct": 58,
+     "tm_off_snp": 183.0
+    },
+    "team": "CIN"
+   },
+   {
+    "count": 115220,
+    "id": "11628",
+    "name": "Marvin Harrison Jr.",
+    "pos": "WR",
+    "rostered_by": null,
+    "season": {
+     "gp": 8.0,
+     "off_snp": 315.0,
+     "pts_ppr": 53.8,
+     "rec": 15.0,
+     "rec_td": 3.0,
+     "rec_tgt": 28.0,
+     "rec_yd": 208.0,
+     "snap_pct": 57,
+     "tm_off_snp": 549.0
+    },
+    "team": "HOU"
+   },
+   {
+    "count": 112588,
+    "id": "13545",
+    "name": "Trey Smack",
+    "pos": "K",
+    "rostered_by": null,
+    "season": {
+     "gp": 11.0,
+     "pts_ppr": 78.0,
+     "tm_off_snp": 692.0
+    },
+    "team": "GB"
+   },
+   {
+    "count": 107776,
     "id": "12492",
     "name": "Pat Bryant",
     "pos": "WR",
@@ -4180,11 +4131,11 @@
     "team": "DEN"
    },
    {
-    "count": 104436,
+    "count": 104085,
     "id": "9482",
     "name": "Michael Mayer",
     "pos": "TE",
-    "rostered_by": null,
+    "rostered_by": "pauliv8811",
     "season": {
      "gp": 12.0,
      "off_snp": 616.0,
@@ -4201,7 +4152,51 @@
     "team": "LV"
    },
    {
-    "count": 96246,
+    "count": 103336,
+    "id": "11655",
+    "inj": "IR (Hamstring)",
+    "name": "Tyrone Tracy Jr.",
+    "pos": "RB",
+    "rostered_by": "chopkins30",
+    "season": {
+     "gp": 7.0,
+     "off_snp": 72.0,
+     "pts_ppr": 31.9,
+     "rec": 5.0,
+     "rec_td": 1.0,
+     "rec_tgt": 7.0,
+     "rec_yd": 54.0,
+     "rush_att": 19.0,
+     "rush_td": 2.0,
+     "rush_yd": 55.0,
+     "snap_pct": 15,
+     "tm_off_snp": 490.0
+    },
+    "status": "Inactive",
+    "team": "NYG"
+   },
+   {
+    "count": 99044,
+    "id": "4663",
+    "name": "Austin Ekeler",
+    "pos": "RB",
+    "rostered_by": "nusskyle",
+    "season": {
+     "gp": 8.0,
+     "off_snp": 151.0,
+     "pts_ppr": 42.6,
+     "rec": 14.0,
+     "rec_tgt": 19.0,
+     "rec_yd": 86.0,
+     "rush_att": 46.0,
+     "rush_yd": 180.0,
+     "snap_pct": 29,
+     "tm_off_snp": 513.0
+    },
+    "team": "WAS"
+   },
+   {
+    "count": 95499,
     "id": "10219",
     "name": "Chris Rodriguez Jr.",
     "pos": "RB",
@@ -4222,7 +4217,7 @@
     "team": "JAX"
    },
    {
-    "count": 94563,
+    "count": 92862,
     "id": "5995",
     "name": "Justice Hill",
     "pos": "RB",
@@ -4243,51 +4238,7 @@
     "team": "BAL"
    },
    {
-    "count": 93694,
-    "id": "11655",
-    "inj": "IR (Hamstring)",
-    "name": "Tyrone Tracy Jr.",
-    "pos": "RB",
-    "rostered_by": null,
-    "season": {
-     "gp": 7.0,
-     "off_snp": 72.0,
-     "pts_ppr": 31.9,
-     "rec": 5.0,
-     "rec_td": 1.0,
-     "rec_tgt": 7.0,
-     "rec_yd": 54.0,
-     "rush_att": 19.0,
-     "rush_td": 2.0,
-     "rush_yd": 55.0,
-     "snap_pct": 15,
-     "tm_off_snp": 490.0
-    },
-    "status": "Inactive",
-    "team": "NYG"
-   },
-   {
-    "count": 91712,
-    "id": "4663",
-    "name": "Austin Ekeler",
-    "pos": "RB",
-    "rostered_by": "nusskyle",
-    "season": {
-     "gp": 8.0,
-     "off_snp": 151.0,
-     "pts_ppr": 42.6,
-     "rec": 14.0,
-     "rec_tgt": 19.0,
-     "rec_yd": 86.0,
-     "rush_att": 46.0,
-     "rush_yd": 180.0,
-     "snap_pct": 29,
-     "tm_off_snp": 513.0
-    },
-    "team": "WAS"
-   },
-   {
-    "count": 91185,
+    "count": 92505,
     "id": "8408",
     "name": "Jordan Mason",
     "pos": "RB",
@@ -4310,7 +4261,7 @@
   ],
   "drops": [
    {
-    "count": 972968,
+    "count": 958720,
     "id": "4017",
     "inj": "IR (Knee - ACL)",
     "name": "Deshaun Watson",
@@ -4334,12 +4285,12 @@
     "team": "CLE"
    },
    {
-    "count": 889792,
+    "count": 954296,
     "id": "12545",
     "inj": "Out (Shoulder - AC Joint)",
     "name": "Tyler Shough",
     "pos": "QB",
-    "rostered_by": "pauliv8811",
+    "rostered_by": null,
     "season": {
      "gp": 11.0,
      "off_snp": 752.0,
@@ -4358,7 +4309,7 @@
     "team": "NO"
    },
    {
-    "count": 717472,
+    "count": 723560,
     "id": "11610",
     "inj": "IR (Knee - ACL)",
     "name": "Malik Washington",
@@ -4384,7 +4335,7 @@
     "team": "MIA"
    },
    {
-    "count": 513961,
+    "count": 542689,
     "id": "WAS",
     "name": "WAS DEF",
     "pos": "DEF",
@@ -4396,7 +4347,7 @@
     "team": "WAS"
    },
    {
-    "count": 477324,
+    "count": 508692,
     "id": "JAX",
     "name": "JAX DEF",
     "pos": "DEF",
@@ -4408,7 +4359,7 @@
     "team": "JAX"
    },
    {
-    "count": 429716,
+    "count": 443176,
     "id": "NYG",
     "name": "NYG DEF",
     "pos": "DEF",
@@ -4420,7 +4371,7 @@
     "team": "NYG"
    },
    {
-    "count": 377856,
+    "count": 399168,
     "id": "11783",
     "name": "Ryan Flournoy",
     "pos": "WR",
@@ -4441,7 +4392,7 @@
     "team": "DAL"
    },
    {
-    "count": 325934,
+    "count": 346339,
     "id": "10218",
     "name": "Xavier Hutchinson",
     "pos": "WR",
@@ -4462,30 +4413,11 @@
     "team": "HOU"
    },
    {
-    "count": 322164,
-    "id": "2505",
-    "name": "Darren Waller",
-    "pos": "TE",
-    "rostered_by": "mvlzqz",
-    "season": {
-     "gp": 11.0,
-     "off_snp": 349.0,
-     "pts_ppr": 90.9,
-     "rec": 29.0,
-     "rec_td": 4.0,
-     "rec_tgt": 45.0,
-     "rec_yd": 379.0,
-     "snap_pct": 50,
-     "tm_off_snp": 701.0
-    },
-    "team": "CAR"
-   },
-   {
-    "count": 318438,
+    "count": 341820,
     "id": "9482",
     "name": "Michael Mayer",
     "pos": "TE",
-    "rostered_by": null,
+    "rostered_by": "pauliv8811",
     "season": {
      "gp": 12.0,
      "off_snp": 616.0,
@@ -4502,7 +4434,26 @@
     "team": "LV"
    },
    {
-    "count": 295162,
+    "count": 335718,
+    "id": "2505",
+    "name": "Darren Waller",
+    "pos": "TE",
+    "rostered_by": "mvlzqz",
+    "season": {
+     "gp": 11.0,
+     "off_snp": 380.0,
+     "pts_ppr": 90.9,
+     "rec": 29.0,
+     "rec_td": 4.0,
+     "rec_tgt": 45.0,
+     "rec_yd": 379.0,
+     "snap_pct": 50,
+     "tm_off_snp": 762.0
+    },
+    "team": "CAR"
+   },
+   {
+    "count": 310450,
     "id": "CLE",
     "name": "CLE DEF",
     "pos": "DEF",
@@ -4514,11 +4465,11 @@
     "team": "CLE"
    },
    {
-    "count": 280377,
+    "count": 294336,
     "id": "5012",
     "name": "Mark Andrews",
     "pos": "TE",
-    "rostered_by": "kitano",
+    "rostered_by": null,
     "season": {
      "gp": 12.0,
      "off_snp": 467.0,
@@ -4534,9 +4485,22 @@
     "team": "BAL"
    },
    {
-    "count": 254331,
+    "count": 276000,
+    "id": "5119",
+    "name": "Jason Sanders",
+    "pos": "K",
+    "rostered_by": null,
+    "season": {
+     "gp": 12.0,
+     "pts_ppr": 121.0,
+     "tm_off_snp": 742.0
+    },
+    "team": "NYJ"
+   },
+   {
+    "count": 258228,
     "id": "3271",
-    "inj": "Out (Chest)",
+    "inj": "Questionable (Chest)",
     "name": "Tyler Higbee",
     "pos": "TE",
     "rostered_by": null,
@@ -4554,24 +4518,11 @@
     "team": "LAR"
    },
    {
-    "count": 253450,
-    "id": "5119",
-    "name": "Jason Sanders",
-    "pos": "K",
-    "rostered_by": "coltierney",
-    "season": {
-     "gp": 12.0,
-     "pts_ppr": 121.0,
-     "tm_off_snp": 742.0
-    },
-    "team": "NYJ"
-   },
-   {
-    "count": 218806,
+    "count": 230076,
     "id": "NE",
     "name": "NE DEF",
     "pos": "DEF",
-    "rostered_by": "kitano",
+    "rostered_by": null,
     "season": {
      "gp": 11.0,
      "pts_ppr": 74.0
@@ -4579,7 +4530,27 @@
     "team": "NE"
    },
    {
-    "count": 201970,
+    "count": 208836,
+    "id": "9480",
+    "inj": "Questionable (Concussion)",
+    "name": "Brenton Strange",
+    "pos": "TE",
+    "rostered_by": "coltierney",
+    "season": {
+     "gp": 11.0,
+     "off_snp": 523.0,
+     "pts_ppr": 95.9,
+     "rec": 40.0,
+     "rec_td": 2.0,
+     "rec_tgt": 48.0,
+     "rec_yd": 439.0,
+     "snap_pct": 75,
+     "tm_off_snp": 696.0
+    },
+    "team": "JAX"
+   },
+   {
+    "count": 208740,
     "id": "11631",
     "name": "Brian Thomas Jr.",
     "pos": "WR",
@@ -4598,61 +4569,20 @@
     "team": "JAX"
    },
    {
-    "count": 201330,
-    "id": "9480",
-    "inj": "Out (Concussion)",
-    "name": "Brenton Strange",
-    "pos": "TE",
-    "rostered_by": "coltierney",
-    "season": {
-     "gp": 11.0,
-     "off_snp": 523.0,
-     "pts_ppr": 95.9,
-     "rec": 40.0,
-     "rec_td": 2.0,
-     "rec_tgt": 48.0,
-     "rec_yd": 439.0,
-     "snap_pct": 75,
-     "tm_off_snp": 696.0
-    },
-    "team": "JAX"
-   },
-   {
-    "count": 182636,
-    "id": "1373",
-    "name": "Geno Smith",
-    "pos": "QB",
-    "rostered_by": "chopkins30",
+    "count": 192835,
+    "id": "6083",
+    "name": "Matt Gay",
+    "pos": "K",
+    "rostered_by": "wmont",
     "season": {
      "gp": 12.0,
-     "off_snp": 705.0,
-     "pass_att": 335.0,
-     "pass_int": 3.0,
-     "pass_td": 16.0,
-     "pass_yd": 2645.0,
-     "pts_ppr": 172.4,
-     "rush_att": 27.0,
-     "rush_yd": 56.0,
-     "snap_pct": 95,
-     "tm_off_snp": 742.0
+     "pts_ppr": 115.0,
+     "tm_off_snp": 776.0
     },
-    "team": "NYJ"
+    "team": "LV"
    },
    {
-    "count": 179592,
-    "id": "6650",
-    "name": "Chase McLaughlin",
-    "pos": "K",
-    "rostered_by": "chopkins30",
-    "season": {
-     "gp": 11.0,
-     "pts_ppr": 102.0,
-     "tm_off_snp": 661.0
-    },
-    "team": "TB"
-   },
-   {
-    "count": 176848,
+    "count": 190272,
     "id": "4035",
     "name": "Alvin Kamara",
     "pos": "RB",
@@ -4674,11 +4604,32 @@
     "team": "NO"
    },
    {
-    "count": 176576,
+    "count": 186776,
+    "id": "1373",
+    "name": "Geno Smith",
+    "pos": "QB",
+    "rostered_by": null,
+    "season": {
+     "gp": 12.0,
+     "off_snp": 705.0,
+     "pass_att": 335.0,
+     "pass_int": 3.0,
+     "pass_td": 16.0,
+     "pass_yd": 2645.0,
+     "pts_ppr": 172.4,
+     "rush_att": 27.0,
+     "rush_yd": 56.0,
+     "snap_pct": 95,
+     "tm_off_snp": 742.0
+    },
+    "team": "NYJ"
+   },
+   {
+    "count": 183704,
     "id": "13269",
     "name": "Fernando Mendoza",
     "pos": "QB",
-    "rostered_by": "kitano",
+    "rostered_by": null,
     "season": {
      "gp": 4.0,
      "off_snp": 194.0,
@@ -4696,20 +4647,20 @@
     "team": "LV"
    },
    {
-    "count": 174915,
-    "id": "6083",
-    "name": "Matt Gay",
+    "count": 183312,
+    "id": "6650",
+    "name": "Chase McLaughlin",
     "pos": "K",
-    "rostered_by": "wmont",
+    "rostered_by": "chopkins30",
     "season": {
-     "gp": 12.0,
-     "pts_ppr": 115.0,
-     "tm_off_snp": 776.0
+     "gp": 11.0,
+     "pts_ppr": 102.0,
+     "tm_off_snp": 732.0
     },
-    "team": "LV"
+    "team": "TB"
    },
    {
-    "count": 173130,
+    "count": 183228,
     "id": "12491",
     "name": "Corey Kiner",
     "pos": "RB",
@@ -4730,7 +4681,7 @@
     "team": "NE"
    },
    {
-    "count": 168256,
+    "count": 176696,
     "id": "13276",
     "inj": "Out (Ankle)",
     "name": "Omar Cooper Jr.",
@@ -4750,7 +4701,7 @@
     "team": "NYJ"
    },
    {
-    "count": 163915,
+    "count": 173470,
     "id": "HOU",
     "name": "HOU DEF",
     "pos": "DEF",
@@ -4762,7 +4713,7 @@
     "team": "HOU"
    },
    {
-    "count": 157472,
+    "count": 167624,
     "id": "7567",
     "inj": "Questionable (Shoulder)",
     "name": "Kenny Gainwell",
@@ -4770,7 +4721,7 @@
     "rostered_by": "nusskyle",
     "season": {
      "gp": 11.0,
-     "off_snp": 248.0,
+     "off_snp": 266.0,
      "pts_ppr": 79.8,
      "rec": 23.0,
      "rec_td": 1.0,
@@ -4778,18 +4729,18 @@
      "rec_yd": 187.0,
      "rush_att": 67.0,
      "rush_yd": 321.0,
-     "snap_pct": 38,
-     "tm_off_snp": 661.0
+     "snap_pct": 36,
+     "tm_off_snp": 732.0
     },
     "team": "TB"
    },
    {
-    "count": 154224,
+    "count": 161912,
     "id": "13424",
     "inj": "Out (Hamstring)",
     "name": "Seth McGowan",
     "pos": "RB",
-    "rostered_by": "wmont",
+    "rostered_by": null,
     "season": {
      "gp": 11.0,
      "off_snp": 159.0,
@@ -4806,7 +4757,7 @@
     "team": "IND"
    },
    {
-    "count": 153792,
+    "count": 158499,
     "id": "12773",
     "name": "DJ Uiagalelei",
     "pos": "QB",
@@ -4827,7 +4778,7 @@
     "team": "LAC"
    },
    {
-    "count": 148986,
+    "count": 158004,
     "id": "10213",
     "name": "Tre Tucker",
     "pos": "WR",
@@ -4848,7 +4799,7 @@
     "team": "LV"
    },
    {
-    "count": 136197,
+    "count": 144891,
     "id": "11630",
     "name": "Roman Wilson",
     "pos": "WR",
@@ -4867,7 +4818,7 @@
     "team": "PIT"
    },
    {
-    "count": 128944,
+    "count": 132384,
     "id": "96",
     "name": "Aaron Rodgers",
     "pos": null,
@@ -4875,49 +4826,28 @@
     "team": null
    },
    {
-    "count": 124878,
-    "id": "11563",
-    "name": "Bo Nix",
-    "pos": "QB",
-    "rostered_by": "dleach16",
+    "count": 130568,
+    "id": "12492",
+    "name": "Pat Bryant",
+    "pos": "WR",
+    "rostered_by": "kitano",
     "season": {
-     "gp": 11.0,
-     "off_snp": 709.0,
-     "pass_att": 362.0,
-     "pass_int": 7.0,
-     "pass_td": 12.0,
-     "pass_yd": 2124.0,
-     "pts_ppr": 150.76,
-     "rush_att": 44.0,
-     "rush_td": 2.0,
-     "rush_yd": 128.0,
-     "snap_pct": 100,
-     "tm_off_snp": 709.0
+     "gp": 7.0,
+     "off_snp": 275.0,
+     "pts_ppr": 61.9,
+     "rec": 20.0,
+     "rec_td": 2.0,
+     "rec_tgt": 28.0,
+     "rec_yd": 263.0,
+     "rush_att": 1.0,
+     "rush_yd": 16.0,
+     "snap_pct": 59,
+     "tm_off_snp": 464.0
     },
     "team": "DEN"
    },
    {
-    "count": 124026,
-    "id": "12496",
-    "name": "Tai Felton",
-    "pos": "WR",
-    "rostered_by": null,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 276.0,
-     "pts_ppr": 24.7,
-     "rec": 12.0,
-     "rec_tgt": 25.0,
-     "rec_yd": 116.0,
-     "rush_att": 1.0,
-     "rush_yd": 11.0,
-     "snap_pct": 40,
-     "tm_off_snp": 685.0
-    },
-    "team": "MIN"
-   },
-   {
-    "count": 121374,
+    "count": 130140,
     "id": "6130",
     "name": "Devin Singletary",
     "pos": "RB",
@@ -4939,7 +4869,29 @@
     "team": "NYG"
    },
    {
-    "count": 121140,
+    "count": 129012,
+    "id": "11563",
+    "name": "Bo Nix",
+    "pos": "QB",
+    "rostered_by": "dleach16",
+    "season": {
+     "gp": 11.0,
+     "off_snp": 709.0,
+     "pass_att": 362.0,
+     "pass_int": 7.0,
+     "pass_td": 12.0,
+     "pass_yd": 2124.0,
+     "pts_ppr": 150.76,
+     "rush_att": 44.0,
+     "rush_td": 2.0,
+     "rush_yd": 128.0,
+     "snap_pct": 100,
+     "tm_off_snp": 709.0
+    },
+    "team": "DEN"
+   },
+   {
+    "count": 128736,
     "id": "421",
     "name": "Matthew Stafford",
     "pos": "QB",
@@ -4960,47 +4912,7 @@
     "team": "LAR"
    },
    {
-    "count": 120520,
-    "id": "12492",
-    "name": "Pat Bryant",
-    "pos": "WR",
-    "rostered_by": "kitano",
-    "season": {
-     "gp": 7.0,
-     "off_snp": 275.0,
-     "pts_ppr": 61.9,
-     "rec": 20.0,
-     "rec_td": 2.0,
-     "rec_tgt": 28.0,
-     "rec_yd": 263.0,
-     "rush_att": 1.0,
-     "rush_yd": 16.0,
-     "snap_pct": 59,
-     "tm_off_snp": 464.0
-    },
-    "team": "DEN"
-   },
-   {
-    "count": 119934,
-    "id": "5045",
-    "name": "Courtland Sutton",
-    "pos": "WR",
-    "rostered_by": null,
-    "season": {
-     "gp": 11.0,
-     "off_snp": 542.0,
-     "pts_ppr": 65.0,
-     "rec": 26.0,
-     "rec_td": 2.0,
-     "rec_tgt": 56.0,
-     "rec_yd": 270.0,
-     "snap_pct": 76,
-     "tm_off_snp": 709.0
-    },
-    "team": "DEN"
-   },
-   {
-    "count": 117488,
+    "count": 127832,
     "id": "13296",
     "name": "Caleb Douglas",
     "pos": "WR",
@@ -5019,7 +4931,46 @@
     "team": "MIA"
    },
    {
-    "count": 116872,
+    "count": 126750,
+    "id": "12496",
+    "name": "Tai Felton",
+    "pos": "WR",
+    "rostered_by": null,
+    "season": {
+     "gp": 11.0,
+     "off_snp": 276.0,
+     "pts_ppr": 24.7,
+     "rec": 12.0,
+     "rec_tgt": 25.0,
+     "rec_yd": 116.0,
+     "rush_att": 1.0,
+     "rush_yd": 11.0,
+     "snap_pct": 40,
+     "tm_off_snp": 685.0
+    },
+    "team": "MIN"
+   },
+   {
+    "count": 126720,
+    "id": "5045",
+    "name": "Courtland Sutton",
+    "pos": "WR",
+    "rostered_by": null,
+    "season": {
+     "gp": 11.0,
+     "off_snp": 542.0,
+     "pts_ppr": 65.0,
+     "rec": 26.0,
+     "rec_td": 2.0,
+     "rec_tgt": 56.0,
+     "rec_yd": 270.0,
+     "snap_pct": 76,
+     "tm_off_snp": 709.0
+    },
+    "team": "DEN"
+   },
+   {
+    "count": 122304,
     "id": "1166",
     "name": "Kirk Cousins",
     "pos": "QB",
@@ -5041,7 +4992,7 @@
     "team": "MIN"
    },
    {
-    "count": 112226,
+    "count": 115238,
     "id": "12483",
     "name": "Jack Bech",
     "pos": "WR",
