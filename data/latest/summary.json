@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T11:40:14+00:00",
+ "fetched_at": "2026-12-04T19:23:55+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -206,7 +206,6 @@
    },
    {
     "id": "2505",
-    "inj": "Questionable (Knee)",
     "name": "Darren Waller",
     "pos": "TE",
     "season": {
@@ -268,8 +267,7 @@
    }
   ],
   "lineup_flags": [
-   "WR Mike Evans is Questionable (Achilles)",
-   "TE Darren Waller is Questionable (Knee)"
+   "WR Mike Evans is Questionable (Achilles)"
   ],
   "owner": "mvlzqz",
   "owner_id": "1134465499829592064",
@@ -597,6 +595,26 @@
      "team": "MIN"
     },
     {
+     "id": "12481",
+     "inj": "Questionable (Calf)",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 414.0,
+      "pts_ppr": 110.7,
+      "rec": 18.0,
+      "rec_tgt": 24.0,
+      "rec_yd": 144.0,
+      "rush_att": 143.0,
+      "rush_td": 4.0,
+      "rush_yd": 583.0,
+      "snap_pct": 61,
+      "tm_off_snp": 681.0
+     },
+     "team": "NYG"
+    },
+    {
      "id": "3214",
      "name": "Hunter Henry",
      "pos": "TE",
@@ -631,47 +649,9 @@
       "tm_off_snp": 513.0
      },
      "team": "WAS"
-    },
-    {
-     "id": "9220",
-     "name": "Evan Hull",
-     "pos": "RB",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 5.0,
-      "pts_ppr": 0.3,
-      "rec_tgt": 1.0,
-      "rush_att": 2.0,
-      "rush_yd": 3.0,
-      "snap_pct": 1,
-      "tm_off_snp": 439.0
-     },
-     "team": "ARI"
     }
    ],
    "ir": [
-    {
-     "id": "12489",
-     "inj": "IR (Knee)",
-     "name": "RJ Harvey",
-     "pos": "RB",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 142.0,
-      "pts_ppr": 67.4,
-      "rec": 25.0,
-      "rec_td": 1.0,
-      "rec_tgt": 28.0,
-      "rec_yd": 217.0,
-      "rush_att": 24.0,
-      "rush_td": 1.0,
-      "rush_yd": 87.0,
-      "snap_pct": 39,
-      "tm_off_snp": 366.0
-     },
-     "status": "Inactive",
-     "team": "DEN"
-    },
     {
      "id": "5927",
      "inj": "IR (Knee)",
@@ -718,25 +698,27 @@
      "team": "BUF"
     },
     {
-     "id": "12481",
-     "inj": "Questionable (Calf)",
-     "name": "Cam Skattebo",
+     "id": "12489",
+     "inj": "IR (Knee)",
+     "name": "RJ Harvey",
      "pos": "RB",
      "season": {
-      "gp": 10.0,
-      "off_snp": 414.0,
-      "pts_ppr": 110.7,
-      "rec": 18.0,
-      "rec_tgt": 24.0,
-      "rec_yd": 144.0,
-      "rush_att": 143.0,
-      "rush_td": 4.0,
-      "rush_yd": 583.0,
-      "snap_pct": 61,
-      "tm_off_snp": 681.0
+      "gp": 6.0,
+      "off_snp": 142.0,
+      "pts_ppr": 67.4,
+      "rec": 25.0,
+      "rec_td": 1.0,
+      "rec_tgt": 28.0,
+      "rec_yd": 217.0,
+      "rush_att": 24.0,
+      "rush_td": 1.0,
+      "rush_yd": 87.0,
+      "snap_pct": 39,
+      "tm_off_snp": 366.0
      },
      "slot": "RB",
-     "team": "NYG"
+     "status": "Inactive",
+     "team": "DEN"
     },
     {
      "id": "4147",
@@ -823,7 +805,7 @@
     },
     {
      "id": "12540",
-     "inj": "Questionable (Shoulder)",
+     "inj": "Out (Shoulder)",
      "name": "Chimere Dike",
      "pos": "WR",
      "season": {
@@ -867,9 +849,9 @@
     }
    ],
    "lineup_flags": [
-    "RB Cam Skattebo is Questionable (Calf)",
+    "RB RJ Harvey is IR (Knee)",
     "WR KC Concepcion Jr. is Questionable (Hamstring)",
-    "FLEX Chimere Dike is Questionable (Shoulder)"
+    "FLEX Chimere Dike is Out (Shoulder)"
    ],
    "owner": "nusskyle",
    "owner_id": "1129838942104412160",
@@ -889,7 +871,6 @@
     "4984",
     "5927",
     "6786",
-    "9220",
     "SF"
    ],
    "record": "6-6",
@@ -3226,7 +3207,6 @@
     },
     {
      "id": "2505",
-     "inj": "Questionable (Knee)",
      "name": "Darren Waller",
      "pos": "TE",
      "season": {
@@ -3288,8 +3268,7 @@
     }
    ],
    "lineup_flags": [
-    "WR Mike Evans is Questionable (Achilles)",
-    "TE Darren Waller is Questionable (Knee)"
+    "WR Mike Evans is Questionable (Achilles)"
    ],
    "owner": "mvlzqz",
    "owner_id": "1134465499829592064",
@@ -3649,23 +3628,6 @@
      "team": "PHI"
     },
     {
-     "id": "11631",
-     "name": "Brian Thomas Jr.",
-     "pos": "WR",
-     "season": {
-      "gp": 11.0,
-      "off_snp": 325.0,
-      "pts_ppr": 50.1,
-      "rec": 15.0,
-      "rec_td": 3.0,
-      "rec_tgt": 31.0,
-      "rec_yd": 171.0,
-      "snap_pct": 47,
-      "tm_off_snp": 696.0
-     },
-     "team": "JAX"
-    },
-    {
      "id": "13274",
      "name": "Germie Bernard",
      "pos": "WR",
@@ -3683,39 +3645,6 @@
       "tm_off_snp": 713.0
      },
      "team": "PIT"
-    },
-    {
-     "id": "6819",
-     "inj": "Questionable (Foot)",
-     "name": "Michael Pittman Jr.",
-     "pos": "WR",
-     "season": {
-      "gp": 4.0,
-      "off_snp": 174.0,
-      "pts_ppr": 17.6,
-      "rec": 8.0,
-      "rec_tgt": 14.0,
-      "rec_yd": 96.0,
-      "snap_pct": 70,
-      "tm_off_snp": 249.0
-     },
-     "team": "PIT"
-    }
-   ],
-   "ir": [
-    {
-     "id": "13417",
-     "inj": "IR (Ankle)",
-     "name": "De'Zhaun Stribling",
-     "pos": "WR",
-     "season": {
-      "gp": 1.0,
-      "off_snp": 21.0,
-      "snap_pct": 32,
-      "tm_off_snp": 65.0
-     },
-     "status": "Inactive",
-     "team": "SF"
     },
     {
      "id": "9487",
@@ -3736,6 +3665,43 @@
       "tm_off_snp": 637.0
      },
      "team": "JAX"
+    }
+   ],
+   "ir": [
+    {
+     "id": "13417",
+     "inj": "IR (Ankle)",
+     "name": "De'Zhaun Stribling",
+     "pos": "WR",
+     "season": {
+      "gp": 1.0,
+      "off_snp": 21.0,
+      "snap_pct": 32,
+      "tm_off_snp": 65.0
+     },
+     "status": "Inactive",
+     "team": "SF"
+    },
+    {
+     "id": "9225",
+     "inj": "IR (Abdomen)",
+     "name": "Tank Bigsby",
+     "pos": "RB",
+     "season": {
+      "gp": 4.0,
+      "off_snp": 63.0,
+      "pts_ppr": 17.1,
+      "rec": 3.0,
+      "rec_tgt": 4.0,
+      "rec_yd": 10.0,
+      "rush_att": 28.0,
+      "rush_td": 1.0,
+      "rush_yd": 91.0,
+      "snap_pct": 26,
+      "tm_off_snp": 242.0
+     },
+     "status": "Inactive",
+     "team": "PHI"
     }
    ],
    "lineup": [
@@ -3917,16 +3883,15 @@
     "11566",
     "11577",
     "11586",
-    "11631",
     "12506",
     "13274",
     "13417",
     "2449",
     "4866",
     "6083",
-    "6819",
     "7569",
     "8112",
+    "9225",
     "9487",
     "MIN"
    ],

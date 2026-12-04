@@ -4,6 +4,22 @@
  "injury_baseline": "2026-12-03_1249Z",
  "injury_changes": [
   {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Darren Waller",
+   "to": null
+  },
+  {
+   "body_part": "Shoulder",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "nusskyle",
+   "player": "Chimere Dike",
+   "to": "Out"
+  },
+  {
    "body_part": "Hip",
    "from": null,
    "mine": false,
@@ -44,14 +60,6 @@
    "to": null
   },
   {
-   "body_part": "Foot",
-   "from": null,
-   "mine": false,
-   "owner": "wmont",
-   "player": "Michael Pittman Jr.",
-   "to": "Questionable"
-  },
-  {
    "body_part": null,
    "from": "Questionable",
    "mine": false,
@@ -62,6 +70,15 @@
  ],
  "my_team_changed": true,
  "rosters": [
+  {
+   "added": [],
+   "dropped": [
+    "Evan Hull"
+   ],
+   "moved_to_ir": [],
+   "owner": "nusskyle",
+   "roster_id": 2
+  },
   {
    "added": [
     "Adonai Mitchell"
@@ -90,6 +107,20 @@
    "moved_to_ir": [],
    "owner": "mvlzqz",
    "roster_id": 10
+  },
+  {
+   "added": [
+    "Tank Bigsby"
+   ],
+   "dropped": [
+    "Brian Thomas Jr.",
+    "Michael Pittman Jr."
+   ],
+   "moved_to_ir": [
+    "Tank Bigsby"
+   ],
+   "owner": "wmont",
+   "roster_id": 12
   }
  ],
  "since": "2026-12-03T12:49:42+00:00",
