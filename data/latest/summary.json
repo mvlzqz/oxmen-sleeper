@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T11:40:13+00:00",
+ "fetched_at": "2026-12-05T18:54:50+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -2173,7 +2173,28 @@
      "team": "BUF"
     }
    ],
-   "ir": [],
+   "ir": [
+    {
+     "id": "5022",
+     "inj": "Out (Shoulder)",
+     "name": "Dallas Goedert",
+     "pos": "TE",
+     "season": {
+      "gp": 9.0,
+      "off_snp": 382.0,
+      "pts_ppr": 80.7,
+      "rec": 33.0,
+      "rec_td": 2.0,
+      "rec_tgt": 45.0,
+      "rec_yd": 355.0,
+      "rush_att": 1.0,
+      "rush_yd": 2.0,
+      "snap_pct": 66,
+      "tm_off_snp": 575.0
+     },
+     "team": "PHI"
+    }
+   ],
    "lineup": [
     {
      "id": "11563",
@@ -2275,25 +2296,25 @@
      "team": "KC"
     },
     {
-     "id": "5022",
-     "inj": "Out (Shoulder)",
-     "name": "Dallas Goedert",
+     "id": "11603",
+     "name": "AJ Barner",
      "pos": "TE",
      "season": {
-      "gp": 9.0,
-      "off_snp": 382.0,
-      "pts_ppr": 80.7,
-      "rec": 33.0,
-      "rec_td": 2.0,
-      "rec_tgt": 45.0,
-      "rec_yd": 355.0,
-      "rush_att": 1.0,
-      "rush_yd": 2.0,
-      "snap_pct": 66,
-      "tm_off_snp": 575.0
+      "gp": 11.0,
+      "off_snp": 632.0,
+      "pts_ppr": 73.3,
+      "rec": 30.0,
+      "rec_td": 1.0,
+      "rec_tgt": 47.0,
+      "rec_yd": 245.0,
+      "rush_att": 7.0,
+      "rush_td": 2.0,
+      "rush_yd": 8.0,
+      "snap_pct": 88,
+      "tm_off_snp": 718.0
      },
      "slot": "TE",
-     "team": "PHI"
+     "team": "SEA"
     },
     {
      "id": "11632",
@@ -2339,7 +2360,6 @@
     }
    ],
    "lineup_flags": [
-    "TE Dallas Goedert is Out (Shoulder)",
     "FLEX Malik Nabers is Questionable (Heel)"
    ],
    "owner": "dleach16",
@@ -2350,6 +2370,7 @@
     "10229",
     "11539",
     "11563",
+    "11603",
     "11632",
     "12527",
     "12534",
@@ -3383,7 +3404,6 @@
       "snap_pct": 58,
       "tm_off_snp": 408.0
      },
-     "status": "Inactive",
      "team": "NE"
     }
    ],
@@ -3778,7 +3798,6 @@
     },
     {
      "id": "12506",
-     "inj": "Questionable (Concussion)",
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "season": {
@@ -3841,9 +3860,7 @@
      "team": "MIN"
     }
    ],
-   "lineup_flags": [
-    "TE Harold Fannin Jr. is Questionable (Concussion)"
-   ],
+   "lineup_flags": [],
    "owner": "wmont",
    "owner_id": "1135271814399246336",
    "pa": 1422.52,
