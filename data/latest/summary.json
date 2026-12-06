@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T11:40:13+00:00",
+ "fetched_at": "2026-12-06T18:50:46+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -187,7 +187,6 @@
    },
    {
     "id": "2216",
-    "inj": "Questionable (Achilles)",
     "name": "Mike Evans",
     "pos": "WR",
     "season": {
@@ -224,6 +223,7 @@
    },
    {
     "id": "8148",
+    "inj": "Questionable (Arm)",
     "name": "Jameson Williams",
     "pos": "WR",
     "season": {
@@ -267,7 +267,7 @@
    }
   ],
   "lineup_flags": [
-   "WR Mike Evans is Questionable (Achilles)"
+   "FLEX Jameson Williams is Questionable (Arm)"
   ],
   "owner": "mvlzqz",
   "owner_id": "1134465499829592064",
@@ -296,10 +296,10 @@
   "waiver_position": 10
  },
  "opponent_this_week": {
-  "my_points": 0.0,
+  "my_points": 3.6,
   "owner": "nusskyle",
   "roster_id": 2,
-  "their_points": 0.0
+  "their_points": 27.4
  },
  "rosters": [
   {
@@ -447,7 +447,6 @@
     },
     {
      "id": "8167",
-     "inj": "Questionable (Concussion)",
      "name": "Christian Watson",
      "pos": "WR",
      "season": {
@@ -544,9 +543,7 @@
      "team": "CIN"
     }
    ],
-   "lineup_flags": [
-    "WR Christian Watson is Questionable (Concussion)"
-   ],
+   "lineup_flags": [],
    "owner": "coltierney",
    "owner_id": "1028748479369187328",
    "pa": 1366.46,
@@ -615,6 +612,44 @@
      "team": "NYG"
     },
     {
+     "id": "3214",
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "season": {
+      "gp": 11.0,
+      "off_snp": 446.0,
+      "pts_ppr": 93.1,
+      "rec": 39.0,
+      "rec_td": 2.0,
+      "rec_tgt": 45.0,
+      "rec_yd": 421.0,
+      "snap_pct": 64,
+      "tm_off_snp": 701.0
+     },
+     "team": "NE"
+    },
+    {
+     "id": "4037",
+     "inj": "Questionable (Shoulder)",
+     "name": "Chris Godwin Jr.",
+     "pos": "WR",
+     "season": {
+      "gp": 11.0,
+      "off_snp": 614.0,
+      "pts_ppr": 71.1,
+      "rec": 37.0,
+      "rec_tgt": 49.0,
+      "rec_yd": 311.0,
+      "rush_att": 4.0,
+      "rush_yd": 30.0,
+      "snap_pct": 84,
+      "tm_off_snp": 732.0
+     },
+     "team": "TB"
+    }
+   ],
+   "ir": [
+    {
      "id": "12540",
      "inj": "IR (Shoulder)",
      "name": "Chimere Dike",
@@ -635,26 +670,6 @@
      "status": "Inactive",
      "team": "TEN"
     },
-    {
-     "id": "4663",
-     "name": "Austin Ekeler",
-     "pos": "RB",
-     "season": {
-      "gp": 8.0,
-      "off_snp": 151.0,
-      "pts_ppr": 42.6,
-      "rec": 14.0,
-      "rec_tgt": 19.0,
-      "rec_yd": 86.0,
-      "rush_att": 46.0,
-      "rush_yd": 180.0,
-      "snap_pct": 29,
-      "tm_off_snp": 513.0
-     },
-     "team": "WAS"
-    }
-   ],
-   "ir": [
     {
      "id": "5927",
      "inj": "IR (Knee)",
@@ -701,26 +716,23 @@
      "team": "BUF"
     },
     {
-     "id": "12489",
-     "inj": "Questionable (Knee)",
-     "name": "RJ Harvey",
+     "id": "4663",
+     "name": "Austin Ekeler",
      "pos": "RB",
      "season": {
-      "gp": 6.0,
-      "off_snp": 142.0,
-      "pts_ppr": 67.4,
-      "rec": 25.0,
-      "rec_td": 1.0,
-      "rec_tgt": 28.0,
-      "rec_yd": 217.0,
-      "rush_att": 24.0,
-      "rush_td": 1.0,
-      "rush_yd": 87.0,
-      "snap_pct": 39,
-      "tm_off_snp": 366.0
+      "gp": 8.0,
+      "off_snp": 151.0,
+      "pts_ppr": 42.6,
+      "rec": 14.0,
+      "rec_tgt": 19.0,
+      "rec_yd": 86.0,
+      "rush_att": 46.0,
+      "rush_yd": 180.0,
+      "snap_pct": 29,
+      "tm_off_snp": 513.0
      },
      "slot": "RB",
-     "team": "DEN"
+     "team": "WAS"
     },
     {
      "id": "4147",
@@ -805,22 +817,26 @@
      "team": "DET"
     },
     {
-     "id": "3214",
-     "name": "Hunter Henry",
-     "pos": "TE",
+     "id": "12489",
+     "inj": "Questionable (Knee)",
+     "name": "RJ Harvey",
+     "pos": "RB",
      "season": {
-      "gp": 11.0,
-      "off_snp": 446.0,
-      "pts_ppr": 93.1,
-      "rec": 39.0,
-      "rec_td": 2.0,
-      "rec_tgt": 45.0,
-      "rec_yd": 421.0,
-      "snap_pct": 64,
-      "tm_off_snp": 701.0
+      "gp": 6.0,
+      "off_snp": 142.0,
+      "pts_ppr": 67.4,
+      "rec": 25.0,
+      "rec_td": 1.0,
+      "rec_tgt": 28.0,
+      "rec_yd": 217.0,
+      "rush_att": 24.0,
+      "rush_td": 1.0,
+      "rush_yd": 87.0,
+      "snap_pct": 39,
+      "tm_off_snp": 366.0
      },
      "slot": "FLEX",
-     "team": "NE"
+     "team": "DEN"
     },
     {
      "id": "11533",
@@ -847,7 +863,7 @@
     }
    ],
    "lineup_flags": [
-    "RB RJ Harvey is Questionable (Knee)"
+    "FLEX RJ Harvey is Questionable (Knee)"
    ],
    "owner": "nusskyle",
    "owner_id": "1129838942104412160",
@@ -862,6 +878,7 @@
     "12540",
     "13298",
     "3214",
+    "4037",
     "4147",
     "4663",
     "4984",
@@ -991,7 +1008,6 @@
    "lineup": [
     {
      "id": "6770",
-     "inj": "Questionable (Ankle)",
      "name": "Joe Burrow",
      "pos": "QB",
      "season": {
@@ -1054,7 +1070,6 @@
     },
     {
      "id": "12501",
-     "inj": "Questionable (Ankle)",
      "name": "Matthew Golden",
      "pos": "WR",
      "season": {
@@ -1154,10 +1169,7 @@
      "team": "PHI"
     }
    ],
-   "lineup_flags": [
-    "QB Joe Burrow is Questionable (Ankle)",
-    "WR Matthew Golden is Questionable (Ankle)"
-   ],
+   "lineup_flags": [],
    "owner": "PawtucketPatriot",
    "owner_id": "1129839158073237504",
    "pa": 1324.88,
@@ -2114,7 +2126,6 @@
     },
     {
      "id": "13346",
-     "inj": "Questionable (Quadriceps)",
      "name": "Denzel Boston",
      "pos": "WR",
      "season": {
@@ -2132,7 +2143,6 @@
     },
     {
      "id": "6797",
-     "inj": "Questionable (Concussion)",
      "name": "Justin Herbert",
      "pos": "QB",
      "season": {
@@ -2317,7 +2327,6 @@
     },
     {
      "id": "11632",
-     "inj": "Questionable (Heel)",
      "name": "Malik Nabers",
      "pos": "WR",
      "season": {
@@ -2358,9 +2367,7 @@
      "team": "KC"
     }
    ],
-   "lineup_flags": [
-    "FLEX Malik Nabers is Questionable (Heel)"
-   ],
+   "lineup_flags": [],
    "owner": "dleach16",
    "owner_id": "1130197213680058368",
    "pa": 1274.54,
@@ -2555,7 +2562,6 @@
     },
     {
      "id": "5850",
-     "inj": "Questionable (Finger)",
      "name": "Josh Jacobs",
      "pos": "RB",
      "season": {
@@ -2679,9 +2685,7 @@
      "team": "WAS"
     }
    ],
-   "lineup_flags": [
-    "RB Josh Jacobs is Questionable (Finger)"
-   ],
+   "lineup_flags": [],
    "owner": "NikoGs",
    "owner_id": "1130659599352180736",
    "pa": 1390.04,
@@ -3180,7 +3184,6 @@
     },
     {
      "id": "2216",
-     "inj": "Questionable (Achilles)",
      "name": "Mike Evans",
      "pos": "WR",
      "season": {
@@ -3217,6 +3220,7 @@
     },
     {
      "id": "8148",
+     "inj": "Questionable (Arm)",
      "name": "Jameson Williams",
      "pos": "WR",
      "season": {
@@ -3260,7 +3264,7 @@
     }
    ],
    "lineup_flags": [
-    "WR Mike Evans is Questionable (Achilles)"
+    "FLEX Jameson Williams is Questionable (Arm)"
    ],
    "owner": "mvlzqz",
    "owner_id": "1134465499829592064",
@@ -3292,7 +3296,7 @@
    "bench": [
     {
      "id": "6801",
-     "inj": "Questionable (Hamstring)",
+     "inj": "Out (Hamstring)",
      "name": "Tee Higgins",
      "pos": "WR",
      "season": {
@@ -3637,6 +3641,17 @@
      "team": "PIT"
     },
     {
+     "id": "6083",
+     "name": "Matt Gay",
+     "pos": "K",
+     "season": {
+      "gp": 12.0,
+      "pts_ppr": 115.0,
+      "tm_off_snp": 776.0
+     },
+     "team": "LV"
+    },
+    {
      "id": "9487",
      "inj": "Out (Shoulder)",
      "name": "Parker Washington",
@@ -3697,6 +3712,7 @@
    "lineup": [
     {
      "id": "11566",
+     "inj": "Questionable (Ankle)",
      "name": "Jayden Daniels",
      "pos": "QB",
      "season": {
@@ -3817,6 +3833,7 @@
     },
     {
      "id": "8112",
+     "inj": "Questionable (Arm)",
      "name": "Drake London",
      "pos": "WR",
      "season": {
@@ -3836,16 +3853,16 @@
      "team": "ATL"
     },
     {
-     "id": "6083",
-     "name": "Matt Gay",
+     "id": "2747",
+     "name": "Jason Myers",
      "pos": "K",
      "season": {
-      "gp": 12.0,
-      "pts_ppr": 115.0,
-      "tm_off_snp": 776.0
+      "gp": 11.0,
+      "pts_ppr": 81.0,
+      "tm_off_snp": 718.0
      },
      "slot": "K",
-     "team": "LV"
+     "team": "SEA"
     },
     {
      "id": "MIN",
@@ -3859,7 +3876,10 @@
      "team": "MIN"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "QB Jayden Daniels is Questionable (Ankle)",
+    "FLEX Drake London is Questionable (Arm)"
+   ],
    "owner": "wmont",
    "owner_id": "1135271814399246336",
    "pa": 1422.52,
@@ -3872,6 +3892,7 @@
     "13274",
     "13417",
     "2449",
+    "2747",
     "4866",
     "6083",
     "7569",
@@ -3928,6 +3949,26 @@
      "team": "NE"
     },
     {
+     "id": "13286",
+     "inj": "Out (Knee - ACL)",
+     "name": "Jadarian Price",
+     "pos": "RB",
+     "season": {
+      "gp": 7.0,
+      "off_snp": 159.0,
+      "pts_ppr": 47.3,
+      "rec": 12.0,
+      "rec_tgt": 17.0,
+      "rec_yd": 98.0,
+      "rush_att": 64.0,
+      "rush_td": 1.0,
+      "rush_yd": 235.0,
+      "snap_pct": 36,
+      "tm_off_snp": 441.0
+     },
+     "team": "SEA"
+    },
+    {
      "id": "13293",
      "name": "Ja'Kobi Lane",
      "pos": "WR",
@@ -3942,26 +3983,6 @@
       "tm_off_snp": 495.0
      },
      "team": "BAL"
-    },
-    {
-     "id": "6130",
-     "name": "Devin Singletary",
-     "pos": "RB",
-     "season": {
-      "gp": 8.0,
-      "off_snp": 194.0,
-      "pts_ppr": 44.6,
-      "rec": 11.0,
-      "rec_td": 1.0,
-      "rec_tgt": 14.0,
-      "rec_yd": 68.0,
-      "rush_att": 49.0,
-      "rush_td": 1.0,
-      "rush_yd": 148.0,
-      "snap_pct": 37,
-      "tm_off_snp": 528.0
-     },
-     "team": "NYG"
     }
    ],
    "ir": [
@@ -4109,25 +4130,25 @@
      "team": "BUF"
     },
     {
-     "id": "13286",
-     "inj": "Out (Knee - ACL)",
-     "name": "Jadarian Price",
+     "id": "6130",
+     "name": "Devin Singletary",
      "pos": "RB",
      "season": {
-      "gp": 7.0,
-      "off_snp": 159.0,
-      "pts_ppr": 47.3,
-      "rec": 12.0,
-      "rec_tgt": 17.0,
-      "rec_yd": 98.0,
-      "rush_att": 64.0,
+      "gp": 8.0,
+      "off_snp": 194.0,
+      "pts_ppr": 44.6,
+      "rec": 11.0,
+      "rec_td": 1.0,
+      "rec_tgt": 14.0,
+      "rec_yd": 68.0,
+      "rush_att": 49.0,
       "rush_td": 1.0,
-      "rush_yd": 235.0,
-      "snap_pct": 36,
-      "tm_off_snp": 441.0
+      "rush_yd": 148.0,
+      "snap_pct": 37,
+      "tm_off_snp": 528.0
      },
      "slot": "FLEX",
-     "team": "SEA"
+     "team": "NYG"
     },
     {
      "id": "5189",
@@ -4153,9 +4174,7 @@
      "team": "SEA"
     }
    ],
-   "lineup_flags": [
-    "FLEX Jadarian Price is Out (Knee - ACL)"
-   ],
+   "lineup_flags": [],
    "owner": "phile2211",
    "owner_id": "1257752308066820096",
    "pa": 1383.38,
@@ -4370,7 +4389,6 @@
     },
     {
      "id": "13279",
-     "inj": "Questionable (Shoulder)",
      "name": "Carnell Tate",
      "pos": "WR",
      "season": {
@@ -4449,9 +4467,7 @@
      "team": "CHI"
     }
    ],
-   "lineup_flags": [
-    "WR Carnell Tate is Questionable (Shoulder)"
-   ],
+   "lineup_flags": [],
    "owner": "chopkins30",
    "owner_id": "1258779579946897408",
    "pa": 1523.14,

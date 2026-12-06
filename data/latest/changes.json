@@ -1,8 +1,24 @@
 {
- "baseline": "2026-12-05_1140Z",
+ "baseline": "2026-12-05_1854Z",
  "first_run": false,
- "injury_baseline": "2026-12-05_1140Z",
+ "injury_baseline": "2026-12-05_1854Z",
  "injury_changes": [
+  {
+   "body_part": "Arm",
+   "from": null,
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Jameson Williams",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Mike Evans",
+   "to": null
+  },
   {
    "body_part": null,
    "from": "Questionable",
@@ -12,12 +28,36 @@
    "to": null
   },
   {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "chopkins30",
+   "player": "Carnell Tate",
+   "to": null
+  },
+  {
    "body_part": "Shoulder",
    "from": "Out",
    "mine": false,
    "owner": "nusskyle",
    "player": "Chimere Dike",
    "to": "IR"
+  },
+  {
+   "body_part": "Shoulder",
+   "from": null,
+   "mine": false,
+   "owner": "nusskyle",
+   "player": "Chris Godwin Jr.",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "coltierney",
+   "player": "Christian Watson",
+   "to": null
   },
   {
    "body_part": null,
@@ -31,9 +71,17 @@
    "body_part": null,
    "from": "Questionable",
    "mine": false,
-   "owner": "wmont",
-   "player": "Harold Fannin Jr.",
+   "owner": "dleach16",
+   "player": "Denzel Boston",
    "to": null
+  },
+  {
+   "body_part": "Arm",
+   "from": null,
+   "mine": false,
+   "owner": "wmont",
+   "player": "Drake London",
+   "to": "Questionable"
   },
   {
    "body_part": "Knee - ACL",
@@ -42,6 +90,54 @@
    "owner": "phile2211",
    "player": "Jadarian Price",
    "to": "Out"
+  },
+  {
+   "body_part": "Ankle",
+   "from": null,
+   "mine": false,
+   "owner": "wmont",
+   "player": "Jayden Daniels",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "PawtucketPatriot",
+   "player": "Joe Burrow",
+   "to": null
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "NikoGs",
+   "player": "Josh Jacobs",
+   "to": null
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "dleach16",
+   "player": "Justin Herbert",
+   "to": null
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "dleach16",
+   "player": "Malik Nabers",
+   "to": null
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "PawtucketPatriot",
+   "player": "Matthew Golden",
+   "to": null
   },
   {
    "body_part": "Knee",
@@ -58,10 +154,29 @@
    "owner": "erictheleghel",
    "player": "Romeo Doubs",
    "to": "Questionable"
+  },
+  {
+   "body_part": "Hamstring",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "erictheleghel",
+   "player": "Tee Higgins",
+   "to": "Out"
   }
  ],
- "my_team_changed": false,
+ "my_team_changed": true,
  "rosters": [
+  {
+   "added": [
+    "Chris Godwin Jr."
+   ],
+   "dropped": [],
+   "moved_to_ir": [
+    "Chimere Dike"
+   ],
+   "owner": "nusskyle",
+   "roster_id": 2
+  },
   {
    "added": [
     "Emanuel Wilson"
@@ -77,16 +192,14 @@
   },
   {
    "added": [
-    "AJ Barner"
+    "Jason Myers"
    ],
    "dropped": [],
-   "moved_to_ir": [
-    "Dallas Goedert"
-   ],
-   "owner": "dleach16",
-   "roster_id": 7
+   "moved_to_ir": [],
+   "owner": "wmont",
+   "roster_id": 12
   }
  ],
- "since": "2026-12-05T11:40:13+00:00",
+ "since": "2026-12-05T18:54:50+00:00",
  "waiver_moves": []
 }
