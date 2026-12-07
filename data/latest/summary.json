@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T11:40:15+00:00",
+ "fetched_at": "2026-12-07T23:59:17+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -926,6 +926,7 @@
     },
     {
      "id": "9756",
+     "inj": "Questionable (Thumb)",
      "name": "Jordan Addison",
      "pos": "WR",
      "season": {
@@ -1021,6 +1022,7 @@
     },
     {
      "id": "8150",
+     "inj": "Questionable (Toe)",
      "name": "Kyren Williams",
      "pos": "RB",
      "season": {
@@ -1163,6 +1165,7 @@
     }
    ],
    "lineup_flags": [
+    "RB Kyren Williams is Questionable (Toe)",
     "WR Matthew Golden is Questionable (Ankle)"
    ],
    "owner": "PawtucketPatriot",
@@ -2715,24 +2718,6 @@
   {
    "bench": [
     {
-     "id": "11583",
-     "name": "Jonathon Brooks",
-     "pos": "RB",
-     "season": {
-      "gp": 3.0,
-      "off_snp": 33.0,
-      "pts_ppr": 12.1,
-      "rec": 4.0,
-      "rec_tgt": 5.0,
-      "rec_yd": 47.0,
-      "rush_att": 11.0,
-      "rush_yd": 34.0,
-      "snap_pct": 25,
-      "tm_off_snp": 134.0
-     },
-     "team": "CAR"
-    },
-    {
      "id": "13394",
      "name": "Josh Cameron",
      "pos": "WR",
@@ -2746,6 +2731,25 @@
       "rec_yd": 307.0,
       "snap_pct": 40,
       "tm_off_snp": 696.0
+     },
+     "team": "JAX"
+    },
+    {
+     "id": "6806",
+     "name": "J.K. Dobbins",
+     "pos": "RB",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 199.0,
+      "pts_ppr": 62.5,
+      "rec": 9.0,
+      "rec_tgt": 10.0,
+      "rec_yd": 31.0,
+      "rush_att": 99.0,
+      "rush_td": 3.0,
+      "rush_yd": 324.0,
+      "snap_pct": 31,
+      "tm_off_snp": 638.0
      },
      "team": "JAX"
     },
@@ -2978,13 +2982,13 @@
    "pf": 1272.74,
    "player_ids": [
     "10219",
-    "11583",
     "12517",
     "12526",
     "13394",
     "1945",
     "4892",
     "5844",
+    "6806",
     "7543",
     "7547",
     "7588",
