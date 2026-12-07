@@ -1,7 +1,7 @@
 {
- "baseline": "2026-12-05_1854Z",
+ "baseline": "2026-12-06_1140Z",
  "first_run": false,
- "injury_baseline": "2026-12-05_1854Z",
+ "injury_baseline": "2026-12-06_1140Z",
  "injury_changes": [
   {
    "body_part": "Arm",
@@ -28,12 +28,12 @@
    "to": "Questionable"
   },
   {
-   "body_part": null,
-   "from": "Questionable",
+   "body_part": "Finger",
+   "from": null,
    "mine": false,
-   "owner": "chopkins30",
-   "player": "Brock Purdy",
-   "to": null
+   "owner": "phile2211",
+   "player": "Caleb Williams",
+   "to": "Questionable"
   },
   {
    "body_part": null,
@@ -42,14 +42,6 @@
    "owner": "chopkins30",
    "player": "Carnell Tate",
    "to": null
-  },
-  {
-   "body_part": "Shoulder",
-   "from": "Out",
-   "mine": false,
-   "owner": "nusskyle",
-   "player": "Chimere Dike",
-   "to": "IR"
   },
   {
    "body_part": "Shoulder",
@@ -65,14 +57,6 @@
    "mine": false,
    "owner": "coltierney",
    "player": "Christian Watson",
-   "to": null
-  },
-  {
-   "body_part": null,
-   "from": "Questionable",
-   "mine": false,
-   "owner": "phile2211",
-   "player": "Cooper Kupp",
    "to": null
   },
   {
@@ -98,14 +82,6 @@
    "owner": "wmont",
    "player": "Drake London",
    "to": "Questionable"
-  },
-  {
-   "body_part": "Knee - ACL",
-   "from": "Questionable",
-   "mine": false,
-   "owner": "phile2211",
-   "player": "Jadarian Price",
-   "to": "Out"
   },
   {
    "body_part": "Ankle",
@@ -172,8 +148,16 @@
    "to": null
   },
   {
+   "body_part": "Ankle",
+   "from": null,
+   "mine": false,
+   "owner": "kitano",
+   "player": "Ollie Gordon II",
+   "to": "Questionable"
+  },
+  {
    "body_part": null,
-   "from": "IR",
+   "from": "Questionable",
    "mine": false,
    "owner": "nusskyle",
    "player": "RJ Harvey",
@@ -181,7 +165,7 @@
   },
   {
    "body_part": null,
-   "from": "IR",
+   "from": "Questionable",
    "mine": false,
    "owner": "erictheleghel",
    "player": "Romeo Doubs",
@@ -200,6 +184,17 @@
  "rosters": [
   {
    "added": [
+    "Justice Hill"
+   ],
+   "dropped": [
+    "Rico Dowdle"
+   ],
+   "moved_to_ir": [],
+   "owner": "coltierney",
+   "roster_id": 1
+  },
+  {
+   "added": [
     "Chris Godwin Jr."
    ],
    "dropped": [],
@@ -211,16 +206,26 @@
   },
   {
    "added": [
-    "Emanuel Wilson"
+    "Spencer Shrader"
    ],
    "dropped": [
-    "TreVeyon Henderson"
+    "Adonai Mitchell"
    ],
-   "moved_to_ir": [
-    "Bhayshul Tuten"
-   ],
+   "moved_to_ir": [],
    "owner": "PawtucketPatriot",
    "roster_id": 3
+  },
+  {
+   "added": [
+    "Fernando Mendoza"
+   ],
+   "dropped": [
+    "Bryce Young",
+    "Sean Tucker"
+   ],
+   "moved_to_ir": [],
+   "owner": "erictheleghel",
+   "roster_id": 11
   },
   {
    "added": [
@@ -232,6 +237,6 @@
    "roster_id": 12
   }
  ],
- "since": "2026-12-05T18:54:50+00:00",
+ "since": "2026-12-06T11:40:13+00:00",
  "waiver_moves": []
 }
