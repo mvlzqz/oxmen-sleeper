@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T22:02:38+00:00",
+ "fetched_at": "2026-12-09T11:40:22+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -24,23 +24,21 @@
     "team": "HOU"
    },
    {
-    "id": "11783",
-    "name": "Ryan Flournoy",
+    "id": "11625",
+    "name": "Adonai Mitchell",
     "pos": "WR",
     "season": {
-     "gp": 13.0,
-     "off_snp": 636.0,
-     "pts_ppr": 112.3,
-     "rec": 43.0,
-     "rec_td": 3.0,
-     "rec_tgt": 60.0,
-     "rec_yd": 510.0,
-     "rush_att": 1.0,
-     "rush_yd": 3.0,
-     "snap_pct": 75,
-     "tm_off_snp": 849.0
+     "gp": 8.0,
+     "off_snp": 362.0,
+     "pts_ppr": 77.9,
+     "rec": 24.0,
+     "rec_td": 2.0,
+     "rec_tgt": 49.0,
+     "rec_yd": 419.0,
+     "snap_pct": 71,
+     "tm_off_snp": 512.0
     },
-    "team": "DAL"
+    "team": "NYJ"
    },
    {
     "id": "6813",
@@ -149,7 +147,6 @@
    },
    {
     "id": "12512",
-    "inj": "Questionable (Undisclosed)",
     "name": "Quinshon Judkins",
     "pos": "RB",
     "season": {
@@ -224,7 +221,6 @@
    },
    {
     "id": "8148",
-    "inj": "Questionable (Arm)",
     "name": "Jameson Williams",
     "pos": "WR",
     "season": {
@@ -267,10 +263,7 @@
     "team": "BUF"
    }
   ],
-  "lineup_flags": [
-   "RB Quinshon Judkins is Questionable (Undisclosed)",
-   "FLEX Jameson Williams is Questionable (Arm)"
-  ],
+  "lineup_flags": [],
   "owner": "mvlzqz",
   "owner_id": "1134465499829592064",
   "pa": 1499.0,
@@ -278,7 +271,7 @@
   "player_ids": [
    "10218",
    "10232",
-   "11783",
+   "11625",
    "11792",
    "12512",
    "13285",
@@ -295,7 +288,7 @@
   "roster_id": 10,
   "taxi": [],
   "team_name": "Cockermouth Castle",
-  "waiver_position": 10
+  "waiver_position": 11
  },
  "opponent_this_week": {
   "my_points": 0.0,
@@ -306,26 +299,6 @@
  "rosters": [
   {
    "bench": [
-    {
-     "id": "11557",
-     "name": "Joe Milton",
-     "pos": "QB",
-     "season": {
-      "gp": 4.0,
-      "off_snp": 236.0,
-      "pass_att": 114.0,
-      "pass_int": 3.0,
-      "pass_td": 5.0,
-      "pass_yd": 796.0,
-      "pts_ppr": 63.04,
-      "rush_att": 22.0,
-      "rush_td": 1.0,
-      "rush_yd": 82.0,
-      "snap_pct": 64,
-      "tm_off_snp": 371.0
-     },
-     "team": "PHI"
-    },
     {
      "id": "13296",
      "name": "Caleb Douglas",
@@ -342,6 +315,26 @@
       "tm_off_snp": 551.0
      },
      "team": "MIA"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 897.0,
+      "pass_att": 472.0,
+      "pass_int": 9.0,
+      "pass_td": 28.0,
+      "pass_yd": 3533.0,
+      "pts_ppr": 280.12,
+      "rush_att": 39.0,
+      "rush_td": 3.0,
+      "rush_yd": 158.0,
+      "snap_pct": 99,
+      "tm_off_snp": 905.0
+     },
+     "team": "DAL"
     },
     {
      "id": "5995",
@@ -385,25 +378,25 @@
    "ir": [],
    "lineup": [
     {
-     "id": "3294",
-     "name": "Dak Prescott",
+     "id": "9228",
+     "name": "Bryce Young",
      "pos": "QB",
      "season": {
-      "gp": 13.0,
-      "off_snp": 849.0,
-      "pass_att": 472.0,
-      "pass_int": 9.0,
-      "pass_td": 28.0,
-      "pass_yd": 3533.0,
-      "pts_ppr": 280.12,
-      "rush_att": 39.0,
-      "rush_td": 3.0,
-      "rush_yd": 158.0,
-      "snap_pct": 100,
-      "tm_off_snp": 849.0
+      "gp": 12.0,
+      "off_snp": 796.0,
+      "pass_att": 435.0,
+      "pass_int": 7.0,
+      "pass_td": 22.0,
+      "pass_yd": 3210.0,
+      "pts_ppr": 218.0,
+      "rush_att": 14.0,
+      "rush_td": 1.0,
+      "rush_yd": 46.0,
+      "snap_pct": 97,
+      "tm_off_snp": 820.0
      },
      "slot": "QB",
-     "team": "DAL"
+     "team": "CAR"
     },
     {
      "id": "8151",
@@ -534,15 +527,15 @@
      "team": "WAS"
     },
     {
-     "id": "CIN",
-     "name": "CIN DEF",
+     "id": "CLE",
+     "name": "CLE DEF",
      "pos": "DEF",
      "season": {
       "gp": 12.0,
-      "pts_ppr": 92.0
+      "pts_ppr": 91.0
      },
      "slot": "DEF",
-     "team": "CIN"
+     "team": "CLE"
     }
    ],
    "lineup_flags": [],
@@ -551,7 +544,6 @@
    "pa": 1434.14,
    "pf": 1527.82,
    "player_ids": [
-    "11557",
     "11620",
     "12507",
     "13296",
@@ -562,40 +554,32 @@
     "8131",
     "8151",
     "8167",
+    "9228",
     "9500",
-    "CIN"
+    "CLE"
    ],
    "record": "8-5",
    "roster_id": 1,
    "taxi": [],
    "team_name": "Cocks",
-   "waiver_position": 12
+   "waiver_position": 14
   },
   {
    "bench": [
     {
-     "id": "1166",
-     "name": "Kirk Cousins",
-     "pos": "QB",
+     "id": "11533",
+     "name": "Brandon Aubrey",
+     "pos": "K",
      "season": {
       "gp": 13.0,
-      "off_snp": 851.0,
-      "pass_att": 455.0,
-      "pass_int": 12.0,
-      "pass_td": 25.0,
-      "pass_yd": 3350.0,
-      "pts_ppr": 238.0,
-      "rush_att": 37.0,
-      "rush_td": 2.0,
-      "rush_yd": 20.0,
-      "snap_pct": 98,
-      "tm_off_snp": 868.0
+      "pts_ppr": 112.0,
+      "tm_off_snp": 905.0
      },
-     "team": "MIN"
+     "team": "DAL"
     },
     {
      "id": "12481",
-     "inj": "Out (Calf)",
+     "inj": "Questionable (Calf)",
      "name": "Cam Skattebo",
      "pos": "RB",
      "season": {
@@ -614,30 +598,30 @@
      "team": "NYG"
     },
     {
-     "id": "4663",
-     "name": "Austin Ekeler",
-     "pos": "RB",
+     "id": "3214",
+     "name": "Hunter Henry",
+     "pos": "TE",
      "season": {
-      "gp": 9.0,
-      "off_snp": 170.0,
-      "pts_ppr": 47.8,
-      "rec": 16.0,
-      "rec_tgt": 22.0,
-      "rec_yd": 113.0,
-      "rush_att": 48.0,
-      "rush_yd": 185.0,
-      "snap_pct": 30,
-      "tm_off_snp": 566.0
+      "gp": 12.0,
+      "off_snp": 488.0,
+      "pts_ppr": 104.4,
+      "rec": 41.0,
+      "rec_td": 3.0,
+      "rec_tgt": 47.0,
+      "rec_yd": 454.0,
+      "snap_pct": 64,
+      "tm_off_snp": 765.0
      },
-     "team": "WAS"
+     "team": "NE"
     },
     {
      "id": "6786",
+     "inj": "Questionable (Ankle)",
      "name": "CeeDee Lamb",
      "pos": "WR",
      "season": {
       "gp": 13.0,
-      "off_snp": 700.0,
+      "off_snp": 743.0,
       "pts_ppr": 293.5,
       "rec": 100.0,
       "rec_td": 10.0,
@@ -646,7 +630,7 @@
       "rush_att": 2.0,
       "rush_yd": -6.0,
       "snap_pct": 82,
-      "tm_off_snp": 849.0
+      "tm_off_snp": 905.0
      },
      "team": "DAL"
     }
@@ -762,7 +746,6 @@
     },
     {
      "id": "4037",
-     "inj": "Questionable (Shoulder)",
      "name": "Chris Godwin Jr.",
      "pos": "WR",
      "season": {
@@ -822,34 +805,36 @@
      "team": "DET"
     },
     {
-     "id": "3214",
-     "name": "Hunter Henry",
-     "pos": "TE",
+     "id": "4177",
+     "name": "Mack Hollins",
+     "pos": "WR",
      "season": {
-      "gp": 12.0,
-      "off_snp": 488.0,
-      "pts_ppr": 104.4,
-      "rec": 41.0,
-      "rec_td": 3.0,
-      "rec_tgt": 47.0,
-      "rec_yd": 454.0,
-      "snap_pct": 64,
-      "tm_off_snp": 765.0
+      "gp": 8.0,
+      "off_snp": 353.0,
+      "pts_ppr": 79.7,
+      "rec": 31.0,
+      "rec_td": 2.0,
+      "rec_tgt": 40.0,
+      "rec_yd": 367.0,
+      "snap_pct": 69,
+      "tm_off_snp": 508.0
      },
      "slot": "FLEX",
      "team": "NE"
     },
     {
-     "id": "11533",
-     "name": "Brandon Aubrey",
+     "id": "2020",
+     "name": "Cairo Santos",
      "pos": "K",
      "season": {
-      "gp": 13.0,
-      "pts_ppr": 112.0,
-      "tm_off_snp": 849.0
+      "gp": 12.0,
+      "off_snp": 3.0,
+      "pts_ppr": 103.0,
+      "snap_pct": 0,
+      "tm_off_snp": 860.0
      },
      "slot": "K",
-     "team": "DAL"
+     "team": "CHI"
     },
     {
      "id": "SF",
@@ -863,9 +848,7 @@
      "team": "SF"
     }
    ],
-   "lineup_flags": [
-    "WR Chris Godwin Jr. is Questionable (Shoulder)"
-   ],
+   "lineup_flags": [],
    "owner": "nusskyle",
    "owner_id": "1129838942104412160",
    "pa": 1398.3,
@@ -873,15 +856,15 @@
    "player_ids": [
     "10859",
     "11533",
-    "1166",
     "12481",
     "12489",
     "12540",
     "13298",
+    "2020",
     "3214",
     "4037",
     "4147",
-    "4663",
+    "4177",
     "4984",
     "5927",
     "6786",
@@ -891,7 +874,7 @@
    "roster_id": 2,
    "taxi": [],
    "team_name": "Tears and Beers",
-   "waiver_position": 3
+   "waiver_position": 13
   },
   {
    "bench": [
@@ -901,7 +884,7 @@
      "pos": "RB",
      "season": {
       "gp": 9.0,
-      "off_snp": 189.0,
+      "off_snp": 209.0,
       "pts_ppr": 86.0,
       "rec": 7.0,
       "rec_td": 1.0,
@@ -911,7 +894,7 @@
       "rush_td": 3.0,
       "rush_yd": 490.0,
       "snap_pct": 32,
-      "tm_off_snp": 594.0
+      "tm_off_snp": 657.0
      },
      "team": "SEA"
     },
@@ -928,7 +911,6 @@
     },
     {
      "id": "9756",
-     "inj": "Questionable (Thumb)",
      "name": "Jordan Addison",
      "pos": "WR",
      "season": {
@@ -960,7 +942,7 @@
    "ir": [
     {
      "id": "11604",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Brock Bowers",
      "pos": "TE",
      "season": {
@@ -980,7 +962,7 @@
     },
     {
      "id": "12490",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Bhayshul Tuten",
      "pos": "RB",
      "season": {
@@ -1066,7 +1048,6 @@
     },
     {
      "id": "12501",
-     "inj": "Questionable (Ankle)",
      "name": "Matthew Golden",
      "pos": "WR",
      "season": {
@@ -1091,7 +1072,7 @@
      "pos": "WR",
      "season": {
       "gp": 12.0,
-      "off_snp": 608.0,
+      "off_snp": 647.0,
       "pass_att": 2.0,
       "pass_yd": 14.0,
       "pts_ppr": 295.16,
@@ -1101,8 +1082,8 @@
       "rec_yd": 1377.0,
       "rush_att": 3.0,
       "rush_yd": 29.0,
-      "snap_pct": 85,
-      "tm_off_snp": 718.0
+      "snap_pct": 83,
+      "tm_off_snp": 781.0
      },
      "slot": "WR",
      "team": "SEA"
@@ -1167,8 +1148,7 @@
     }
    ],
    "lineup_flags": [
-    "RB Kyren Williams is Questionable (Toe)",
-    "WR Matthew Golden is Questionable (Ankle)"
+    "RB Kyren Williams is Questionable (Toe)"
    ],
    "owner": "PawtucketPatriot",
    "owner_id": "1129839158073237504",
@@ -1195,7 +1175,7 @@
    "roster_id": 3,
    "taxi": [],
    "team_name": "Strip Club Savant ",
-   "waiver_position": 14
+   "waiver_position": 7
   },
   {
    "bench": [
@@ -1221,7 +1201,6 @@
     },
     {
      "id": "1479",
-     "inj": "Questionable (Undisclosed)",
      "name": "Keenan Allen",
      "pos": "WR",
      "season": {
@@ -1260,7 +1239,7 @@
      "pos": "WR",
      "season": {
       "gp": 12.0,
-      "off_snp": 608.0,
+      "off_snp": 649.0,
       "pts_ppr": 188.6,
       "rec": 65.0,
       "rec_td": 6.0,
@@ -1269,7 +1248,7 @@
       "rush_att": 1.0,
       "rush_yd": 6.0,
       "snap_pct": 79,
-      "tm_off_snp": 770.0
+      "tm_off_snp": 826.0
      },
      "team": "DAL"
     }
@@ -1367,7 +1346,7 @@
      "pos": "RB",
      "season": {
       "gp": 5.0,
-      "off_snp": 144.0,
+      "off_snp": 180.0,
       "pts_ppr": 61.4,
       "rec": 9.0,
       "rec_tgt": 11.0,
@@ -1376,7 +1355,7 @@
       "rush_td": 2.0,
       "rush_yd": 363.0,
       "snap_pct": 57,
-      "tm_off_snp": 254.0
+      "tm_off_snp": 317.0
      },
      "slot": "RB",
      "team": "SEA"
@@ -1511,13 +1490,13 @@
    "roster_id": 4,
    "taxi": [],
    "team_name": "Chug Jesus Heals All ⭐️⭐️",
-   "waiver_position": 13
+   "waiver_position": 6
   },
   {
    "bench": [
     {
      "id": "13276",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Omar Cooper Jr.",
      "pos": "WR",
      "season": {
@@ -1819,7 +1798,7 @@
    "roster_id": 5,
    "taxi": [],
    "team_name": "Glizzy man",
-   "waiver_position": 7
+   "waiver_position": 4
   },
   {
    "bench": [
@@ -2103,10 +2082,28 @@
    "roster_id": 6,
    "taxi": [],
    "team_name": "Bowers Who?",
-   "waiver_position": 5
+   "waiver_position": 2
   },
   {
    "bench": [
+    {
+     "id": "11729",
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "season": {
+      "gp": 12.0,
+      "off_snp": 209.0,
+      "pts_ppr": 43.9,
+      "rec": 12.0,
+      "rec_tgt": 14.0,
+      "rec_yd": 88.0,
+      "rush_att": 52.0,
+      "rush_yd": 231.0,
+      "snap_pct": 26,
+      "tm_off_snp": 807.0
+     },
+     "team": "DET"
+    },
     {
      "id": "12534",
      "name": "Kyle Monangai",
@@ -2144,27 +2141,6 @@
      "team": "CLE"
     },
     {
-     "id": "6797",
-     "name": "Justin Herbert",
-     "pos": "QB",
-     "season": {
-      "gp": 11.0,
-      "off_snp": 687.0,
-      "pass_att": 302.0,
-      "pass_int": 13.0,
-      "pass_td": 8.0,
-      "pass_yd": 2040.0,
-      "pts_ppr": 137.3,
-      "rec_tgt": 1.0,
-      "rush_att": 52.0,
-      "rush_td": 2.0,
-      "rush_yd": 287.0,
-      "snap_pct": 98,
-      "tm_off_snp": 702.0
-     },
-     "team": "LAC"
-    },
-    {
      "id": "8134",
      "name": "Khalil Shakir",
      "pos": "WR",
@@ -2187,7 +2163,7 @@
    "ir": [
     {
      "id": "5022",
-     "inj": "Out (Shoulder)",
+     "inj": "Questionable (Shoulder)",
      "name": "Dallas Goedert",
      "pos": "TE",
      "season": {
@@ -2314,7 +2290,7 @@
      "pos": "TE",
      "season": {
       "gp": 12.0,
-      "off_snp": 632.0,
+      "off_snp": 689.0,
       "pts_ppr": 89.9,
       "rec": 31.0,
       "rec_td": 1.0,
@@ -2324,7 +2300,7 @@
       "rush_td": 4.0,
       "rush_yd": 10.0,
       "snap_pct": 88,
-      "tm_off_snp": 718.0
+      "tm_off_snp": 781.0
      },
      "slot": "TE",
      "team": "SEA"
@@ -2382,13 +2358,13 @@
     "11563",
     "11603",
     "11632",
+    "11729",
     "12527",
     "12534",
     "13346",
     "4199",
     "5022",
     "6794",
-    "6797",
     "8134",
     "KC"
    ],
@@ -2396,7 +2372,7 @@
    "roster_id": 7,
    "taxi": [],
    "team_name": "Philly Special",
-   "waiver_position": 4
+   "waiver_position": 9
   },
   {
    "bench": [
@@ -2438,7 +2414,7 @@
     },
     {
      "id": "5872",
-     "inj": "Out (Shoulder)",
+     "inj": "Questionable (Shoulder)",
      "name": "Deebo Samuel Sr.",
      "pos": "WR",
      "season": {
@@ -2529,7 +2505,7 @@
      "pos": "QB",
      "season": {
       "gp": 9.0,
-      "off_snp": 479.0,
+      "off_snp": 542.0,
       "pass_att": 252.0,
       "pass_int": 11.0,
       "pass_td": 12.0,
@@ -2537,8 +2513,8 @@
       "pts_ppr": 124.64,
       "rush_att": 14.0,
       "rush_yd": 106.0,
-      "snap_pct": 91,
-      "tm_off_snp": 524.0
+      "snap_pct": 92,
+      "tm_off_snp": 587.0
      },
      "slot": "QB",
      "team": "SEA"
@@ -2716,7 +2692,7 @@
    "roster_id": 8,
    "taxi": [],
    "team_name": "💩🏟Escape Artists",
-   "waiver_position": 6
+   "waiver_position": 3
   },
   {
    "bench": [
@@ -2758,11 +2734,12 @@
     },
     {
      "id": "7588",
+     "inj": "Questionable (Ankle)",
      "name": "Javonte Williams",
      "pos": "RB",
      "season": {
       "gp": 13.0,
-      "off_snp": 629.0,
+      "off_snp": 663.0,
       "pts_ppr": 232.3,
       "rec": 34.0,
       "rec_td": 3.0,
@@ -2771,30 +2748,18 @@
       "rush_att": 231.0,
       "rush_td": 12.0,
       "rush_yd": 892.0,
-      "snap_pct": 74,
-      "tm_off_snp": 849.0
+      "snap_pct": 73,
+      "tm_off_snp": 905.0
      },
      "team": "DAL"
     },
     {
-     "id": "9502",
-     "inj": "Questionable (Shoulder)",
-     "name": "Tank Dell",
-     "pos": "WR",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 169.0,
-      "pts_ppr": 53.7,
-      "rec": 19.0,
-      "rec_td": 1.0,
-      "rec_tgt": 29.0,
-      "rec_yd": 285.0,
-      "rush_att": 3.0,
-      "rush_yd": 2.0,
-      "snap_pct": 42,
-      "tm_off_snp": 405.0
-     },
-     "team": "HOU"
+     "id": "8205",
+     "inj": "IR (Back)",
+     "name": "Isiah Pacheco",
+     "pos": "RB",
+     "status": "Inactive",
+     "team": "DET"
     }
    ],
    "ir": [
@@ -2995,15 +2960,15 @@
     "7543",
     "7547",
     "7588",
+    "8205",
     "9482",
-    "9502",
     "TB"
    ],
    "record": "8-5",
    "roster_id": 9,
    "taxi": [],
    "team_name": "Man of Michigan",
-   "waiver_position": 11
+   "waiver_position": 12
   },
   {
    "bench": [
@@ -3027,23 +2992,21 @@
      "team": "HOU"
     },
     {
-     "id": "11783",
-     "name": "Ryan Flournoy",
+     "id": "11625",
+     "name": "Adonai Mitchell",
      "pos": "WR",
      "season": {
-      "gp": 13.0,
-      "off_snp": 636.0,
-      "pts_ppr": 112.3,
-      "rec": 43.0,
-      "rec_td": 3.0,
-      "rec_tgt": 60.0,
-      "rec_yd": 510.0,
-      "rush_att": 1.0,
-      "rush_yd": 3.0,
-      "snap_pct": 75,
-      "tm_off_snp": 849.0
+      "gp": 8.0,
+      "off_snp": 362.0,
+      "pts_ppr": 77.9,
+      "rec": 24.0,
+      "rec_td": 2.0,
+      "rec_tgt": 49.0,
+      "rec_yd": 419.0,
+      "snap_pct": 71,
+      "tm_off_snp": 512.0
      },
-     "team": "DAL"
+     "team": "NYJ"
     },
     {
      "id": "6813",
@@ -3152,7 +3115,6 @@
     },
     {
      "id": "12512",
-     "inj": "Questionable (Undisclosed)",
      "name": "Quinshon Judkins",
      "pos": "RB",
      "season": {
@@ -3227,7 +3189,6 @@
     },
     {
      "id": "8148",
-     "inj": "Questionable (Arm)",
      "name": "Jameson Williams",
      "pos": "WR",
      "season": {
@@ -3270,10 +3231,7 @@
      "team": "BUF"
     }
    ],
-   "lineup_flags": [
-    "RB Quinshon Judkins is Questionable (Undisclosed)",
-    "FLEX Jameson Williams is Questionable (Arm)"
-   ],
+   "lineup_flags": [],
    "owner": "mvlzqz",
    "owner_id": "1134465499829592064",
    "pa": 1499.0,
@@ -3281,7 +3239,7 @@
    "player_ids": [
     "10218",
     "10232",
-    "11783",
+    "11625",
     "11792",
     "12512",
     "13285",
@@ -3298,7 +3256,7 @@
    "roster_id": 10,
    "taxi": [],
    "team_name": "Cockermouth Castle",
-   "waiver_position": 10
+   "waiver_position": 11
   },
   {
    "bench": [
@@ -3342,6 +3300,24 @@
      "team": "DEN"
     },
     {
+     "id": "6801",
+     "inj": "Questionable (Hamstring)",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 504.0,
+      "pts_ppr": 183.7,
+      "rec": 55.0,
+      "rec_td": 7.0,
+      "rec_tgt": 76.0,
+      "rec_yd": 867.0,
+      "snap_pct": 80,
+      "tm_off_snp": 630.0
+     },
+     "team": "CIN"
+    },
+    {
      "id": "8121",
      "name": "Romeo Doubs",
      "pos": "WR",
@@ -3377,24 +3353,6 @@
      },
      "status": "Inactive",
      "team": "NE"
-    },
-    {
-     "id": "6801",
-     "inj": "Out (Hamstring)",
-     "name": "Tee Higgins",
-     "pos": "WR",
-     "season": {
-      "gp": 10.0,
-      "off_snp": 504.0,
-      "pts_ppr": 183.7,
-      "rec": 55.0,
-      "rec_td": 7.0,
-      "rec_tgt": 76.0,
-      "rec_yd": 867.0,
-      "snap_pct": 80,
-      "tm_off_snp": 630.0
-     },
-     "team": "CIN"
     }
    ],
    "lineup": [
@@ -3585,7 +3543,7 @@
    "roster_id": 11,
    "taxi": [],
    "team_name": "Jed York ",
-   "waiver_position": 2
+   "waiver_position": 1
   },
   {
    "bench": [
@@ -3628,19 +3586,28 @@
      "team": "PIT"
     },
     {
-     "id": "6083",
-     "name": "Matt Gay",
-     "pos": "K",
+     "id": "421",
+     "inj": "Questionable (Shoulder)",
+     "name": "Matthew Stafford",
+     "pos": "QB",
      "season": {
       "gp": 12.0,
-      "pts_ppr": 115.0,
-      "tm_off_snp": 776.0
+      "off_snp": 831.0,
+      "pass_att": 417.0,
+      "pass_int": 11.0,
+      "pass_td": 20.0,
+      "pass_yd": 2889.0,
+      "pts_ppr": 187.46,
+      "rush_att": 21.0,
+      "rush_yd": 29.0,
+      "snap_pct": 99,
+      "tm_off_snp": 841.0
      },
-     "team": "LV"
+     "team": "LAR"
     },
     {
      "id": "9487",
-     "inj": "Out (Shoulder)",
+     "inj": "Questionable (Shoulder)",
      "name": "Parker Washington",
      "pos": "WR",
      "season": {
@@ -3699,7 +3666,7 @@
    "lineup": [
     {
      "id": "11566",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Jayden Daniels",
      "pos": "QB",
      "season": {
@@ -3820,7 +3787,6 @@
     },
     {
      "id": "8112",
-     "inj": "Questionable (Arm)",
      "name": "Drake London",
      "pos": "WR",
      "season": {
@@ -3840,16 +3806,16 @@
      "team": "ATL"
     },
     {
-     "id": "2747",
-     "name": "Jason Myers",
+     "id": "6083",
+     "name": "Matt Gay",
      "pos": "K",
      "season": {
       "gp": 12.0,
-      "pts_ppr": 93.0,
-      "tm_off_snp": 718.0
+      "pts_ppr": 115.0,
+      "tm_off_snp": 776.0
      },
      "slot": "K",
-     "team": "SEA"
+     "team": "LV"
     },
     {
      "id": "MIN",
@@ -3864,8 +3830,7 @@
     }
    ],
    "lineup_flags": [
-    "QB Jayden Daniels is Out (Ankle)",
-    "FLEX Drake London is Questionable (Arm)"
+    "QB Jayden Daniels is Questionable (Ankle)"
    ],
    "owner": "wmont",
    "owner_id": "1135271814399246336",
@@ -3879,7 +3844,7 @@
     "13274",
     "13417",
     "2449",
-    "2747",
+    "421",
     "4866",
     "6083",
     "7569",
@@ -3892,7 +3857,7 @@
    "roster_id": 12,
    "taxi": [],
    "team_name": "Kneecap Biters",
-   "waiver_position": 8
+   "waiver_position": 10
   },
   {
    "bench": [
@@ -3918,6 +3883,25 @@
      "team": "CHI"
     },
     {
+     "id": "11579",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "season": {
+      "gp": 5.0,
+      "off_snp": 126.0,
+      "pts_ppr": 37.4,
+      "rec": 2.0,
+      "rec_tgt": 2.0,
+      "rec_yd": 10.0,
+      "rush_att": 56.0,
+      "rush_td": 2.0,
+      "rush_yd": 224.0,
+      "snap_pct": 29,
+      "tm_off_snp": 433.0
+     },
+     "team": "NO"
+    },
+    {
      "id": "12491",
      "name": "Corey Kiner",
      "pos": "RB",
@@ -3935,26 +3919,6 @@
       "tm_off_snp": 765.0
      },
      "team": "NE"
-    },
-    {
-     "id": "13286",
-     "inj": "Out (Knee - ACL)",
-     "name": "Jadarian Price",
-     "pos": "RB",
-     "season": {
-      "gp": 7.0,
-      "off_snp": 159.0,
-      "pts_ppr": 47.3,
-      "rec": 12.0,
-      "rec_tgt": 17.0,
-      "rec_yd": 98.0,
-      "rush_att": 64.0,
-      "rush_td": 1.0,
-      "rush_yd": 235.0,
-      "snap_pct": 36,
-      "tm_off_snp": 441.0
-     },
-     "team": "SEA"
     },
     {
      "id": "13293",
@@ -4067,14 +4031,14 @@
      "pos": "WR",
      "season": {
       "gp": 12.0,
-      "off_snp": 512.0,
+      "off_snp": 535.0,
       "pts_ppr": 84.2,
       "rec": 28.0,
       "rec_td": 4.0,
       "rec_tgt": 41.0,
       "rec_yd": 322.0,
-      "snap_pct": 71,
-      "tm_off_snp": 718.0
+      "snap_pct": 69,
+      "tm_off_snp": 781.0
      },
      "slot": "WR",
      "team": "SEA"
@@ -4170,9 +4134,9 @@
    "player_ids": [
     "10236",
     "11560",
+    "11579",
     "12474",
     "12491",
-    "13286",
     "13293",
     "3163",
     "4039",
@@ -4187,7 +4151,7 @@
    "roster_id": 13,
    "taxi": [],
    "team_name": "Kittle’s Kill Squad",
-   "waiver_position": 1
+   "waiver_position": 8
   },
   {
    "bench": [
@@ -4483,81 +4447,81 @@
    "roster_id": 14,
    "taxi": [],
    "team_name": "Hello Kitty",
-   "waiver_position": 9
+   "waiver_position": 5
   }
  ],
  "season": "2026",
  "season_type": "regular",
  "waiver_order": [
   {
-   "owner": "phile2211",
-   "pos": 1,
-   "roster_id": 13
-  },
-  {
    "owner": "erictheleghel",
-   "pos": 2,
+   "pos": 1,
    "roster_id": 11
   },
   {
-   "owner": "nusskyle",
-   "pos": 3,
-   "roster_id": 2
-  },
-  {
-   "owner": "dleach16",
-   "pos": 4,
-   "roster_id": 7
-  },
-  {
    "owner": "TheDudePlayingADude",
-   "pos": 5,
+   "pos": 2,
    "roster_id": 6
   },
   {
    "owner": "NikoGs",
-   "pos": 6,
+   "pos": 3,
    "roster_id": 8
   },
   {
    "owner": "brendonferreira",
-   "pos": 7,
+   "pos": 4,
    "roster_id": 5
   },
   {
-   "owner": "wmont",
-   "pos": 8,
-   "roster_id": 12
-  },
-  {
    "owner": "chopkins30",
-   "pos": 9,
+   "pos": 5,
    "roster_id": 14
   },
   {
-   "owner": "mvlzqz",
-   "pos": 10,
-   "roster_id": 10
-  },
-  {
-   "owner": "pauliv8811",
-   "pos": 11,
-   "roster_id": 9
-  },
-  {
-   "owner": "coltierney",
-   "pos": 12,
-   "roster_id": 1
-  },
-  {
    "owner": "kitano",
-   "pos": 13,
+   "pos": 6,
    "roster_id": 4
   },
   {
    "owner": "PawtucketPatriot",
-   "pos": 14,
+   "pos": 7,
    "roster_id": 3
+  },
+  {
+   "owner": "phile2211",
+   "pos": 8,
+   "roster_id": 13
+  },
+  {
+   "owner": "dleach16",
+   "pos": 9,
+   "roster_id": 7
+  },
+  {
+   "owner": "wmont",
+   "pos": 10,
+   "roster_id": 12
+  },
+  {
+   "owner": "mvlzqz",
+   "pos": 11,
+   "roster_id": 10
+  },
+  {
+   "owner": "pauliv8811",
+   "pos": 12,
+   "roster_id": 9
+  },
+  {
+   "owner": "nusskyle",
+   "pos": 13,
+   "roster_id": 2
+  },
+  {
+   "owner": "coltierney",
+   "pos": 14,
+   "roster_id": 1
   }
  ],
  "week": 14
