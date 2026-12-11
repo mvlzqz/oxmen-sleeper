@@ -8,15 +8,13 @@
   "season_stats": 8220,
   "transactions": 50
  },
- "fetched_at": "2026-12-11T03:47:00+00:00",
+ "fetched_at": "2026-12-11T11:40:14+00:00",
  "kind": "daily",
  "ok": true,
  "season": "2026",
  "trigger": {
-  "cron_lag_min": 1027,
-  "event": "schedule",
-  "kind": "daily",
-  "schedule": "40 10 * * *"
+  "event": "workflow_dispatch",
+  "kind": "daily"
  },
  "warnings": [],
  "week": 14
