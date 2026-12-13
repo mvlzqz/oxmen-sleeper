@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T11:40:16+00:00",
+ "fetched_at": "2026-12-13T02:13:25+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -1680,7 +1680,6 @@
     },
     {
      "id": "5947",
-     "inj": "Questionable (Ankle)",
      "name": "Jakobi Meyers",
      "pos": "WR",
      "season": {
@@ -1761,9 +1760,7 @@
      "team": "JAX"
     }
    ],
-   "lineup_flags": [
-    "WR Jakobi Meyers is Questionable (Ankle)"
-   ],
+   "lineup_flags": [],
    "owner": "brendonferreira",
    "owner_id": "1129841310569099264",
    "pa": 1473.52,
@@ -2276,25 +2273,21 @@
      "team": "KC"
     },
     {
-     "id": "11603",
-     "name": "AJ Barner",
+     "id": "8210",
+     "name": "Chig Okonkwo",
      "pos": "TE",
      "season": {
-      "gp": 12.0,
-      "off_snp": 689.0,
-      "pts_ppr": 89.9,
-      "rec": 31.0,
-      "rec_td": 1.0,
-      "rec_tgt": 49.0,
-      "rec_yd": 279.0,
-      "rush_att": 10.0,
-      "rush_td": 4.0,
-      "rush_yd": 10.0,
-      "snap_pct": 88,
-      "tm_off_snp": 781.0
+      "gp": 10.0,
+      "off_snp": 435.0,
+      "pts_ppr": 71.9,
+      "rec": 37.0,
+      "rec_tgt": 57.0,
+      "rec_yd": 369.0,
+      "snap_pct": 68,
+      "tm_off_snp": 636.0
      },
      "slot": "TE",
-     "team": "SEA"
+     "team": "WAS"
     },
     {
      "id": "11632",
@@ -2347,7 +2340,6 @@
     "10229",
     "11539",
     "11563",
-    "11603",
     "11632",
     "11729",
     "12527",
@@ -2357,6 +2349,7 @@
     "5022",
     "6794",
     "8134",
+    "8210",
     "KC"
    ],
    "record": "7-6",
@@ -2692,24 +2685,6 @@
   {
    "bench": [
     {
-     "id": "11583",
-     "name": "Jonathon Brooks",
-     "pos": "RB",
-     "season": {
-      "gp": 3.0,
-      "off_snp": 42.0,
-      "pts_ppr": 12.1,
-      "rec": 4.0,
-      "rec_tgt": 5.0,
-      "rec_yd": 47.0,
-      "rush_att": 11.0,
-      "rush_yd": 34.0,
-      "snap_pct": 22,
-      "tm_off_snp": 192.0
-     },
-     "team": "CAR"
-    },
-    {
      "id": "11643",
      "name": "Jaylen Wright",
      "pos": "RB",
@@ -2766,6 +2741,13 @@
       "tm_off_snp": 905.0
      },
      "team": "DAL"
+    },
+    {
+     "id": "8205",
+     "inj": "Questionable (Back)",
+     "name": "Isiah Pacheco",
+     "pos": "RB",
+     "team": "DET"
     }
    ],
    "ir": [
@@ -2786,14 +2768,6 @@
       "tm_off_snp": 796.0
      },
      "team": "CHI"
-    },
-    {
-     "id": "8205",
-     "inj": "IR (Back)",
-     "name": "Isiah Pacheco",
-     "pos": "RB",
-     "status": "Inactive",
-     "team": "DET"
     }
    ],
    "lineup": [
@@ -2962,7 +2936,6 @@
    "pf": 1379.6,
    "player_ids": [
     "10219",
-    "11583",
     "11643",
     "12517",
     "12526",
@@ -3658,7 +3631,7 @@
     },
     {
      "id": "9487",
-     "inj": "Questionable (Shoulder)",
+     "inj": "Out (Shoulder - AC Joint)",
      "name": "Parker Washington",
      "pos": "WR",
      "season": {
@@ -3694,7 +3667,7 @@
     },
     {
      "id": "9225",
-     "inj": "IR (Abdomen)",
+     "inj": "Questionable (Abdomen)",
      "name": "Tank Bigsby",
      "pos": "RB",
      "season": {
@@ -3710,7 +3683,6 @@
       "snap_pct": 26,
       "tm_off_snp": 242.0
      },
-     "status": "Inactive",
      "team": "PHI"
     }
    ],
@@ -4282,7 +4254,7 @@
    "ir": [
     {
      "id": "11655",
-     "inj": "IR (Hamstring)",
+     "inj": "Questionable (Hamstring)",
      "name": "Tyrone Tracy Jr.",
      "pos": "RB",
      "season": {
@@ -4299,7 +4271,6 @@
       "snap_pct": 15,
       "tm_off_snp": 490.0
      },
-     "status": "Inactive",
      "team": "NYG"
     }
    ],
