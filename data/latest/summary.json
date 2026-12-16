@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T11:40:15+00:00",
+ "fetched_at": "2026-12-16T20:00:38+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -342,37 +342,6 @@
      "team": "MIA"
     },
     {
-     "id": "3294",
-     "name": "Dak Prescott",
-     "pos": "QB",
-     "season": {
-      "gp": 13.0,
-      "off_snp": 897.0,
-      "pass_att": 472.0,
-      "pass_int": 9.0,
-      "pass_td": 28.0,
-      "pass_yd": 3533.0,
-      "pts_ppr": 280.12,
-      "rush_att": 39.0,
-      "rush_td": 3.0,
-      "rush_yd": 158.0,
-      "snap_pct": 99,
-      "tm_off_snp": 905.0
-     },
-     "team": "DAL"
-    },
-    {
-     "id": "5119",
-     "name": "Jason Sanders",
-     "pos": "K",
-     "season": {
-      "gp": 13.0,
-      "pts_ppr": 139.0,
-      "tm_off_snp": 816.0
-     },
-     "team": "NYJ"
-    },
-    {
      "id": "5995",
      "name": "Justice Hill",
      "pos": "RB",
@@ -390,6 +359,26 @@
       "tm_off_snp": 814.0
      },
      "team": "BAL"
+    },
+    {
+     "id": "9228",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 872.0,
+      "pass_att": 465.0,
+      "pass_int": 7.0,
+      "pass_td": 26.0,
+      "pass_yd": 3522.0,
+      "pts_ppr": 246.18,
+      "rush_att": 17.0,
+      "rush_td": 1.0,
+      "rush_yd": 43.0,
+      "snap_pct": 97,
+      "tm_off_snp": 896.0
+     },
+     "team": "CAR"
     },
     {
      "id": "9500",
@@ -414,25 +403,25 @@
    "ir": [],
    "lineup": [
     {
-     "id": "9228",
-     "name": "Bryce Young",
+     "id": "3294",
+     "name": "Dak Prescott",
      "pos": "QB",
      "season": {
       "gp": 13.0,
-      "off_snp": 872.0,
-      "pass_att": 465.0,
-      "pass_int": 7.0,
-      "pass_td": 26.0,
-      "pass_yd": 3522.0,
-      "pts_ppr": 246.18,
-      "rush_att": 17.0,
-      "rush_td": 1.0,
-      "rush_yd": 43.0,
-      "snap_pct": 97,
-      "tm_off_snp": 896.0
+      "off_snp": 897.0,
+      "pass_att": 472.0,
+      "pass_int": 9.0,
+      "pass_td": 28.0,
+      "pass_yd": 3533.0,
+      "pts_ppr": 280.12,
+      "rush_att": 39.0,
+      "rush_td": 3.0,
+      "rush_yd": 158.0,
+      "snap_pct": 99,
+      "tm_off_snp": 905.0
      },
      "slot": "QB",
-     "team": "CAR"
+     "team": "DAL"
     },
     {
      "id": "8151",
@@ -551,8 +540,16 @@
      "team": "LAC"
     },
     {
-     "empty": true,
-     "slot": "K"
+     "id": "5119",
+     "name": "Jason Sanders",
+     "pos": "K",
+     "season": {
+      "gp": 13.0,
+      "pts_ppr": 139.0,
+      "tm_off_snp": 816.0
+     },
+     "slot": "K",
+     "team": "NYJ"
     },
     {
      "id": "CLE",
@@ -566,9 +563,7 @@
      "team": "CLE"
     }
    ],
-   "lineup_flags": [
-    "K slot is EMPTY"
-   ],
+   "lineup_flags": [],
    "owner": "coltierney",
    "owner_id": "1028748479369187328",
    "pa": 1573.98,
@@ -1212,24 +1207,41 @@
      "team": "CAR"
     },
     {
-     "id": "13281",
-     "name": "Jordyn Tyson",
+     "id": "13337",
+     "name": "Emmett Johnson",
+     "pos": "RB",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 345.0,
+      "pts_ppr": 146.2,
+      "rec": 31.0,
+      "rec_td": 3.0,
+      "rec_tgt": 34.0,
+      "rec_yd": 401.0,
+      "rush_att": 90.0,
+      "rush_td": 3.0,
+      "rush_yd": 391.0,
+      "snap_pct": 41,
+      "tm_off_snp": 838.0
+     },
+     "team": "KC"
+    },
+    {
+     "id": "1479",
+     "name": "Keenan Allen",
      "pos": "WR",
      "season": {
-      "gp": 6.0,
-      "off_snp": 240.0,
-      "pass_att": 1.0,
-      "pts_ppr": 50.2,
-      "rec": 24.0,
-      "rec_td": 1.0,
-      "rec_tgt": 34.0,
-      "rec_yd": 218.0,
-      "rush_att": 1.0,
-      "rush_yd": 4.0,
-      "snap_pct": 59,
-      "tm_off_snp": 407.0
+      "gp": 13.0,
+      "off_snp": 480.0,
+      "pts_ppr": 131.1,
+      "rec": 60.0,
+      "rec_td": 2.0,
+      "rec_tgt": 82.0,
+      "rec_yd": 591.0,
+      "snap_pct": 57,
+      "tm_off_snp": 840.0
      },
-     "team": "NO"
+     "team": "SF"
     },
     {
      "id": "6783",
@@ -1247,25 +1259,6 @@
       "tm_off_snp": 851.0
      },
      "team": "CLE"
-    },
-    {
-     "id": "8137",
-     "name": "George Pickens",
-     "pos": "WR",
-     "season": {
-      "gp": 12.0,
-      "off_snp": 649.0,
-      "pts_ppr": 188.6,
-      "rec": 65.0,
-      "rec_td": 6.0,
-      "rec_tgt": 104.0,
-      "rec_yd": 870.0,
-      "rush_att": 1.0,
-      "rush_yd": 6.0,
-      "snap_pct": 79,
-      "tm_off_snp": 826.0
-     },
-     "team": "DAL"
     }
    ],
    "ir": [
@@ -1292,7 +1285,7 @@
     },
     {
      "id": "12495",
-     "inj": "Doubtful (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Ollie Gordon II",
      "pos": "RB",
      "season": {
@@ -1376,22 +1369,24 @@
      "team": "SEA"
     },
     {
-     "id": "1479",
-     "name": "Keenan Allen",
+     "id": "8137",
+     "name": "George Pickens",
      "pos": "WR",
      "season": {
-      "gp": 13.0,
-      "off_snp": 480.0,
-      "pts_ppr": 131.1,
-      "rec": 60.0,
-      "rec_td": 2.0,
-      "rec_tgt": 82.0,
-      "rec_yd": 591.0,
-      "snap_pct": 57,
-      "tm_off_snp": 840.0
+      "gp": 12.0,
+      "off_snp": 649.0,
+      "pts_ppr": 188.6,
+      "rec": 65.0,
+      "rec_td": 6.0,
+      "rec_tgt": 104.0,
+      "rec_yd": 870.0,
+      "rush_att": 1.0,
+      "rush_yd": 6.0,
+      "snap_pct": 79,
+      "tm_off_snp": 826.0
      },
      "slot": "WR",
-     "team": "SF"
+     "team": "DAL"
     },
     {
      "id": "12492",
@@ -1414,42 +1409,43 @@
      "team": "DEN"
     },
     {
-     "id": "13322",
-     "name": "Sam Roush",
+     "id": "5001",
+     "name": "Dalton Schultz",
      "pos": "TE",
      "season": {
       "gp": 13.0,
-      "off_snp": 385.0,
-      "pts_ppr": 25.4,
-      "rec": 12.0,
-      "rec_tgt": 16.0,
-      "rec_yd": 134.0,
-      "snap_pct": 42,
-      "tm_off_snp": 920.0
+      "off_snp": 511.0,
+      "pts_ppr": 100.8,
+      "rec": 44.0,
+      "rec_td": 2.0,
+      "rec_tgt": 64.0,
+      "rec_yd": 448.0,
+      "snap_pct": 58,
+      "tm_off_snp": 884.0
      },
      "slot": "TE",
-     "team": "CHI"
+     "team": "HOU"
     },
     {
-     "id": "13337",
-     "name": "Emmett Johnson",
-     "pos": "RB",
+     "id": "13281",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
      "season": {
-      "gp": 13.0,
-      "off_snp": 345.0,
-      "pts_ppr": 146.2,
-      "rec": 31.0,
-      "rec_td": 3.0,
+      "gp": 6.0,
+      "off_snp": 240.0,
+      "pass_att": 1.0,
+      "pts_ppr": 50.2,
+      "rec": 24.0,
+      "rec_td": 1.0,
       "rec_tgt": 34.0,
-      "rec_yd": 401.0,
-      "rush_att": 90.0,
-      "rush_td": 3.0,
-      "rush_yd": 391.0,
-      "snap_pct": 41,
-      "tm_off_snp": 838.0
+      "rec_yd": 218.0,
+      "rush_att": 1.0,
+      "rush_yd": 4.0,
+      "snap_pct": 59,
+      "tm_off_snp": 407.0
      },
      "slot": "FLEX",
-     "team": "KC"
+     "team": "NO"
     },
     {
      "id": "6528",
@@ -1487,10 +1483,10 @@
     "12495",
     "12524",
     "13281",
-    "13322",
     "13337",
     "1479",
     "3198",
+    "5001",
     "6528",
     "6783",
     "8137",
@@ -1862,26 +1858,6 @@
      "team": "SF"
     },
     {
-     "id": "9484",
-     "inj": "Out (Knee)",
-     "name": "Tucker Kraft",
-     "pos": "TE",
-     "season": {
-      "gp": 13.0,
-      "off_snp": 657.0,
-      "pts_ppr": 109.1,
-      "rec": 46.0,
-      "rec_td": 3.0,
-      "rec_tgt": 67.0,
-      "rec_yd": 458.0,
-      "rush_att": 4.0,
-      "rush_yd": 13.0,
-      "snap_pct": 81,
-      "tm_off_snp": 815.0
-     },
-     "team": "GB"
-    },
-    {
      "id": "WAS",
      "name": "WAS DEF",
      "pos": "DEF",
@@ -1911,6 +1887,26 @@
       "tm_off_snp": 723.0
      },
      "team": "WAS"
+    },
+    {
+     "id": "9484",
+     "inj": "Out (Knee)",
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 657.0,
+      "pts_ppr": 109.1,
+      "rec": 46.0,
+      "rec_td": 3.0,
+      "rec_tgt": 67.0,
+      "rec_yd": 458.0,
+      "rush_att": 4.0,
+      "rush_yd": 13.0,
+      "snap_pct": 81,
+      "tm_off_snp": 815.0
+     },
+     "team": "GB"
     }
    ],
    "lineup": [
@@ -2767,24 +2763,20 @@
      "team": "MIA"
     },
     {
-     "id": "1166",
-     "name": "Kirk Cousins",
-     "pos": "QB",
+     "id": "12787",
+     "name": "Josh Williams",
+     "pos": "RB",
      "season": {
-      "gp": 14.0,
-      "off_snp": 919.0,
-      "pass_att": 493.0,
-      "pass_int": 14.0,
-      "pass_td": 25.0,
-      "pass_yd": 3616.0,
-      "pts_ppr": 244.54,
-      "rush_att": 39.0,
-      "rush_td": 2.0,
-      "rush_yd": 19.0,
-      "snap_pct": 98,
-      "tm_off_snp": 936.0
+      "gp": 3.0,
+      "off_snp": 35.0,
+      "pts_ppr": 7.7,
+      "rec": 3.0,
+      "rec_tgt": 3.0,
+      "rec_yd": 47.0,
+      "snap_pct": 13,
+      "tm_off_snp": 278.0
      },
-     "team": "MIN"
+     "team": "TB"
     },
     {
      "id": "6806",
@@ -2948,6 +2940,7 @@
     },
     {
      "id": "5844",
+     "inj": "Questionable (Illness)",
      "name": "T.J. Hockenson",
      "pos": "TE",
      "season": {
@@ -3007,7 +3000,8 @@
     }
    ],
    "lineup_flags": [
-    "RB Javonte Williams is Questionable (Ankle)"
+    "RB Javonte Williams is Questionable (Ankle)",
+    "TE T.J. Hockenson is Questionable (Illness)"
    ],
    "owner": "pauliv8811",
    "owner_id": "925598304476426240",
@@ -3015,9 +3009,9 @@
    "pf": 1519.44,
    "player_ids": [
     "11643",
-    "1166",
     "12517",
     "12526",
+    "12787",
     "13394",
     "1945",
     "4892",
@@ -3350,6 +3344,44 @@
   {
    "bench": [
     {
+     "id": "11584",
+     "inj": "Questionable (Ankle)",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 586.0,
+      "pts_ppr": 238.4,
+      "rec": 34.0,
+      "rec_td": 2.0,
+      "rec_tgt": 41.0,
+      "rec_yd": 194.0,
+      "rush_att": 247.0,
+      "rush_td": 10.0,
+      "rush_yd": 1170.0,
+      "snap_pct": 67,
+      "tm_off_snp": 879.0
+     },
+     "team": "TB"
+    },
+    {
+     "id": "11635",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 396.0,
+      "pts_ppr": 113.3,
+      "rec": 36.0,
+      "rec_td": 4.0,
+      "rec_tgt": 54.0,
+      "rec_yd": 533.0,
+      "snap_pct": 51,
+      "tm_off_snp": 776.0
+     },
+     "team": "LAC"
+    },
+    {
      "id": "13269",
      "name": "Fernando Mendoza",
      "pos": "QB",
@@ -3370,50 +3402,14 @@
      "team": "LV"
     },
     {
-     "id": "13345",
-     "name": "Jonah Coleman",
-     "pos": "RB",
-     "season": {
-      "gp": 9.0,
-      "off_snp": 336.0,
-      "pts_ppr": 140.2,
-      "rec": 27.0,
-      "rec_tgt": 31.0,
-      "rec_yd": 195.0,
-      "rush_att": 118.0,
-      "rush_td": 8.0,
-      "rush_yd": 457.0,
-      "snap_pct": 57,
-      "tm_off_snp": 593.0
-     },
-     "team": "DEN"
-    },
-    {
-     "id": "6801",
-     "name": "Tee Higgins",
-     "pos": "WR",
-     "season": {
-      "gp": 11.0,
-      "off_snp": 556.0,
-      "pts_ppr": 191.3,
-      "rec": 58.0,
-      "rec_td": 7.0,
-      "rec_tgt": 82.0,
-      "rec_yd": 913.0,
-      "snap_pct": 79,
-      "tm_off_snp": 703.0
-     },
-     "team": "CIN"
-    },
-    {
-     "id": "PIT",
-     "name": "PIT DEF",
+     "id": "DEN",
+     "name": "DEN DEF",
      "pos": "DEF",
      "season": {
       "gp": 13.0,
-      "pts_ppr": 129.0
+      "pts_ppr": 102.0
      },
-     "team": "PIT"
+     "team": "DEN"
     }
    ],
    "ir": [
@@ -3523,22 +3519,22 @@
      "team": "CIN"
     },
     {
-     "id": "11635",
-     "name": "Ladd McConkey",
+     "id": "6801",
+     "name": "Tee Higgins",
      "pos": "WR",
      "season": {
-      "gp": 10.0,
-      "off_snp": 396.0,
-      "pts_ppr": 113.3,
-      "rec": 36.0,
-      "rec_td": 4.0,
-      "rec_tgt": 54.0,
-      "rec_yd": 533.0,
-      "snap_pct": 51,
-      "tm_off_snp": 776.0
+      "gp": 11.0,
+      "off_snp": 556.0,
+      "pts_ppr": 191.3,
+      "rec": 58.0,
+      "rec_td": 7.0,
+      "rec_tgt": 82.0,
+      "rec_yd": 913.0,
+      "snap_pct": 79,
+      "tm_off_snp": 703.0
      },
      "slot": "WR",
-     "team": "LAC"
+     "team": "CIN"
     },
     {
      "id": "4217",
@@ -3559,25 +3555,24 @@
      "team": "SF"
     },
     {
-     "id": "11584",
-     "name": "Bucky Irving",
+     "id": "13345",
+     "name": "Jonah Coleman",
      "pos": "RB",
      "season": {
-      "gp": 13.0,
-      "off_snp": 586.0,
-      "pts_ppr": 238.4,
-      "rec": 34.0,
-      "rec_td": 2.0,
-      "rec_tgt": 41.0,
-      "rec_yd": 194.0,
-      "rush_att": 247.0,
-      "rush_td": 10.0,
-      "rush_yd": 1170.0,
-      "snap_pct": 67,
-      "tm_off_snp": 879.0
+      "gp": 9.0,
+      "off_snp": 336.0,
+      "pts_ppr": 140.2,
+      "rec": 27.0,
+      "rec_tgt": 31.0,
+      "rec_yd": 195.0,
+      "rush_att": 118.0,
+      "rush_td": 8.0,
+      "rush_yd": 457.0,
+      "snap_pct": 57,
+      "tm_off_snp": 593.0
      },
      "slot": "FLEX",
-     "team": "TB"
+     "team": "DEN"
     },
     {
      "id": "11786",
@@ -3592,15 +3587,15 @@
      "team": "JAX"
     },
     {
-     "id": "DEN",
-     "name": "DEN DEF",
+     "id": "PIT",
+     "name": "PIT DEF",
      "pos": "DEF",
      "season": {
       "gp": 13.0,
-      "pts_ppr": 102.0
+      "pts_ppr": 129.0
      },
      "slot": "DEF",
-     "team": "DEN"
+     "team": "PIT"
     }
    ],
    "lineup_flags": [
