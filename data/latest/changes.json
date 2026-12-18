@@ -1,7 +1,7 @@
 {
- "baseline": "2026-12-17_1140Z",
+ "baseline": "2026-12-17_1652Z",
  "first_run": false,
- "injury_baseline": "2026-12-17_1140Z",
+ "injury_baseline": "2026-12-17_1652Z",
  "injury_changes": [
   {
    "body_part": null,
@@ -116,6 +116,14 @@
    "to": null
   },
   {
+   "body_part": "Concussion",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "brendonferreira",
+   "player": "Trevor Lawrence",
+   "to": "Out"
+  },
+  {
    "body_part": "Knee",
    "from": null,
    "mine": false,
@@ -126,6 +134,17 @@
  ],
  "my_team_changed": true,
  "rosters": [
+  {
+   "added": [
+    "DEN DEF"
+   ],
+   "dropped": [
+    "LV DEF"
+   ],
+   "moved_to_ir": [],
+   "owner": "NikoGs",
+   "roster_id": 8
+  },
   {
    "added": [
     "Kalif Raymond"
@@ -152,18 +171,60 @@
   },
   {
    "added": [
-    "Kirk Cousins",
     "Mike Washington Jr."
    ],
-   "dropped": [
-    "Fernando Mendoza",
-    "DEN DEF"
-   ],
+   "dropped": [],
    "moved_to_ir": [],
    "owner": "erictheleghel",
    "roster_id": 11
   }
  ],
- "since": "2026-12-17T11:40:19+00:00",
- "waiver_moves": []
+ "since": "2026-12-17T16:52:50+00:00",
+ "waiver_moves": [
+  {
+   "from": 11,
+   "owner": "coltierney",
+   "to": 10
+  },
+  {
+   "from": 14,
+   "owner": "nusskyle",
+   "to": 13
+  },
+  {
+   "from": 8,
+   "owner": "PawtucketPatriot",
+   "to": 7
+  },
+  {
+   "from": 7,
+   "owner": "kitano",
+   "to": 6
+  },
+  {
+   "from": 12,
+   "owner": "brendonferreira",
+   "to": 11
+  },
+  {
+   "from": 13,
+   "owner": "dleach16",
+   "to": 12
+  },
+  {
+   "from": 6,
+   "owner": "NikoGs",
+   "to": 14
+  },
+  {
+   "from": 10,
+   "owner": "pauliv8811",
+   "to": 9
+  },
+  {
+   "from": 9,
+   "owner": "phile2211",
+   "to": 8
+  }
+ ]
 }
