@@ -1,118 +1,94 @@
 {
- "baseline": "2026-12-17_1652Z",
+ "baseline": "2026-12-18_1140Z",
  "first_run": false,
- "injury_baseline": "2026-12-17_1652Z",
+ "injury_baseline": "2026-12-18_1140Z",
  "injury_changes": [
   {
-   "body_part": null,
+   "body_part": "Concussion",
    "from": "Questionable",
    "mine": true,
    "owner": "mvlzqz",
-   "player": "Adonai Mitchell",
-   "to": null
-  },
-  {
-   "body_part": "Knee",
-   "from": "Questionable",
-   "mine": true,
-   "owner": "mvlzqz",
-   "player": "Darren Waller",
-   "to": "Doubtful"
-  },
-  {
-   "body_part": "Achilles",
-   "from": "Questionable",
-   "mine": true,
-   "owner": "mvlzqz",
-   "player": "Mike Evans",
+   "player": "Quinshon Judkins",
    "to": "Out"
   },
   {
    "body_part": null,
    "from": "Questionable",
-   "mine": false,
-   "owner": "coltierney",
-   "player": "Caleb Douglas",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Xavier Hutchinson",
    "to": null
   },
   {
-   "body_part": "Shoulder",
+   "body_part": null,
    "from": "Questionable",
    "mine": false,
-   "owner": "dleach16",
-   "player": "Dallas Goedert",
-   "to": "Out"
+   "owner": "PawtucketPatriot",
+   "player": "Bhayshul Tuten",
+   "to": null
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "PawtucketPatriot",
+   "player": "Brock Bowers",
+   "to": null
   },
   {
    "body_part": "Ankle",
-   "from": null,
-   "mine": false,
-   "owner": "pauliv8811",
-   "player": "Isiah Pacheco",
-   "to": "Questionable"
-  },
-  {
-   "body_part": "Ribs",
-   "from": null,
-   "mine": false,
-   "owner": "PawtucketPatriot",
-   "player": "Joe Burrow",
-   "to": "Questionable"
-  },
-  {
-   "body_part": null,
    "from": "Questionable",
    "mine": false,
-   "owner": "TheDudePlayingADude",
-   "player": "Konata Mumpfield",
-   "to": null
-  },
-  {
-   "body_part": null,
-   "from": "Questionable",
-   "mine": false,
-   "owner": "PawtucketPatriot",
-   "player": "Kyren Williams",
-   "to": null
+   "owner": "erictheleghel",
+   "player": "Bucky Irving",
+   "to": "Out"
   },
   {
    "body_part": null,
    "from": "Questionable",
    "mine": false,
    "owner": "wmont",
-   "player": "Parker Washington",
+   "player": "Harold Fannin Jr.",
+   "to": null
+  },
+  {
+   "body_part": "Ankle",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "pauliv8811",
+   "player": "Isiah Pacheco",
+   "to": "Out"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "chopkins30",
+   "player": "Jahmyr Gibbs",
    "to": null
   },
   {
    "body_part": null,
    "from": "Questionable",
    "mine": false,
-   "owner": "erictheleghel",
-   "player": "Patrick Mahomes",
+   "owner": "PawtucketPatriot",
+   "player": "Joe Burrow",
    "to": null
-  },
-  {
-   "body_part": "Knee",
-   "from": null,
-   "mine": false,
-   "owner": "brendonferreira",
-   "player": "Rhamondre Stevenson",
-   "to": "Questionable"
-  },
-  {
-   "body_part": "Hip",
-   "from": null,
-   "mine": false,
-   "owner": "nusskyle",
-   "player": "Samaje Perine",
-   "to": "Questionable"
   },
   {
    "body_part": null,
    "from": "Questionable",
    "mine": false,
-   "owner": "coltierney",
-   "player": "Tony Pollard",
+   "owner": "NikoGs",
+   "player": "Josh Jacobs",
+   "to": null
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "chopkins30",
+   "player": "Kyle Pitts Sr.",
    "to": null
   },
   {
@@ -124,16 +100,43 @@
    "to": "Out"
   },
   {
-   "body_part": "Knee",
-   "from": null,
+   "body_part": null,
+   "from": "Questionable",
    "mine": false,
-   "owner": "kitano",
-   "player": "Zach Charbonnet",
-   "to": "Questionable"
+   "owner": "chopkins30",
+   "player": "Zay Flowers",
+   "to": null
   }
  ],
  "my_team_changed": true,
  "rosters": [
+  {
+   "added": [],
+   "dropped": [
+    "Jerry Jeudy"
+   ],
+   "moved_to_ir": [],
+   "owner": "kitano",
+   "roster_id": 4
+  },
+  {
+   "added": [],
+   "dropped": [],
+   "moved_to_ir": [
+    "Trevor Lawrence"
+   ],
+   "owner": "brendonferreira",
+   "roster_id": 5
+  },
+  {
+   "added": [],
+   "dropped": [
+    "Sione Vaki"
+   ],
+   "moved_to_ir": [],
+   "owner": "dleach16",
+   "roster_id": 7
+  },
   {
    "added": [
     "DEN DEF"
@@ -147,39 +150,51 @@
   },
   {
    "added": [
-    "Kalif Raymond"
+    "Chris Bell"
    ],
-   "dropped": [
-    "Nicholas Singleton"
+   "dropped": [],
+   "moved_to_ir": [
+    "Isiah Pacheco"
    ],
-   "moved_to_ir": [],
    "owner": "pauliv8811",
    "roster_id": 9
   },
   {
    "added": [
-    "Tommy Tremble"
+    "Ty Johnson",
+    "CIN DEF"
    ],
    "dropped": [
-    "Malachi Fields"
+    "Mike Washington Jr."
    ],
    "moved_to_ir": [
-    "Darren Waller"
+    "Bucky Irving"
    ],
-   "owner": "mvlzqz",
-   "roster_id": 10
+   "owner": "erictheleghel",
+   "roster_id": 11
   },
   {
    "added": [
-    "Mike Washington Jr."
+    "Seth McGowan"
    ],
-   "dropped": [],
+   "dropped": [
+    "Corey Kiner"
+   ],
    "moved_to_ir": [],
-   "owner": "erictheleghel",
-   "roster_id": 11
+   "owner": "phile2211",
+   "roster_id": 13
+  },
+  {
+   "added": [],
+   "dropped": [
+    "Tyrone Tracy Jr."
+   ],
+   "moved_to_ir": [],
+   "owner": "chopkins30",
+   "roster_id": 14
   }
  ],
- "since": "2026-12-17T16:52:50+00:00",
+ "since": "2026-12-18T11:40:18+00:00",
  "waiver_moves": [
   {
    "from": 11,
