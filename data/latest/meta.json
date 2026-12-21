@@ -6,17 +6,15 @@
   "rostered_players": 200,
   "rosters": 14,
   "season_stats": 8223,
-  "transactions": 75
+  "transactions": 77
  },
- "fetched_at": "2026-12-20T17:50:51+00:00",
- "kind": "sunday",
+ "fetched_at": "2026-12-21T11:40:17+00:00",
+ "kind": "daily",
  "ok": true,
  "season": "2026",
  "trigger": {
-  "cron_lag_min": 271,
-  "event": "schedule",
-  "kind": "sunday",
-  "schedule": "20 13 * * 0"
+  "event": "workflow_dispatch",
+  "kind": "daily"
  },
  "warnings": [],
  "week": 15
