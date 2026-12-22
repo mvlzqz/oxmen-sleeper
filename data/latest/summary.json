@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T11:40:18+00:00",
+ "fetched_at": "2026-12-22T17:39:07+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -1216,6 +1216,26 @@
      "team": "MIA"
     },
     {
+     "id": "13281",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "season": {
+      "gp": 7.0,
+      "off_snp": 287.0,
+      "pass_att": 1.0,
+      "pts_ppr": 58.0,
+      "rec": 28.0,
+      "rec_td": 1.0,
+      "rec_tgt": 39.0,
+      "rec_yd": 256.0,
+      "rush_att": 1.0,
+      "rush_yd": 4.0,
+      "snap_pct": 60,
+      "tm_off_snp": 475.0
+     },
+     "team": "NO"
+    },
+    {
      "id": "13337",
      "name": "Emmett Johnson",
      "pos": "RB",
@@ -1234,23 +1254,6 @@
       "tm_off_snp": 838.0
      },
      "team": "KC"
-    },
-    {
-     "id": "1479",
-     "name": "Keenan Allen",
-     "pos": "WR",
-     "season": {
-      "gp": 14.0,
-      "off_snp": 523.0,
-      "pts_ppr": 134.4,
-      "rec": 62.0,
-      "rec_td": 2.0,
-      "rec_tgt": 85.0,
-      "rec_yd": 604.0,
-      "snap_pct": 57,
-      "tm_off_snp": 912.0
-     },
-     "team": "SF"
     }
    ],
    "ir": [
@@ -1274,6 +1277,27 @@
       "tm_off_snp": 644.0
      },
      "team": "NE"
+    },
+    {
+     "id": "9753",
+     "inj": "Out (Concussion)",
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "season": {
+      "gp": 7.0,
+      "off_snp": 244.0,
+      "pts_ppr": 86.0,
+      "rec": 12.0,
+      "rec_td": 1.0,
+      "rec_tgt": 15.0,
+      "rec_yd": 72.0,
+      "rush_att": 113.0,
+      "rush_td": 2.0,
+      "rush_yd": 488.0,
+      "snap_pct": 57,
+      "tm_off_snp": 428.0
+     },
+     "team": "SEA"
     }
    ],
    "lineup": [
@@ -1321,26 +1345,8 @@
      "team": "BAL"
     },
     {
-     "id": "9753",
-     "inj": "Out (Concussion)",
-     "name": "Zach Charbonnet",
-     "pos": "RB",
-     "season": {
-      "gp": 7.0,
-      "off_snp": 244.0,
-      "pts_ppr": 86.0,
-      "rec": 12.0,
-      "rec_td": 1.0,
-      "rec_tgt": 15.0,
-      "rec_yd": 72.0,
-      "rush_att": 113.0,
-      "rush_td": 2.0,
-      "rush_yd": 488.0,
-      "snap_pct": 57,
-      "tm_off_snp": 428.0
-     },
-     "slot": "RB",
-     "team": "SEA"
+     "empty": true,
+     "slot": "RB"
     },
     {
      "id": "8137",
@@ -1401,25 +1407,22 @@
      "team": "HOU"
     },
     {
-     "id": "13281",
-     "name": "Jordyn Tyson",
+     "id": "1479",
+     "name": "Keenan Allen",
      "pos": "WR",
      "season": {
-      "gp": 7.0,
-      "off_snp": 287.0,
-      "pass_att": 1.0,
-      "pts_ppr": 58.0,
-      "rec": 28.0,
-      "rec_td": 1.0,
-      "rec_tgt": 39.0,
-      "rec_yd": 256.0,
-      "rush_att": 1.0,
-      "rush_yd": 4.0,
-      "snap_pct": 60,
-      "tm_off_snp": 475.0
+      "gp": 14.0,
+      "off_snp": 523.0,
+      "pts_ppr": 134.4,
+      "rec": 62.0,
+      "rec_td": 2.0,
+      "rec_tgt": 85.0,
+      "rec_yd": 604.0,
+      "snap_pct": 57,
+      "tm_off_snp": 912.0
      },
      "slot": "FLEX",
-     "team": "NO"
+     "team": "SF"
     },
     {
      "id": "6528",
@@ -1446,7 +1449,7 @@
     }
    ],
    "lineup_flags": [
-    "RB Zach Charbonnet is Out (Concussion)"
+    "RB slot is EMPTY"
    ],
    "owner": "kitano",
    "owner_id": "473949092301500416",
@@ -3382,14 +3385,14 @@
      "team": "KC"
     },
     {
-     "id": "CIN",
-     "name": "CIN DEF",
+     "id": "PIT",
+     "name": "PIT DEF",
      "pos": "DEF",
      "season": {
       "gp": 14.0,
-      "pts_ppr": 105.0
+      "pts_ppr": 138.0
      },
-     "team": "CIN"
+     "team": "PIT"
     }
    ],
    "ir": [
@@ -3459,26 +3462,24 @@
      "team": "MIN"
     },
     {
-     "id": "9509",
-     "inj": "Questionable (Knee)",
-     "name": "Bijan Robinson",
+     "id": "13345",
+     "name": "Jonah Coleman",
      "pos": "RB",
      "season": {
-      "gp": 14.0,
-      "off_snp": 650.0,
-      "pts_ppr": 265.1,
-      "rec": 49.0,
-      "rec_td": 2.0,
-      "rec_tgt": 65.0,
-      "rec_yd": 422.0,
-      "rush_att": 258.0,
-      "rush_td": 7.0,
-      "rush_yd": 1219.0,
-      "snap_pct": 73,
-      "tm_off_snp": 891.0
+      "gp": 10.0,
+      "off_snp": 365.0,
+      "pts_ppr": 158.4,
+      "rec": 31.0,
+      "rec_tgt": 35.0,
+      "rec_yd": 229.0,
+      "rush_att": 128.0,
+      "rush_td": 9.0,
+      "rush_yd": 505.0,
+      "snap_pct": 56,
+      "tm_off_snp": 656.0
      },
      "slot": "RB",
-     "team": "ATL"
+     "team": "DEN"
     },
     {
      "id": "7594",
@@ -3556,24 +3557,26 @@
      "team": "SF"
     },
     {
-     "id": "13345",
-     "name": "Jonah Coleman",
+     "id": "9509",
+     "inj": "Questionable (Knee)",
+     "name": "Bijan Robinson",
      "pos": "RB",
      "season": {
-      "gp": 10.0,
-      "off_snp": 365.0,
-      "pts_ppr": 158.4,
-      "rec": 31.0,
-      "rec_tgt": 35.0,
-      "rec_yd": 229.0,
-      "rush_att": 128.0,
-      "rush_td": 9.0,
-      "rush_yd": 505.0,
-      "snap_pct": 56,
-      "tm_off_snp": 656.0
+      "gp": 14.0,
+      "off_snp": 650.0,
+      "pts_ppr": 265.1,
+      "rec": 49.0,
+      "rec_td": 2.0,
+      "rec_tgt": 65.0,
+      "rec_yd": 422.0,
+      "rush_att": 258.0,
+      "rush_td": 7.0,
+      "rush_yd": 1219.0,
+      "snap_pct": 73,
+      "tm_off_snp": 891.0
      },
      "slot": "FLEX",
-     "team": "DEN"
+     "team": "ATL"
     },
     {
      "id": "11786",
@@ -3588,19 +3591,19 @@
      "team": "JAX"
     },
     {
-     "id": "PIT",
-     "name": "PIT DEF",
+     "id": "CIN",
+     "name": "CIN DEF",
      "pos": "DEF",
      "season": {
       "gp": 14.0,
-      "pts_ppr": 138.0
+      "pts_ppr": 105.0
      },
      "slot": "DEF",
-     "team": "PIT"
+     "team": "CIN"
     }
    ],
    "lineup_flags": [
-    "RB Bijan Robinson is Questionable (Knee)"
+    "FLEX Bijan Robinson is Questionable (Knee)"
    ],
    "owner": "erictheleghel",
    "owner_id": "730759755336929280",
