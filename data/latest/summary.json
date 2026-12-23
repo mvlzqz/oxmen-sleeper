@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T11:40:17+00:00",
+ "fetched_at": "2026-12-23T17:31:06+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -1512,28 +1512,6 @@
      "team": "NYJ"
     },
     {
-     "id": "13287",
-     "inj": "IR (Ankle)",
-     "name": "Jeremiyah Love",
-     "pos": "RB",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 189.0,
-      "pts_ppr": 53.4,
-      "rec": 11.0,
-      "rec_td": 1.0,
-      "rec_tgt": 14.0,
-      "rec_yd": 36.0,
-      "rush_att": 76.0,
-      "rush_td": 1.0,
-      "rush_yd": 268.0,
-      "snap_pct": 44,
-      "tm_off_snp": 432.0
-     },
-     "status": "Inactive",
-     "team": "ARI"
-    },
-    {
      "id": "13294",
      "name": "Makai Lemon",
      "pos": "WR",
@@ -1568,51 +1546,7 @@
       "tm_off_snp": 948.0
      },
      "team": "TB"
-    }
-   ],
-   "ir": [
-    {
-     "id": "2133",
-     "inj": "IR (Hamstring)",
-     "name": "Davante Adams",
-     "pos": "WR",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 327.0,
-      "pts_ppr": 102.0,
-      "rec": 30.0,
-      "rec_td": 4.0,
-      "rec_tgt": 49.0,
-      "rec_yd": 480.0,
-      "snap_pct": 76,
-      "tm_off_snp": 433.0
-     },
-     "status": "Inactive",
-     "team": "LAR"
     },
-    {
-     "id": "7523",
-     "inj": "Questionable (Concussion)",
-     "name": "Trevor Lawrence",
-     "pos": "QB",
-     "season": {
-      "gp": 13.0,
-      "off_snp": 806.0,
-      "pass_att": 403.0,
-      "pass_int": 11.0,
-      "pass_td": 23.0,
-      "pass_yd": 3167.0,
-      "pts_ppr": 231.88,
-      "rush_att": 42.0,
-      "rush_td": 2.0,
-      "rush_yd": 162.0,
-      "snap_pct": 98,
-      "tm_off_snp": 826.0
-     },
-     "team": "JAX"
-    }
-   ],
-   "lineup": [
     {
      "id": "9229",
      "name": "Anthony Richardson Sr.",
@@ -1634,28 +1568,95 @@
       "snap_pct": 24,
       "tm_off_snp": 905.0
      },
-     "slot": "QB",
      "team": "IND"
-    },
+    }
+   ],
+   "ir": [
     {
-     "id": "12469",
-     "name": "Dylan Sampson",
+     "id": "13287",
+     "inj": "IR (Ankle)",
+     "name": "Jeremiyah Love",
      "pos": "RB",
      "season": {
-      "gp": 9.0,
-      "off_snp": 279.0,
-      "pts_ppr": 79.6,
-      "rec": 28.0,
-      "rec_tgt": 38.0,
-      "rec_yd": 248.0,
-      "rush_att": 45.0,
+      "gp": 6.0,
+      "off_snp": 189.0,
+      "pts_ppr": 53.4,
+      "rec": 11.0,
+      "rec_td": 1.0,
+      "rec_tgt": 14.0,
+      "rec_yd": 36.0,
+      "rush_att": 76.0,
       "rush_td": 1.0,
-      "rush_yd": 208.0,
-      "snap_pct": 47,
-      "tm_off_snp": 589.0
+      "rush_yd": 268.0,
+      "snap_pct": 44,
+      "tm_off_snp": 432.0
+     },
+     "status": "Inactive",
+     "team": "ARI"
+    },
+    {
+     "id": "2133",
+     "inj": "IR (Hamstring)",
+     "name": "Davante Adams",
+     "pos": "WR",
+     "season": {
+      "gp": 6.0,
+      "off_snp": 327.0,
+      "pts_ppr": 102.0,
+      "rec": 30.0,
+      "rec_td": 4.0,
+      "rec_tgt": 49.0,
+      "rec_yd": 480.0,
+      "snap_pct": 76,
+      "tm_off_snp": 433.0
+     },
+     "status": "Inactive",
+     "team": "LAR"
+    }
+   ],
+   "lineup": [
+    {
+     "id": "7523",
+     "inj": "Questionable (Concussion)",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 806.0,
+      "pass_att": 403.0,
+      "pass_int": 11.0,
+      "pass_td": 23.0,
+      "pass_yd": 3167.0,
+      "pts_ppr": 231.88,
+      "rush_att": 42.0,
+      "rush_td": 2.0,
+      "rush_yd": 162.0,
+      "snap_pct": 98,
+      "tm_off_snp": 826.0
+     },
+     "slot": "QB",
+     "team": "JAX"
+    },
+    {
+     "id": "7611",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "season": {
+      "gp": 14.0,
+      "off_snp": 616.0,
+      "pts_ppr": 196.7,
+      "rec": 43.0,
+      "rec_td": 3.0,
+      "rec_tgt": 54.0,
+      "rec_yd": 358.0,
+      "rush_att": 179.0,
+      "rush_td": 5.0,
+      "rush_yd": 719.0,
+      "snap_pct": 68,
+      "tm_off_snp": 903.0
      },
      "slot": "RB",
-     "team": "CLE"
+     "team": "NE"
     },
     {
      "id": "4034",
@@ -1737,25 +1738,24 @@
      "team": "ARI"
     },
     {
-     "id": "7611",
-     "name": "Rhamondre Stevenson",
+     "id": "12469",
+     "name": "Dylan Sampson",
      "pos": "RB",
      "season": {
-      "gp": 14.0,
-      "off_snp": 616.0,
-      "pts_ppr": 196.7,
-      "rec": 43.0,
-      "rec_td": 3.0,
-      "rec_tgt": 54.0,
-      "rec_yd": 358.0,
-      "rush_att": 179.0,
-      "rush_td": 5.0,
-      "rush_yd": 719.0,
-      "snap_pct": 68,
-      "tm_off_snp": 903.0
+      "gp": 9.0,
+      "off_snp": 279.0,
+      "pts_ppr": 79.6,
+      "rec": 28.0,
+      "rec_tgt": 38.0,
+      "rec_yd": 248.0,
+      "rush_att": 45.0,
+      "rush_td": 1.0,
+      "rush_yd": 208.0,
+      "snap_pct": 47,
+      "tm_off_snp": 589.0
      },
      "slot": "FLEX",
-     "team": "NE"
+     "team": "CLE"
     },
     {
      "id": "3451",
@@ -1781,7 +1781,9 @@
      "team": "JAX"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "QB Trevor Lawrence is Questionable (Concussion)"
+   ],
    "owner": "brendonferreira",
    "owner_id": "1129841310569099264",
    "pa": 1597.58,
@@ -1832,6 +1834,23 @@
      "team": "TEN"
     },
     {
+     "id": "13297",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 191.0,
+      "pts_ppr": 52.7,
+      "rec": 10.0,
+      "rec_td": 3.0,
+      "rec_tgt": 25.0,
+      "rec_yd": 247.0,
+      "snap_pct": 29,
+      "tm_off_snp": 651.0
+     },
+     "team": "ARI"
+    },
+    {
      "id": "13301",
      "inj": "Questionable (Knee)",
      "name": "Antonio Williams",
@@ -1868,16 +1887,6 @@
       "tm_off_snp": 883.0
      },
      "team": "SF"
-    },
-    {
-     "id": "NYJ",
-     "name": "NYJ DEF",
-     "pos": "DEF",
-     "season": {
-      "gp": 14.0,
-      "pts_ppr": 94.0
-     },
-     "team": "NYJ"
     }
    ],
    "ir": [
@@ -2081,6 +2090,7 @@
    "player_ids": [
     "12522",
     "12718",
+    "13297",
     "13301",
     "13414",
     "1466",
@@ -2091,7 +2101,6 @@
     "8408",
     "9224",
     "9484",
-    "NYJ",
     "WAS"
    ],
    "record": "4-10",
