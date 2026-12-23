@@ -1,12 +1,11 @@
 {
- "fetched_at": "2026-12-22T17:39:07+00:00",
+ "fetched_at": "2026-12-23T11:40:17+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
   "bench": [
    {
     "id": "10218",
-    "inj": "Questionable (Hip)",
     "name": "Xavier Hutchinson",
     "pos": "WR",
     "season": {
@@ -43,7 +42,7 @@
    },
    {
     "id": "12512",
-    "inj": "Out (Concussion)",
+    "inj": "Questionable (Concussion)",
     "name": "Quinshon Judkins",
     "pos": "RB",
     "season": {
@@ -105,7 +104,7 @@
    },
    {
     "id": "2505",
-    "inj": "Out (Knee)",
+    "inj": "Questionable (Knee)",
     "name": "Darren Waller",
     "pos": "TE",
     "season": {
@@ -205,7 +204,7 @@
    },
    {
     "id": "2216",
-    "inj": "Out (Achilles)",
+    "inj": "Questionable (Achilles)",
     "name": "Mike Evans",
     "pos": "WR",
     "season": {
@@ -286,7 +285,7 @@
    }
   ],
   "lineup_flags": [
-   "WR Mike Evans is Out (Achilles)"
+   "WR Mike Evans is Questionable (Achilles)"
   ],
   "owner": "mvlzqz",
   "owner_id": "1134465499829592064",
@@ -315,7 +314,12 @@
   "team_name": "Cockermouth Castle",
   "waiver_position": 4
  },
- "opponent_this_week": null,
+ "opponent_this_week": {
+  "my_points": 0.0,
+  "owner": "kitano",
+  "roster_id": 4,
+  "their_points": 0.0
+ },
  "rosters": [
   {
    "bench": [
@@ -358,7 +362,6 @@
     },
     {
      "id": "5995",
-     "inj": "Questionable (Concussion)",
      "name": "Justice Hill",
      "pos": "RB",
      "season": {
@@ -382,7 +385,7 @@
      "pos": "WR",
      "season": {
       "gp": 15.0,
-      "off_snp": 593.0,
+      "off_snp": 618.0,
       "pts_ppr": 124.5,
       "rec": 53.0,
       "rec_td": 2.0,
@@ -390,8 +393,8 @@
       "rec_yd": 588.0,
       "rush_att": 1.0,
       "rush_yd": 7.0,
-      "snap_pct": 64,
-      "tm_off_snp": 921.0
+      "snap_pct": 63,
+      "tm_off_snp": 987.0
      },
      "team": "KC"
     }
@@ -425,7 +428,7 @@
      "pos": "RB",
      "season": {
       "gp": 11.0,
-      "off_snp": 476.0,
+      "off_snp": 528.0,
       "pts_ppr": 250.7,
       "rec": 33.0,
       "rec_td": 4.0,
@@ -434,8 +437,8 @@
       "rush_att": 223.0,
       "rush_td": 10.0,
       "rush_yd": 1104.0,
-      "snap_pct": 73,
-      "tm_off_snp": 648.0
+      "snap_pct": 74,
+      "tm_off_snp": 714.0
      },
      "slot": "RB",
      "team": "KC"
@@ -463,6 +466,7 @@
     },
     {
      "id": "8167",
+     "inj": "Questionable (Quadriceps)",
      "name": "Christian Watson",
      "pos": "WR",
      "season": {
@@ -559,7 +563,9 @@
      "team": "CLE"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "WR Christian Watson is Questionable (Quadriceps)"
+   ],
    "owner": "coltierney",
    "owner_id": "1028748479369187328",
    "pa": 1573.98,
@@ -583,7 +589,7 @@
    "roster_id": 1,
    "taxi": [],
    "team_name": "Cocks",
-   "waiver_position": 10
+   "waiver_position": 8
   },
   {
    "bench": [
@@ -612,19 +618,20 @@
      "pos": "TE",
      "season": {
       "gp": 14.0,
-      "off_snp": 535.0,
+      "off_snp": 587.0,
       "pts_ppr": 126.7,
       "rec": 49.0,
       "rec_td": 4.0,
       "rec_tgt": 59.0,
       "rec_yd": 537.0,
       "snap_pct": 65,
-      "tm_off_snp": 827.0
+      "tm_off_snp": 903.0
      },
      "team": "NE"
     },
     {
      "id": "4147",
+     "inj": "Questionable (Hip)",
      "name": "Samaje Perine",
      "pos": "RB",
      "season": {
@@ -649,7 +656,7 @@
      "pos": "WR",
      "season": {
       "gp": 10.0,
-      "off_snp": 409.0,
+      "off_snp": 478.0,
       "pts_ppr": 91.3,
       "rec": 38.0,
       "rec_td": 2.0,
@@ -657,8 +664,8 @@
       "rec_yd": 414.0,
       "rush_att": 1.0,
       "rush_yd": -1.0,
-      "snap_pct": 72,
-      "tm_off_snp": 570.0
+      "snap_pct": 74,
+      "tm_off_snp": 646.0
      },
      "team": "NE"
     }
@@ -902,7 +909,7 @@
    "roster_id": 2,
    "taxi": [],
    "team_name": "Tears and Beers",
-   "waiver_position": 13
+   "waiver_position": 11
   },
   {
    "bench": [
@@ -927,35 +934,24 @@
      "team": "SEA"
     },
     {
-     "id": "12490",
-     "name": "Bhayshul Tuten",
+     "id": "8150",
+     "name": "Kyren Williams",
      "pos": "RB",
      "season": {
-      "gp": 12.0,
-      "off_snp": 414.0,
-      "pts_ppr": 183.6,
-      "rec": 22.0,
-      "rec_td": 3.0,
-      "rec_tgt": 26.0,
-      "rec_yd": 225.0,
-      "rush_att": 199.0,
+      "gp": 14.0,
+      "off_snp": 605.0,
+      "pts_ppr": 200.7,
+      "rec": 46.0,
+      "rec_td": 2.0,
+      "rec_tgt": 62.0,
+      "rec_yd": 302.0,
+      "rush_att": 167.0,
       "rush_td": 7.0,
-      "rush_yd": 791.0,
-      "snap_pct": 54,
-      "tm_off_snp": 770.0
+      "rush_yd": 745.0,
+      "snap_pct": 63,
+      "tm_off_snp": 967.0
      },
-     "team": "JAX"
-    },
-    {
-     "id": "1264",
-     "name": "Justin Tucker",
-     "pos": "K",
-     "season": {
-      "gp": 3.0,
-      "pts_ppr": 26.0,
-      "tm_off_snp": 138.0
-     },
-     "team": "KC"
+     "team": "LAR"
     },
     {
      "id": "9756",
@@ -975,12 +971,23 @@
       "tm_off_snp": 629.0
      },
      "team": "MIN"
+    },
+    {
+     "id": "LAR",
+     "name": "LAR DEF",
+     "pos": "DEF",
+     "season": {
+      "gp": 14.0,
+      "pts_ppr": 103.0
+     },
+     "team": "LAR"
     }
    ],
    "ir": [],
    "lineup": [
     {
      "id": "6770",
+     "inj": "Questionable (Undisclosed)",
      "name": "Joe Burrow",
      "pos": "QB",
      "season": {
@@ -1001,25 +1008,25 @@
      "team": "CIN"
     },
     {
-     "id": "8150",
-     "name": "Kyren Williams",
+     "id": "12490",
+     "name": "Bhayshul Tuten",
      "pos": "RB",
      "season": {
-      "gp": 14.0,
-      "off_snp": 605.0,
-      "pts_ppr": 200.7,
-      "rec": 46.0,
-      "rec_td": 2.0,
-      "rec_tgt": 62.0,
-      "rec_yd": 302.0,
-      "rush_att": 167.0,
+      "gp": 12.0,
+      "off_snp": 414.0,
+      "pts_ppr": 183.6,
+      "rec": 22.0,
+      "rec_td": 3.0,
+      "rec_tgt": 26.0,
+      "rec_yd": 225.0,
+      "rush_att": 199.0,
       "rush_td": 7.0,
-      "rush_yd": 745.0,
-      "snap_pct": 63,
-      "tm_off_snp": 967.0
+      "rush_yd": 791.0,
+      "snap_pct": 54,
+      "tm_off_snp": 770.0
      },
      "slot": "RB",
-     "team": "LAR"
+     "team": "JAX"
     },
     {
      "id": "8138",
@@ -1125,30 +1132,32 @@
      "team": "TB"
     },
     {
-     "id": "12185",
-     "name": "Spencer Shrader",
+     "id": "7042",
+     "name": "Tyler Bass",
      "pos": "K",
      "season": {
       "gp": 14.0,
-      "pts_ppr": 135.0,
-      "tm_off_snp": 905.0
+      "pts_ppr": 141.0,
+      "tm_off_snp": 942.0
      },
      "slot": "K",
-     "team": "IND"
+     "team": "BUF"
     },
     {
-     "id": "LAR",
-     "name": "LAR DEF",
+     "id": "NO",
+     "name": "NO DEF",
      "pos": "DEF",
      "season": {
       "gp": 14.0,
-      "pts_ppr": 103.0
+      "pts_ppr": 78.0
      },
      "slot": "DEF",
-     "team": "LAR"
+     "team": "NO"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "QB Joe Burrow is Questionable (Undisclosed)"
+   ],
    "owner": "PawtucketPatriot",
    "owner_id": "1129839158073237504",
    "pa": 1490.24,
@@ -1156,23 +1165,23 @@
    "player_ids": [
     "11435",
     "11604",
-    "12185",
     "12490",
     "12501",
-    "1264",
     "6770",
+    "7042",
     "8138",
     "8150",
     "9488",
     "9506",
     "9756",
-    "LAR"
+    "LAR",
+    "NO"
    ],
    "record": "11-3",
    "roster_id": 3,
    "taxi": [],
-   "team_name": "We’re on to da Donny",
-   "waiver_position": 7
+   "team_name": "Donny Does Dallas",
+   "waiver_position": 14
   },
   {
    "bench": [
@@ -1197,7 +1206,7 @@
     },
     {
      "id": "12495",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Ollie Gordon II",
      "pos": "RB",
      "season": {
@@ -1241,7 +1250,7 @@
      "pos": "RB",
      "season": {
       "gp": 14.0,
-      "off_snp": 345.0,
+      "off_snp": 359.0,
       "pts_ppr": 148.1,
       "rec": 31.0,
       "rec_td": 3.0,
@@ -1250,10 +1259,31 @@
       "rush_att": 94.0,
       "rush_td": 3.0,
       "rush_yd": 410.0,
-      "snap_pct": 41,
-      "tm_off_snp": 838.0
+      "snap_pct": 40,
+      "tm_off_snp": 904.0
      },
      "team": "KC"
+    },
+    {
+     "id": "6797",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 816.0,
+      "pass_att": 373.0,
+      "pass_int": 14.0,
+      "pass_td": 13.0,
+      "pass_yd": 2603.0,
+      "pts_ppr": 193.32,
+      "rec_tgt": 1.0,
+      "rush_att": 64.0,
+      "rush_td": 3.0,
+      "rush_yd": 352.0,
+      "snap_pct": 98,
+      "tm_off_snp": 831.0
+     },
+     "team": "LAC"
     }
    ],
    "ir": [
@@ -1280,7 +1310,7 @@
     },
     {
      "id": "9753",
-     "inj": "Out (Concussion)",
+     "inj": "Questionable (Concussion)",
      "name": "Zach Charbonnet",
      "pos": "RB",
      "season": {
@@ -1302,24 +1332,8 @@
    ],
    "lineup": [
     {
-     "id": "12524",
-     "name": "Shedeur Sanders",
-     "pos": "QB",
-     "season": {
-      "gp": 7.0,
-      "off_snp": 269.0,
-      "pass_att": 114.0,
-      "pass_int": 2.0,
-      "pass_td": 5.0,
-      "pass_yd": 951.0,
-      "pts_ppr": 66.84,
-      "rush_att": 33.0,
-      "rush_yd": 148.0,
-      "snap_pct": 30,
-      "tm_off_snp": 911.0
-     },
-     "slot": "QB",
-     "team": "CLE"
+     "empty": true,
+     "slot": "QB"
     },
     {
      "id": "3198",
@@ -1449,6 +1463,7 @@
     }
    ],
    "lineup_flags": [
+    "QB slot is EMPTY",
     "RB slot is EMPTY"
    ],
    "owner": "kitano",
@@ -1460,13 +1475,13 @@
     "11583",
     "12492",
     "12495",
-    "12524",
     "13281",
     "13337",
     "1479",
     "3198",
     "5001",
     "6528",
+    "6797",
     "8137",
     "9753",
     "GB"
@@ -1475,7 +1490,7 @@
    "roster_id": 4,
    "taxi": [],
    "team_name": "Chug Jesus Heals All ⭐️⭐️",
-   "waiver_position": 6
+   "waiver_position": 13
   },
   {
    "bench": [
@@ -1577,7 +1592,7 @@
     },
     {
      "id": "7523",
-     "inj": "Out (Concussion)",
+     "inj": "Questionable (Concussion)",
      "name": "Trevor Lawrence",
      "pos": "QB",
      "season": {
@@ -1727,7 +1742,7 @@
      "pos": "RB",
      "season": {
       "gp": 14.0,
-      "off_snp": 548.0,
+      "off_snp": 616.0,
       "pts_ppr": 196.7,
       "rec": 43.0,
       "rec_td": 3.0,
@@ -1736,8 +1751,8 @@
       "rush_att": 179.0,
       "rush_td": 5.0,
       "rush_yd": 719.0,
-      "snap_pct": 66,
-      "tm_off_snp": 827.0
+      "snap_pct": 68,
+      "tm_off_snp": 903.0
      },
      "slot": "FLEX",
      "team": "NE"
@@ -1792,7 +1807,7 @@
    "roster_id": 5,
    "taxi": [],
    "team_name": "Glizzy man",
-   "waiver_position": 11
+   "waiver_position": 9
   },
   {
    "bench": [
@@ -1818,6 +1833,7 @@
     },
     {
      "id": "13301",
+     "inj": "Questionable (Knee)",
      "name": "Antonio Williams",
      "pos": "WR",
      "season": {
@@ -1953,7 +1969,6 @@
     },
     {
      "id": "7525",
-     "inj": "Questionable (Back)",
      "name": "DeVonta Smith",
      "pos": "WR",
      "season": {
@@ -1996,7 +2011,7 @@
      "pos": "TE",
      "season": {
       "gp": 14.0,
-      "off_snp": 629.0,
+      "off_snp": 683.0,
       "pts_ppr": 181.4,
       "rec": 60.0,
       "rec_td": 5.0,
@@ -2005,8 +2020,8 @@
       "rush_att": 1.0,
       "rush_td": 1.0,
       "rush_yd": 1.0,
-      "snap_pct": 75,
-      "tm_off_snp": 838.0
+      "snap_pct": 76,
+      "tm_off_snp": 904.0
      },
      "slot": "TE",
      "team": "KC"
@@ -2057,8 +2072,7 @@
     }
    ],
    "lineup_flags": [
-    "RB Chase Brown is Questionable (Ankle)",
-    "WR DeVonta Smith is Questionable (Back)"
+    "RB Chase Brown is Questionable (Ankle)"
    ],
    "owner": "TheDudePlayingADude",
    "owner_id": "1129893647417270272",
@@ -2094,14 +2108,14 @@
      "pos": "WR",
      "season": {
       "gp": 12.0,
-      "off_snp": 439.0,
+      "off_snp": 498.0,
       "pts_ppr": 112.0,
       "rec": 47.0,
       "rec_td": 2.0,
       "rec_tgt": 64.0,
       "rec_yd": 530.0,
-      "snap_pct": 61,
-      "tm_off_snp": 724.0
+      "snap_pct": 63,
+      "tm_off_snp": 790.0
      },
      "team": "KC"
     },
@@ -2162,7 +2176,6 @@
    "ir": [
     {
      "id": "5022",
-     "inj": "Out (Shoulder)",
      "name": "Dallas Goedert",
      "pos": "TE",
      "season": {
@@ -2205,6 +2218,7 @@
     },
     {
      "id": "4199",
+     "inj": "Questionable (Knee)",
      "name": "Aaron Jones Sr.",
      "pos": "RB",
      "season": {
@@ -2353,6 +2367,7 @@
     }
    ],
    "lineup_flags": [
+    "RB Aaron Jones Sr. is Questionable (Knee)",
     "K Drew Stevens is IR (Hamstring)"
    ],
    "owner": "dleach16",
@@ -2379,7 +2394,7 @@
    "roster_id": 7,
    "taxi": [],
    "team_name": "Philly Special",
-   "waiver_position": 12
+   "waiver_position": 10
   },
   {
    "bench": [
@@ -2423,7 +2438,6 @@
     },
     {
      "id": "6918",
-     "inj": "Out (Coach's Decision)",
      "name": "Salvon Ahmed",
      "pos": "RB",
      "season": {
@@ -2702,7 +2716,7 @@
    "roster_id": 8,
    "taxi": [],
    "team_name": "💩🏟Escape Artists",
-   "waiver_position": 14
+   "waiver_position": 12
   },
   {
    "bench": [
@@ -2784,7 +2798,7 @@
    "ir": [
     {
      "id": "12517",
-     "inj": "Out (Knee)",
+     "inj": "Questionable (Knee - MCL)",
      "name": "Colston Loveland",
      "pos": "TE",
      "season": {
@@ -2802,7 +2816,7 @@
     },
     {
      "id": "8205",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Isiah Pacheco",
      "pos": "RB",
      "season": {
@@ -2903,7 +2917,7 @@
     },
     {
      "id": "7547",
-     "inj": "Out (Ribs)",
+     "inj": "Questionable (Ribs)",
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
      "season": {
@@ -2924,6 +2938,7 @@
     },
     {
      "id": "5844",
+     "inj": "Questionable (Chest)",
      "name": "T.J. Hockenson",
      "pos": "TE",
      "season": {
@@ -2984,7 +2999,8 @@
     }
    ],
    "lineup_flags": [
-    "WR Amon-Ra St. Brown is Out (Ribs)"
+    "WR Amon-Ra St. Brown is Questionable (Ribs)",
+    "TE T.J. Hockenson is Questionable (Chest)"
    ],
    "owner": "pauliv8811",
    "owner_id": "925598304476426240",
@@ -3011,13 +3027,12 @@
    "roster_id": 9,
    "taxi": [],
    "team_name": "Man of Michigan",
-   "waiver_position": 9
+   "waiver_position": 7
   },
   {
    "bench": [
     {
      "id": "10218",
-     "inj": "Questionable (Hip)",
      "name": "Xavier Hutchinson",
      "pos": "WR",
      "season": {
@@ -3054,7 +3069,7 @@
     },
     {
      "id": "12512",
-     "inj": "Out (Concussion)",
+     "inj": "Questionable (Concussion)",
      "name": "Quinshon Judkins",
      "pos": "RB",
      "season": {
@@ -3116,7 +3131,7 @@
     },
     {
      "id": "2505",
-     "inj": "Out (Knee)",
+     "inj": "Questionable (Knee)",
      "name": "Darren Waller",
      "pos": "TE",
      "season": {
@@ -3216,7 +3231,7 @@
     },
     {
      "id": "2216",
-     "inj": "Out (Achilles)",
+     "inj": "Questionable (Achilles)",
      "name": "Mike Evans",
      "pos": "WR",
      "season": {
@@ -3297,7 +3312,7 @@
     }
    ],
    "lineup_flags": [
-    "WR Mike Evans is Out (Achilles)"
+    "WR Mike Evans is Questionable (Achilles)"
    ],
    "owner": "mvlzqz",
    "owner_id": "1134465499829592064",
@@ -3329,76 +3344,8 @@
   {
    "bench": [
     {
-     "id": "11635",
-     "name": "Ladd McConkey",
-     "pos": "WR",
-     "season": {
-      "gp": 11.0,
-      "off_snp": 457.0,
-      "pts_ppr": 117.6,
-      "rec": 39.0,
-      "rec_td": 4.0,
-      "rec_tgt": 58.0,
-      "rec_yd": 566.0,
-      "snap_pct": 54,
-      "tm_off_snp": 847.0
-     },
-     "team": "LAC"
-    },
-    {
-     "id": "13305",
-     "name": "Mike Washington Jr.",
-     "pos": "RB",
-     "season": {
-      "gp": 14.0,
-      "off_snp": 243.0,
-      "pts_ppr": 59.6,
-      "rec": 4.0,
-      "rec_tgt": 8.0,
-      "rec_yd": 15.0,
-      "rush_att": 117.0,
-      "rush_td": 1.0,
-      "rush_yd": 481.0,
-      "snap_pct": 26,
-      "tm_off_snp": 924.0
-     },
-     "team": "LV"
-    },
-    {
-     "id": "4046",
-     "name": "Patrick Mahomes",
-     "pos": "QB",
-     "season": {
-      "gp": 14.0,
-      "off_snp": 820.0,
-      "pass_att": 470.0,
-      "pass_int": 8.0,
-      "pass_td": 24.0,
-      "pass_yd": 3550.0,
-      "pts_ppr": 251.1,
-      "rush_att": 40.0,
-      "rush_td": 1.0,
-      "rush_yd": 171.0,
-      "snap_pct": 98,
-      "tm_off_snp": 838.0
-     },
-     "team": "KC"
-    },
-    {
-     "id": "PIT",
-     "name": "PIT DEF",
-     "pos": "DEF",
-     "season": {
-      "gp": 14.0,
-      "pts_ppr": 138.0
-     },
-     "team": "PIT"
-    }
-   ],
-   "ir": [
-    {
      "id": "11584",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Personal)",
      "name": "Bucky Irving",
      "pos": "RB",
      "season": {
@@ -3417,6 +3364,61 @@
      },
      "team": "TB"
     },
+    {
+     "id": "11635",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "season": {
+      "gp": 11.0,
+      "off_snp": 457.0,
+      "pts_ppr": 117.6,
+      "rec": 39.0,
+      "rec_td": 4.0,
+      "rec_tgt": 58.0,
+      "rec_yd": 566.0,
+      "snap_pct": 54,
+      "tm_off_snp": 847.0
+     },
+     "team": "LAC"
+    },
+    {
+     "id": "7002",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 530.0,
+      "pts_ppr": 109.5,
+      "rec": 43.0,
+      "rec_td": 4.0,
+      "rec_tgt": 63.0,
+      "rec_yd": 445.0,
+      "snap_pct": 60,
+      "tm_off_snp": 884.0
+     },
+     "team": "NO"
+    },
+    {
+     "id": "8154",
+     "name": "Brian Robinson Jr.",
+     "pos": "RB",
+     "season": {
+      "gp": 7.0,
+      "off_snp": 136.0,
+      "pts_ppr": 59.9,
+      "rec": 7.0,
+      "rec_tgt": 9.0,
+      "rec_yd": 42.0,
+      "rush_att": 64.0,
+      "rush_td": 4.0,
+      "rush_yd": 247.0,
+      "snap_pct": 30,
+      "tm_off_snp": 454.0
+     },
+     "team": "ATL"
+    }
+   ],
+   "ir": [
     {
      "id": "12529",
      "inj": "IR (Illness)",
@@ -3591,15 +3593,15 @@
      "team": "JAX"
     },
     {
-     "id": "CIN",
-     "name": "CIN DEF",
+     "id": "HOU",
+     "name": "HOU DEF",
      "pos": "DEF",
      "season": {
       "gp": 14.0,
-      "pts_ppr": 105.0
+      "pts_ppr": 96.0
      },
      "slot": "DEF",
-     "team": "CIN"
+     "team": "HOU"
     }
    ],
    "lineup_flags": [
@@ -3615,16 +3617,15 @@
     "1166",
     "11786",
     "12529",
-    "13305",
     "13345",
-    "4046",
     "4217",
     "6801",
+    "7002",
     "7564",
     "7594",
+    "8154",
     "9509",
-    "CIN",
-    "PIT"
+    "HOU"
    ],
    "record": "12-2",
    "roster_id": 11,
@@ -3750,7 +3751,6 @@
    "lineup": [
     {
      "id": "11566",
-     "inj": "Questionable (Arm)",
      "name": "Jayden Daniels",
      "pos": "QB",
      "season": {
@@ -3793,7 +3793,7 @@
     },
     {
      "id": "4866",
-     "inj": "Out (Shoulder)",
+     "inj": "Questionable (Neck)",
      "name": "Saquon Barkley",
      "pos": "RB",
      "season": {
@@ -3834,6 +3834,7 @@
     },
     {
      "id": "2449",
+     "inj": "Questionable (Knee)",
      "name": "Stefon Diggs",
      "pos": "WR",
      "season": {
@@ -3872,7 +3873,7 @@
     },
     {
      "id": "8112",
-     "inj": "Out (Concussion)",
+     "inj": "Questionable (Concussion)",
      "name": "Drake London",
      "pos": "WR",
      "season": {
@@ -3916,9 +3917,9 @@
     }
    ],
    "lineup_flags": [
-    "QB Jayden Daniels is Questionable (Arm)",
-    "RB Saquon Barkley is Out (Shoulder)",
-    "FLEX Drake London is Out (Concussion)"
+    "RB Saquon Barkley is Questionable (Neck)",
+    "WR Stefon Diggs is Questionable (Knee)",
+    "FLEX Drake London is Questionable (Concussion)"
    ],
    "owner": "wmont",
    "owner_id": "1135271814399246336",
@@ -4246,7 +4247,7 @@
    "roster_id": 13,
    "taxi": [],
    "team_name": "Kittle’s Kill Squad",
-   "waiver_position": 8
+   "waiver_position": 6
   },
   {
    "bench": [
@@ -4370,7 +4371,6 @@
     },
     {
      "id": "12533",
-     "inj": "Questionable (Undisclosed)",
      "name": "Jacory Croskey-Merritt",
      "pos": "RB",
      "season": {
@@ -4411,7 +4411,7 @@
     },
     {
      "id": "13279",
-     "inj": "Out (Ankle)",
+     "inj": "Questionable (Ankle)",
      "name": "Carnell Tate",
      "pos": "WR",
      "season": {
@@ -4430,7 +4430,6 @@
     },
     {
      "id": "12518",
-     "inj": "Questionable (Concussion)",
      "name": "Tyler Warren",
      "pos": "TE",
      "season": {
@@ -4495,9 +4494,7 @@
     }
    ],
    "lineup_flags": [
-    "RB Jacory Croskey-Merritt is Questionable (Undisclosed)",
-    "WR Carnell Tate is Out (Ankle)",
-    "TE Tyler Warren is Questionable (Concussion)"
+    "WR Carnell Tate is Questionable (Ankle)"
    ],
    "owner": "chopkins30",
    "owner_id": "1258779579946897408",
@@ -4554,49 +4551,49 @@
    "roster_id": 6
   },
   {
-   "owner": "kitano",
-   "pos": 6,
-   "roster_id": 4
-  },
-  {
-   "owner": "PawtucketPatriot",
-   "pos": 7,
-   "roster_id": 3
-  },
-  {
    "owner": "phile2211",
-   "pos": 8,
+   "pos": 6,
    "roster_id": 13
   },
   {
    "owner": "pauliv8811",
-   "pos": 9,
+   "pos": 7,
    "roster_id": 9
   },
   {
    "owner": "coltierney",
-   "pos": 10,
+   "pos": 8,
    "roster_id": 1
   },
   {
    "owner": "brendonferreira",
-   "pos": 11,
+   "pos": 9,
    "roster_id": 5
   },
   {
    "owner": "dleach16",
-   "pos": 12,
+   "pos": 10,
    "roster_id": 7
   },
   {
    "owner": "nusskyle",
-   "pos": 13,
+   "pos": 11,
    "roster_id": 2
   },
   {
    "owner": "NikoGs",
-   "pos": 14,
+   "pos": 12,
    "roster_id": 8
+  },
+  {
+   "owner": "kitano",
+   "pos": 13,
+   "roster_id": 4
+  },
+  {
+   "owner": "PawtucketPatriot",
+   "pos": 14,
+   "roster_id": 3
   }
  ],
  "week": 16
