@@ -140,10 +140,14 @@
   "first_name": "Clayton",
   "full_name": "Clayton Tune",
   "last_name": "Tune",
-  "last_week": null,
+  "last_week": {
+   "gp": 1.0
+  },
   "position": "QB",
   "search_rank": 613,
-  "season": null,
+  "season": {
+   "gp": 1.0
+  },
   "status": "Active",
   "team": "BUF",
   "years_exp": 3
@@ -192,6 +196,8 @@
   "depth_chart_position": "RB",
   "first_name": "Chris",
   "full_name": "Chris Rodriguez Jr.",
+  "injury_body_part": "Neck",
+  "injury_status": "Questionable",
   "last_name": "Rodriguez Jr.",
   "last_week": {
    "gp": 1.0,
@@ -648,7 +654,7 @@
  "10444": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 5,
+  "depth_chart_order": 4,
   "depth_chart_position": "LWR",
   "first_name": "Cedric",
   "full_name": "Cedric Tillman",
@@ -791,7 +797,7 @@
  "10871": {
   "active": true,
   "age": 28,
-  "depth_chart_order": 3,
+  "depth_chart_order": 2,
   "depth_chart_position": "TE",
   "first_name": "Luke",
   "full_name": "Luke Schoonmaker",
@@ -1036,7 +1042,7 @@
  "11168": {
   "active": true,
   "age": 29,
-  "depth_chart_order": 3,
+  "depth_chart_order": 4,
   "depth_chart_position": "SWR",
   "first_name": "Xavier",
   "full_name": "Xavier Smith",
@@ -1343,6 +1349,8 @@
   "depth_chart_position": "QB",
   "first_name": "Tommy",
   "full_name": "Tommy DeVito",
+  "injury_body_part": "Chest",
+  "injury_status": "Questionable",
   "last_name": "DeVito",
   "last_week": {
    "gp": 1.0,
@@ -1667,7 +1675,7 @@
  "11435": {
   "active": true,
   "age": 27,
-  "depth_chart_order": 2,
+  "depth_chart_order": 1,
   "depth_chart_position": "RB",
   "first_name": "Emanuel",
   "full_name": "Emanuel Wilson",
@@ -1858,7 +1866,7 @@
   "full_name": "Joe Milton",
   "injury_body_part": "Ankle",
   "injury_notes": "Sprain",
-  "injury_status": "Doubtful",
+  "injury_status": "IR",
   "last_name": "Milton",
   "last_week": {
    "gp": 1.0,
@@ -1889,7 +1897,7 @@
    "snap_pct": 68,
    "tm_off_snp": 479.0
   },
-  "status": "Active",
+  "status": "Inactive",
   "team": "PHI",
   "years_exp": 2
  },
@@ -1910,7 +1918,7 @@
  "11559": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 3,
+  "depth_chart_order": 2,
   "depth_chart_position": "QB",
   "first_name": "Michael",
   "full_name": "Michael Penix Jr.",
@@ -2374,12 +2382,12 @@
  "11577": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 3,
+  "depth_chart_order": 5,
   "depth_chart_position": "RB",
   "first_name": "Will",
   "full_name": "Will Shipley",
   "injury_body_part": "Oblique",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "last_name": "Shipley",
   "last_week": {
    "gp": 1.0,
@@ -2538,12 +2546,12 @@
  "11584": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 2,
+  "depth_chart_order": 3,
   "depth_chart_position": "RB",
   "first_name": "Bucky",
   "full_name": "Bucky Irving",
   "injury_body_part": "Personal",
-  "injury_status": "Questionable",
+  "injury_status": "Doubtful",
   "last_name": "Irving",
   "position": "RB",
   "search_rank": 32,
@@ -2692,7 +2700,7 @@
  "11593": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 2,
+  "depth_chart_order": 1,
   "depth_chart_position": "TE",
   "first_name": "Brevyn",
   "full_name": "Brevyn Spann-Ford",
@@ -2729,7 +2737,7 @@
  "11595": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 5,
+  "depth_chart_order": 6,
   "depth_chart_position": "TE",
   "first_name": "Jared",
   "full_name": "Jared Wiley",
@@ -2816,7 +2824,7 @@
  "11599": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 4,
+  "depth_chart_order": 3,
   "depth_chart_position": "TE",
   "first_name": "Cade",
   "full_name": "Cade Stover",
@@ -2919,6 +2927,8 @@
   "depth_chart_position": "TE",
   "first_name": "Brock",
   "full_name": "Brock Bowers",
+  "injury_body_part": "Ankle",
+  "injury_status": "Questionable",
   "last_name": "Bowers",
   "last_week": {
    "gp": 1.0,
@@ -3048,6 +3058,8 @@
   "depth_chart_position": "SWR",
   "first_name": "Malachi",
   "full_name": "Malachi Corley",
+  "injury_body_part": "Quadriceps",
+  "injury_status": "Questionable",
   "last_name": "Corley",
   "last_week": {
    "gp": 1.0,
@@ -3074,7 +3086,7 @@
  "11618": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 5,
+  "depth_chart_order": 4,
   "depth_chart_position": "LWR",
   "first_name": "Jalen",
   "full_name": "Jalen McMillan",
@@ -3346,7 +3358,6 @@
   "active": true,
   "age": 25,
   "depth_chart_order": 7,
-  "depth_chart_position": "RWR",
   "first_name": "Devontez",
   "full_name": "Devontez Walker",
   "injury_body_part": "Knee",
@@ -3524,7 +3535,7 @@
  "11636": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 8,
+  "depth_chart_order": 7,
   "first_name": "Johnny",
   "full_name": "Johnny Wilson",
   "injury_body_part": "Knee",
@@ -3690,13 +3701,13 @@
  "11647": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 7,
+  "depth_chart_order": 2,
   "depth_chart_position": "RB",
   "first_name": "Kimani",
   "full_name": "Kimani Vidal",
   "injury_body_part": "Knee - MCL",
   "injury_notes": "Sprain",
-  "injury_status": "Doubtful",
+  "injury_status": "Questionable",
   "last_name": "Vidal",
   "position": "RB",
   "search_rank": 141,
@@ -3815,7 +3826,7 @@
   "position": "RB",
   "search_rank": 678,
   "season": null,
-  "status": "Active",
+  "status": "Inactive",
   "team": "SF",
   "years_exp": 2
  },
@@ -3928,7 +3939,7 @@
  "11716": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 5,
+  "depth_chart_order": 6,
   "depth_chart_position": "TE",
   "first_name": "Tip",
   "full_name": "Tip Reiman",
@@ -3990,6 +4001,8 @@
   "depth_chart_position": "SWR",
   "first_name": "Anthony",
   "full_name": "Anthony Gould",
+  "injury_body_part": "Knee",
+  "injury_status": "Questionable",
   "last_name": "Gould",
   "last_week": {
    "gp": 1.0,
@@ -4334,7 +4347,7 @@
   "active": true,
   "age": 24,
   "depth_chart_order": 7,
-  "depth_chart_position": "SWR",
+  "depth_chart_position": "KR",
   "first_name": "Kameron",
   "full_name": "Kameron Johnson",
   "injury_body_part": "Ankle",
@@ -4378,6 +4391,8 @@
  "12045": {
   "active": true,
   "age": 27,
+  "depth_chart_order": 6,
+  "depth_chart_position": "TE",
   "first_name": "Jack",
   "full_name": "Jack Westover",
   "last_name": "Westover",
@@ -4386,7 +4401,7 @@
   "search_rank": 626,
   "season": null,
   "status": "Active",
-  "team": "WAS",
+  "team": "NE",
   "years_exp": 2
  },
  "12048": {
@@ -4566,7 +4581,7 @@
  "12267": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 3,
+  "depth_chart_order": 4,
   "depth_chart_position": "TE",
   "first_name": "Qadir",
   "full_name": "Qadir Ismail",
@@ -5148,8 +5163,6 @@
   "depth_chart_position": "SWR",
   "first_name": "Jack",
   "full_name": "Jack Bech",
-  "injury_body_part": "Concussion",
-  "injury_status": "Questionable",
   "last_name": "Bech",
   "position": "WR",
   "search_rank": 208,
@@ -5189,7 +5202,7 @@
  "12485": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 4,
+  "depth_chart_order": 3,
   "depth_chart_position": "SWR",
   "first_name": "Tez",
   "full_name": "Tez Johnson",
@@ -5321,6 +5334,8 @@
   "depth_chart_position": "RB",
   "first_name": "Bhayshul",
   "full_name": "Bhayshul Tuten",
+  "injury_body_part": "Ankle",
+  "injury_status": "Questionable",
   "last_name": "Tuten",
   "last_week": {
    "gp": 1.0,
@@ -5682,6 +5697,8 @@
   "depth_chart_position": "QB",
   "first_name": "Quinn",
   "full_name": "Quinn Ewers",
+  "injury_body_part": "Hip",
+  "injury_status": "Questionable",
   "last_name": "Ewers",
   "last_week": {
    "gp": 1.0,
@@ -6152,9 +6169,6 @@
   "depth_chart_position": "TE",
   "first_name": "Colston",
   "full_name": "Colston Loveland",
-  "injury_body_part": "Knee - MCL",
-  "injury_notes": "Sprain",
-  "injury_status": "Questionable",
   "last_name": "Loveland",
   "position": "TE",
   "search_rank": 37,
@@ -7509,7 +7523,7 @@
  "12787": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 3,
+  "depth_chart_order": 2,
   "depth_chart_position": "RB",
   "first_name": "Josh",
   "full_name": "Josh Williams",
@@ -7858,7 +7872,7 @@
  },
  "12907": {
   "active": true,
-  "age": 24,
+  "age": 25,
   "first_name": "Quentin",
   "full_name": "Quentin Skinner",
   "last_name": "Skinner",
@@ -8435,12 +8449,12 @@
  "13150": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 3,
+  "depth_chart_order": 8,
   "depth_chart_position": "RWR",
   "first_name": "Darius",
   "full_name": "Darius Cooper",
   "injury_body_part": "Knee",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "last_name": "Cooper",
   "position": "WR",
   "search_rank": 658,
@@ -8749,7 +8763,7 @@
  "13270": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 4,
+  "depth_chart_order": 2,
   "depth_chart_position": "LWR",
   "first_name": "CJ",
   "full_name": "CJ Daniels",
@@ -8827,6 +8841,8 @@
   "depth_chart_position": "TE",
   "first_name": "Josh",
   "full_name": "Josh Cuevas",
+  "injury_body_part": "Concussion",
+  "injury_status": "Questionable",
   "last_name": "Cuevas",
   "last_week": {
    "gp": 1.0,
@@ -9050,6 +9066,8 @@
   "depth_chart_position": "RWR",
   "first_name": "Jordyn",
   "full_name": "Jordyn Tyson",
+  "injury_body_part": "Knee",
+  "injury_status": "Questionable",
   "last_name": "Tyson",
   "last_week": {
    "gp": 1.0,
@@ -9246,7 +9264,7 @@
  "13289": {
   "active": true,
   "age": 22,
-  "depth_chart_order": 3,
+  "depth_chart_order": 4,
   "depth_chart_position": "QB",
   "first_name": "Drew",
   "full_name": "Drew Allar",
@@ -9261,6 +9279,8 @@
  "13292": {
   "active": true,
   "age": 24,
+  "depth_chart_order": 4,
+  "depth_chart_position": "TE",
   "first_name": "Lake",
   "full_name": "Lake McRee",
   "last_name": "McRee",
@@ -9269,7 +9289,7 @@
   "search_rank": 700,
   "season": null,
   "status": "Active",
-  "team": "PIT",
+  "team": "ARI",
   "years_exp": 0
  },
  "13293": {
@@ -9443,10 +9463,12 @@
  "13298": {
   "active": true,
   "age": 22,
-  "depth_chart_order": 1,
+  "depth_chart_order": 2,
   "depth_chart_position": "SWR",
   "first_name": "KC",
   "full_name": "KC Concepcion Jr.",
+  "injury_body_part": "Knee",
+  "injury_status": "Questionable",
   "last_name": "Concepcion Jr.",
   "last_week": {
    "gp": 1.0,
@@ -9658,12 +9680,12 @@
  "13307": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 2,
+  "depth_chart_order": 5,
   "depth_chart_position": "TE",
   "first_name": "Marlin",
   "full_name": "Marlin Klein",
   "injury_body_part": "Concussion",
-  "injury_status": "Questionable",
+  "injury_status": "Out",
   "last_name": "Klein",
   "position": "TE",
   "search_rank": 663,
@@ -10300,7 +10322,7 @@
  "13342": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 6,
+  "depth_chart_order": 7,
   "depth_chart_position": "TE",
   "first_name": "John Michael",
   "full_name": "John Michael Gyllenborg",
@@ -10372,7 +10394,7 @@
  "13346": {
   "active": true,
   "age": 23,
-  "depth_chart_order": 2,
+  "depth_chart_order": 1,
   "depth_chart_position": "LWR",
   "first_name": "Denzel",
   "full_name": "Denzel Boston",
@@ -10452,12 +10474,10 @@
  "13349": {
   "active": true,
   "age": 23,
-  "depth_chart_order": 3,
+  "depth_chart_order": 2,
   "depth_chart_position": "TE",
   "first_name": "Eli",
   "full_name": "Eli Stowers",
-  "injury_body_part": "Ankle",
-  "injury_status": "Questionable",
   "last_name": "Stowers",
   "last_week": {
    "gp": 1.0,
@@ -10588,7 +10608,7 @@
  "1339": {
   "active": true,
   "age": 36,
-  "depth_chart_order": 2,
+  "depth_chart_order": 3,
   "depth_chart_position": "TE",
   "first_name": "Zach",
   "full_name": "Zach Ertz",
@@ -11092,7 +11112,7 @@
  "13420": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 4,
+  "depth_chart_order": 5,
   "depth_chart_position": "RWR",
   "first_name": "Bryce",
   "full_name": "Bryce Lance",
@@ -11799,7 +11819,7 @@
  "13603": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 3,
+  "depth_chart_order": 4,
   "depth_chart_position": "RB",
   "first_name": "Gregory",
   "full_name": "Gregory Desrosiers",
@@ -11988,7 +12008,7 @@
  "13712": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 4,
+  "depth_chart_order": 3,
   "depth_chart_position": "TE",
   "first_name": "Hayden",
   "full_name": "Hayden Large",
@@ -12026,6 +12046,8 @@
   "depth_chart_position": "RWR",
   "first_name": "Camden",
   "full_name": "Camden Brown",
+  "injury_body_part": "Collarbone",
+  "injury_status": "Questionable",
   "last_name": "Brown",
   "position": "WR",
   "search_rank": 608,
@@ -12911,7 +12933,7 @@
  },
  "2133": {
   "active": true,
-  "age": 33,
+  "age": 34,
   "depth_chart_order": 6,
   "depth_chart_position": "LWR",
   "first_name": "Davante",
@@ -13344,9 +13366,6 @@
   "depth_chart_position": "QB",
   "first_name": "Carson",
   "full_name": "Carson Wentz",
-  "injury_body_part": "Back",
-  "injury_notes": "Spasms",
-  "injury_status": "Questionable",
   "last_name": "Wentz",
   "position": "QB",
   "search_rank": 633,
@@ -13994,6 +14013,8 @@
   "depth_chart_position": "TE",
   "first_name": "David",
   "full_name": "David Njoku",
+  "injury_body_part": "Foot",
+  "injury_status": "Questionable",
   "last_name": "Njoku",
   "last_week": {
    "gp": 1.0,
@@ -14105,7 +14126,7 @@
  "4037": {
   "active": true,
   "age": 30,
-  "depth_chart_order": 3,
+  "depth_chart_order": 5,
   "depth_chart_position": "SWR",
   "first_name": "Chris",
   "full_name": "Chris Godwin Jr.",
@@ -14901,6 +14922,31 @@
   "team": "CAR",
   "years_exp": 1
  },
+ "4574": {
+  "active": true,
+  "age": 33,
+  "first_name": "Cooper",
+  "full_name": "Cooper Rush",
+  "last_name": "Rush",
+  "position": "QB",
+  "search_rank": 682,
+  "season": {
+   "gp": 2.0,
+   "off_snp": 100.0,
+   "pass_att": 39.0,
+   "pass_int": 4.0,
+   "pass_td": 1.0,
+   "pass_yd": 229.0,
+   "pts_ppr": 9.16,
+   "rush_att": 2.0,
+   "rush_yd": 20.0,
+   "snap_pct": 78,
+   "tm_off_snp": 129.0
+  },
+  "status": "Active",
+  "team": "PIT",
+  "years_exp": 9
+ },
  "4602": {
   "active": true,
   "age": 32,
@@ -15000,13 +15046,13 @@
  "4866": {
   "active": true,
   "age": 29,
-  "depth_chart_order": 1,
+  "depth_chart_order": 3,
   "depth_chart_position": "RB",
   "first_name": "Saquon",
   "full_name": "Saquon Barkley",
   "injury_body_part": "Neck",
   "injury_notes": "Stinger",
-  "injury_status": "Questionable",
+  "injury_status": "IR",
   "last_name": "Barkley",
   "last_week": {
    "gp": 1.0,
@@ -15035,7 +15081,7 @@
    "snap_pct": 38,
    "tm_off_snp": 721.0
   },
-  "status": "Active",
+  "status": "Inactive",
   "team": "PHI",
   "years_exp": 8
  },
@@ -15264,7 +15310,7 @@
  "4972": {
   "active": true,
   "age": 31,
-  "depth_chart_order": 2,
+  "depth_chart_order": 3,
   "depth_chart_position": "QB",
   "first_name": "Mason",
   "full_name": "Mason Rudolph",
@@ -16023,8 +16069,6 @@
   "depth_chart_position": "TE",
   "first_name": "T.J.",
   "full_name": "T.J. Hockenson",
-  "injury_body_part": "Chest",
-  "injury_status": "Questionable",
   "last_name": "Hockenson",
   "last_week": {
    "gp": 1.0,
@@ -16608,14 +16652,14 @@
    "snap_pct": 55,
    "tm_off_snp": 176.0
   },
-  "status": "Inactive",
+  "status": "Active",
   "team": "MIN",
   "years_exp": 7
  },
  "5985": {
   "active": true,
   "age": 29,
-  "depth_chart_order": 3,
+  "depth_chart_order": 2,
   "depth_chart_position": "TE",
   "first_name": "Foster",
   "full_name": "Foster Moreau",
@@ -17031,6 +17075,8 @@
   "depth_chart_position": "SWR",
   "first_name": "Olamide",
   "full_name": "Olamide Zaccheaus",
+  "injury_body_part": "Illness",
+  "injury_status": "Questionable",
   "last_name": "Zaccheaus",
   "position": "WR",
   "search_rank": 698,
@@ -17296,6 +17342,8 @@
  "6659": {
   "active": true,
   "age": 30,
+  "depth_chart_order": 4,
+  "depth_chart_position": "RB",
   "first_name": "Craig",
   "full_name": "Craig Reynolds",
   "last_name": "Reynolds",
@@ -17854,6 +17902,8 @@
  "6828": {
   "active": true,
   "age": 28,
+  "depth_chart_order": 2,
+  "depth_chart_position": "RB",
   "first_name": "A.J.",
   "full_name": "A.J. Dillon",
   "last_name": "Dillon",
@@ -17933,7 +17983,7 @@
  "6853": {
   "active": true,
   "age": 30,
-  "depth_chart_order": 4,
+  "depth_chart_order": 3,
   "depth_chart_position": "LWR",
   "first_name": "Van",
   "full_name": "Van Jefferson",
@@ -18559,7 +18609,7 @@
   "first_name": "Reggie",
   "full_name": "Reggie Gilliam",
   "injury_body_part": "Wrist",
-  "injury_status": "Questionable",
+  "injury_status": "Doubtful",
   "last_name": "Gilliam",
   "last_week": {
    "gp": 1.0,
@@ -18979,6 +19029,8 @@
   "depth_chart_position": "TE",
   "first_name": "Kyle",
   "full_name": "Kyle Pitts Sr.",
+  "injury_body_part": "Foot",
+  "injury_status": "Questionable",
   "last_name": "Pitts Sr.",
   "last_week": {
    "gp": 1.0,
@@ -19011,7 +19063,7 @@
  "7562": {
   "active": true,
   "age": 27,
-  "depth_chart_order": 2,
+  "depth_chart_order": 3,
   "depth_chart_position": "RWR",
   "first_name": "Tutu",
   "full_name": "Tutu Atwell",
@@ -19108,7 +19160,7 @@
  "7568": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 5,
+  "depth_chart_order": 4,
   "depth_chart_position": "TE",
   "first_name": "Brevin",
   "full_name": "Brevin Jordan",
@@ -19177,7 +19229,6 @@
   "active": true,
   "age": 27,
   "depth_chart_order": 6,
-  "depth_chart_position": "LWR",
   "first_name": "Rashod",
   "full_name": "Rashod Bateman",
   "injury_body_part": "Personal",
@@ -19438,7 +19489,7 @@
  "7596": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 4,
+  "depth_chart_order": 3,
   "depth_chart_position": "LWR",
   "first_name": "Elijah",
   "full_name": "Elijah Moore",
@@ -19478,6 +19529,8 @@
   "depth_chart_position": "TE",
   "first_name": "Pat",
   "full_name": "Pat Freiermuth",
+  "injury_body_part": "Knee",
+  "injury_status": "Questionable",
   "last_name": "Freiermuth",
   "last_week": {
    "gp": 1.0,
@@ -19640,6 +19693,8 @@
   "depth_chart_position": "RB",
   "first_name": "Rhamondre",
   "full_name": "Rhamondre Stevenson",
+  "injury_body_part": "Knee",
+  "injury_status": "Questionable",
   "last_name": "Stevenson",
   "last_week": {
    "gp": 1.0,
@@ -20177,13 +20232,13 @@
  "8110": {
   "active": true,
   "age": 27,
-  "depth_chart_order": 1,
+  "depth_chart_order": 4,
   "depth_chart_position": "TE",
   "first_name": "Jake",
   "full_name": "Jake Ferguson",
   "injury_body_part": "Knee - MCL",
   "injury_notes": "Surgery",
-  "injury_status": "Out",
+  "injury_status": "IR",
   "last_name": "Ferguson",
   "position": "TE",
   "search_rank": 97,
@@ -20198,7 +20253,7 @@
    "snap_pct": 55,
    "tm_off_snp": 624.0
   },
-  "status": "Active",
+  "status": "Inactive",
   "team": "DAL",
   "years_exp": 4
  },
@@ -20407,7 +20462,7 @@
   "active": true,
   "age": 26,
   "depth_chart_order": 1,
-  "depth_chart_position": "RWR",
+  "depth_chart_position": "LWR",
   "first_name": "Romeo",
   "full_name": "Romeo Doubs",
   "last_name": "Doubs",
@@ -20761,7 +20816,7 @@
  "8135": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 3,
+  "depth_chart_order": 4,
   "depth_chart_position": "RWR",
   "first_name": "Treylon",
   "full_name": "Treylon Burks",
@@ -21027,6 +21082,8 @@
   "depth_chart_position": "TE",
   "first_name": "Jeremy",
   "full_name": "Jeremy Ruckert",
+  "injury_body_part": "Elbow",
+  "injury_status": "Questionable",
   "last_name": "Ruckert",
   "last_week": {
    "gp": 1.0,
@@ -21499,7 +21556,7 @@
  "8170": {
   "active": true,
   "age": 27,
-  "depth_chart_order": 4,
+  "depth_chart_order": 3,
   "depth_chart_position": "TE",
   "first_name": "James",
   "full_name": "James Mitchell",
@@ -22099,7 +22156,7 @@
  "8227": {
   "active": true,
   "age": 26,
-  "depth_chart_order": 4,
+  "depth_chart_order": 5,
   "depth_chart_position": "TE",
   "first_name": "Teagan",
   "full_name": "Teagan Quitoriano",
@@ -22354,7 +22411,7 @@
  "829": {
   "active": true,
   "age": 39,
-  "depth_chart_order": 1,
+  "depth_chart_order": 3,
   "depth_chart_position": "QB",
   "first_name": "Andy",
   "full_name": "Andy Dalton",
@@ -22433,7 +22490,7 @@
  "8414": {
   "active": true,
   "age": 29,
-  "depth_chart_order": 5,
+  "depth_chart_order": 4,
   "depth_chart_position": "SWR",
   "first_name": "Britain",
   "full_name": "Britain Covey",
@@ -22475,10 +22532,14 @@
   "injury_body_part": "Undisclosed",
   "injury_status": "IR",
   "last_name": "Brown",
-  "last_week": null,
+  "last_week": {
+   "gp": 1.0
+  },
   "position": "RB",
   "search_rank": 339,
-  "season": null,
+  "season": {
+   "gp": 1.0
+  },
   "status": "Inactive",
   "team": "CHI",
   "years_exp": 4
@@ -22515,8 +22576,6 @@
   "depth_chart_position": "TE",
   "first_name": "Drew",
   "full_name": "Drew Ogletree",
-  "injury_body_part": "Knee",
-  "injury_status": "Questionable",
   "last_name": "Ogletree",
   "position": "TE",
   "search_rank": 646,
@@ -22532,6 +22591,25 @@
   },
   "status": "Active",
   "team": "IND",
+  "years_exp": 4
+ },
+ "8500": {
+  "active": true,
+  "age": 26,
+  "first_name": "John",
+  "full_name": "John FitzPatrick",
+  "last_name": "FitzPatrick",
+  "last_week": null,
+  "position": "TE",
+  "search_rank": 392,
+  "season": {
+   "gp": 2.0,
+   "off_snp": 2.0,
+   "snap_pct": 1,
+   "tm_off_snp": 191.0
+  },
+  "status": "Active",
+  "team": "KC",
   "years_exp": 4
  },
  "8523": {
@@ -22785,6 +22863,8 @@
   "depth_chart_position": "LWR",
   "first_name": "Irvin",
   "full_name": "Irvin Charles",
+  "injury_body_part": "Ribs",
+  "injury_status": "Questionable",
   "last_name": "Charles",
   "last_week": {
    "gp": 1.0,
@@ -22974,7 +23054,7 @@
  "9225": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 2,
+  "depth_chart_order": 1,
   "depth_chart_position": "RB",
   "first_name": "Tank",
   "full_name": "Tank Bigsby",
@@ -23280,6 +23360,8 @@
   "depth_chart_position": "TE",
   "first_name": "Michael",
   "full_name": "Michael Mayer",
+  "injury_body_part": "Knee",
+  "injury_status": "Questionable",
   "last_name": "Mayer",
   "last_week": {
    "gp": 1.0,
@@ -23344,7 +23426,7 @@
  "9486": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 6,
+  "depth_chart_order": 5,
   "depth_chart_position": "RWR",
   "first_name": "Dontayvion",
   "full_name": "Dontayvion Wicks",
@@ -23598,6 +23680,8 @@
   "depth_chart_position": "SWR",
   "first_name": "DeMario",
   "full_name": "DeMario Douglas",
+  "injury_body_part": "Achilles",
+  "injury_status": "Questionable",
   "last_name": "Douglas",
   "last_week": {
    "gp": 1.0,
@@ -23834,7 +23918,7 @@
  "9511": {
   "active": true,
   "age": 24,
-  "depth_chart_order": 2,
+  "depth_chart_order": 3,
   "depth_chart_position": "RB",
   "first_name": "Keaton",
   "full_name": "Keaton Mitchell",
@@ -23873,7 +23957,7 @@
  "9753": {
   "active": true,
   "age": 25,
-  "depth_chart_order": 1,
+  "depth_chart_order": 2,
   "depth_chart_position": "RB",
   "first_name": "Zach",
   "full_name": "Zach Charbonnet",
