@@ -1,22 +1,22 @@
 {
- "baseline": "2026-12-24_1725Z",
+ "baseline": "2026-12-25_1140Z",
  "first_run": false,
- "injury_baseline": "2026-12-24_1725Z",
+ "injury_baseline": "2026-12-25_1140Z",
  "injury_changes": [
   {
-   "body_part": null,
+   "body_part": "Achilles",
    "from": "Questionable",
-   "mine": false,
-   "owner": "dleach16",
-   "player": "Aaron Jones Sr.",
-   "to": null
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Mike Evans",
+   "to": "Out"
   },
   {
    "body_part": null,
    "from": "Questionable",
-   "mine": false,
-   "owner": "TheDudePlayingADude",
-   "player": "Antonio Williams",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Quinshon Judkins",
    "to": null
   },
   {
@@ -24,55 +24,71 @@
    "from": "Questionable",
    "mine": false,
    "owner": "PawtucketPatriot",
-   "player": "Brock Bowers",
+   "player": "Bhayshul Tuten",
    "to": null
   },
   {
-   "body_part": null,
+   "body_part": "Knee",
    "from": "Questionable",
    "mine": false,
-   "owner": "coltierney",
-   "player": "Christian Watson",
-   "to": null
+   "owner": "erictheleghel",
+   "player": "Bijan Robinson",
+   "to": "Out"
   },
   {
-   "body_part": "Quadriceps",
-   "from": null,
+   "body_part": "Personal",
+   "from": "Doubtful",
    "mine": false,
-   "owner": "chopkins30",
-   "player": "Jalen Coker",
-   "to": "Questionable"
+   "owner": "erictheleghel",
+   "player": "Bucky Irving",
+   "to": "Out"
   },
   {
    "body_part": "Ankle",
-   "from": "IR",
+   "from": "Questionable",
    "mine": false,
-   "owner": "brendonferreira",
-   "player": "Jeremiyah Love",
+   "owner": "chopkins30",
+   "player": "Carnell Tate",
+   "to": "Out"
+  },
+  {
+   "body_part": "Knee",
+   "from": null,
+   "mine": false,
+   "owner": "NikoGs",
+   "player": "DJ Moore",
    "to": "Questionable"
   },
   {
-   "body_part": null,
-   "from": "Questionable",
+   "body_part": "Leg",
+   "from": null,
    "mine": false,
-   "owner": "PawtucketPatriot",
-   "player": "Joe Burrow",
-   "to": null
+   "owner": "phile2211",
+   "player": "Dalton Kincaid",
+   "to": "Questionable"
   },
   {
-   "body_part": null,
-   "from": "Questionable",
-   "mine": false,
-   "owner": "kitano",
-   "player": "Jordyn Tyson",
-   "to": null
-  },
-  {
-   "body_part": null,
+   "body_part": "Shoulder",
    "from": "Questionable",
    "mine": false,
    "owner": "NikoGs",
-   "player": "Josh Jacobs",
+   "player": "Deebo Samuel Sr.",
+   "to": "Out"
+  },
+  {
+   "body_part": "Concussion",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "wmont",
+   "player": "Drake London",
+   "to": "Out"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "brendonferreira",
+   "player": "Jeremiyah Love",
    "to": null
   },
   {
@@ -80,123 +96,121 @@
    "from": "Questionable",
    "mine": false,
    "owner": "nusskyle",
-   "player": "Samaje Perine",
+   "player": "KC Concepcion Jr.",
    "to": null
   },
   {
-   "body_part": null,
-   "from": "Questionable",
-   "mine": false,
-   "owner": "wmont",
-   "player": "Stefon Diggs",
-   "to": null
-  },
-  {
-   "body_part": null,
-   "from": "Questionable",
-   "mine": false,
-   "owner": "brendonferreira",
-   "player": "Trevor Lawrence",
-   "to": null
-  },
-  {
-   "body_part": "Ankle",
+   "body_part": "Knee",
    "from": null,
    "mine": false,
-   "owner": "phile2211",
-   "player": "Woody Marks",
-   "to": "Questionable"
+   "owner": "dleach16",
+   "player": "Kyle Monangai",
+   "to": "Out"
   },
   {
-   "body_part": "Concussion",
+   "body_part": null,
    "from": "Questionable",
    "mine": false,
    "owner": "kitano",
-   "player": "Zach Charbonnet",
-   "to": "Out"
+   "player": "Ollie Gordon II",
+   "to": null
   }
  ],
  "my_team_changed": true,
  "rosters": [
   {
    "added": [
-    "CIN DEF"
+    "DEN DEF"
    ],
    "dropped": [
-    "CLE DEF"
+    "TreVeyon Henderson"
    ],
-   "moved_to_ir": [],
-   "owner": "coltierney",
-   "roster_id": 1
-  },
-  {
-   "added": [
-    "Tyrone Tracy Jr."
-   ],
-   "dropped": [],
    "moved_to_ir": [
-    "Zach Charbonnet"
+    "Bijan Robinson"
    ],
-   "owner": "kitano",
-   "roster_id": 4
-  },
-  {
-   "added": [],
-   "dropped": [
-    "Cam Ward"
-   ],
-   "moved_to_ir": [],
-   "owner": "TheDudePlayingADude",
-   "roster_id": 6
-  },
-  {
-   "added": [
-    "Spencer Shrader"
-   ],
-   "dropped": [
-    "Drew Stevens",
-    "Dallas Goedert"
-   ],
-   "moved_to_ir": [],
-   "owner": "dleach16",
-   "roster_id": 7
-  },
-  {
-   "added": [
-    "J.J. McCarthy",
-    "Jason Myers"
-   ],
-   "dropped": [
-    "Baker Mayfield",
-    "Isiah Pacheco"
-   ],
-   "moved_to_ir": [],
-   "owner": "pauliv8811",
-   "roster_id": 9
-  },
-  {
-   "added": [
-    "LAC DEF"
-   ],
-   "dropped": [
-    "CAR DEF"
-   ],
-   "moved_to_ir": [],
-   "owner": "mvlzqz",
-   "roster_id": 10
-  },
-  {
-   "added": [
-    "Patrick Mahomes"
-   ],
-   "dropped": [
-    "Rico Dowdle"
-   ],
-   "moved_to_ir": [],
    "owner": "erictheleghel",
    "roster_id": 11
+  },
+  {
+   "added": [
+    "Cam Ward"
+   ],
+   "dropped": [
+    "Kyle Pitts Sr."
+   ],
+   "moved_to_ir": [
+    "Carnell Tate"
+   ],
+   "owner": "chopkins30",
+   "roster_id": 14
   }
  ],
- "since": "2026-12-24T17:25:13+00:00",
- "waiver_moves": []
+ "since": "2026-12-25T11:40:17+00:00",
+ "waiver_moves": [
+  {
+   "from": 8,
+   "owner": "coltierney",
+   "to": 7
+  },
+  {
+   "from": 11,
+   "owner": "nusskyle",
+   "to": 10
+  },
+  {
+   "from": 13,
+   "owner": "PawtucketPatriot",
+   "to": 12
+  },
+  {
+   "from": 14,
+   "owner": "kitano",
+   "to": 13
+  },
+  {
+   "from": 9,
+   "owner": "brendonferreira",
+   "to": 8
+  },
+  {
+   "from": 5,
+   "owner": "TheDudePlayingADude",
+   "to": 4
+  },
+  {
+   "from": 10,
+   "owner": "dleach16",
+   "to": 9
+  },
+  {
+   "from": 12,
+   "owner": "NikoGs",
+   "to": 11
+  },
+  {
+   "from": 7,
+   "owner": "pauliv8811",
+   "to": 6
+  },
+  {
+   "from": 4,
+   "owner": "mvlzqz",
+   "to": 3
+  },
+  {
+   "from": 3,
+   "owner": "wmont",
+   "to": 2
+  },
+  {
+   "from": 6,
+   "owner": "phile2211",
+   "to": 5
+  },
+  {
+   "from": 2,
+   "owner": "chopkins30",
+   "to": 14
+  }
+ ]
 }
