@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T17:04:08+00:00",
+ "fetched_at": "2026-12-27T18:30:49+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -293,10 +293,10 @@
   "waiver_position": 3
  },
  "opponent_this_week": {
-  "my_points": 19.5,
+  "my_points": 34.1,
   "owner": "kitano",
   "roster_id": 4,
-  "their_points": 27.1
+  "their_points": 39.88
  },
  "rosters": [
   {
@@ -1479,6 +1479,25 @@
   {
    "bench": [
     {
+     "id": "12469",
+     "name": "Dylan Sampson",
+     "pos": "RB",
+     "season": {
+      "gp": 9.0,
+      "off_snp": 279.0,
+      "pts_ppr": 79.6,
+      "rec": 28.0,
+      "rec_tgt": 38.0,
+      "rec_yd": 248.0,
+      "rush_att": 45.0,
+      "rush_td": 1.0,
+      "rush_yd": 208.0,
+      "snap_pct": 47,
+      "tm_off_snp": 589.0
+     },
+     "team": "CLE"
+    },
+    {
      "id": "13276",
      "name": "Omar Cooper Jr.",
      "pos": "WR",
@@ -1515,23 +1534,6 @@
      "team": "PHI"
     },
     {
-     "id": "13317",
-     "name": "Ted Hurst III",
-     "pos": "WR",
-     "season": {
-      "gp": 14.0,
-      "off_snp": 546.0,
-      "pts_ppr": 99.1,
-      "rec": 30.0,
-      "rec_td": 5.0,
-      "rec_tgt": 56.0,
-      "rec_yd": 411.0,
-      "snap_pct": 58,
-      "tm_off_snp": 948.0
-     },
-     "team": "TB"
-    },
-    {
      "id": "9229",
      "inj": "Questionable (Arm)",
      "name": "Anthony Richardson Sr.",
@@ -1557,26 +1559,6 @@
     }
    ],
    "ir": [
-    {
-     "id": "13287",
-     "name": "Jeremiyah Love",
-     "pos": "RB",
-     "season": {
-      "gp": 6.0,
-      "off_snp": 189.0,
-      "pts_ppr": 53.4,
-      "rec": 11.0,
-      "rec_td": 1.0,
-      "rec_tgt": 14.0,
-      "rec_yd": 36.0,
-      "rush_att": 76.0,
-      "rush_td": 1.0,
-      "rush_yd": 268.0,
-      "snap_pct": 44,
-      "tm_off_snp": 432.0
-     },
-     "team": "ARI"
-    },
     {
      "id": "2133",
      "inj": "IR (Hamstring)",
@@ -1720,24 +1702,25 @@
      "team": "ARI"
     },
     {
-     "id": "12469",
-     "name": "Dylan Sampson",
+     "id": "13287",
+     "name": "Jeremiyah Love",
      "pos": "RB",
      "season": {
-      "gp": 9.0,
-      "off_snp": 279.0,
-      "pts_ppr": 79.6,
-      "rec": 28.0,
-      "rec_tgt": 38.0,
-      "rec_yd": 248.0,
-      "rush_att": 45.0,
+      "gp": 6.0,
+      "off_snp": 189.0,
+      "pts_ppr": 53.4,
+      "rec": 11.0,
+      "rec_td": 1.0,
+      "rec_tgt": 14.0,
+      "rec_yd": 36.0,
+      "rush_att": 76.0,
       "rush_td": 1.0,
-      "rush_yd": 208.0,
-      "snap_pct": 47,
-      "tm_off_snp": 589.0
+      "rush_yd": 268.0,
+      "snap_pct": 44,
+      "tm_off_snp": 432.0
      },
      "slot": "FLEX",
-     "team": "CLE"
+     "team": "ARI"
     },
     {
      "id": "3451",
@@ -1773,7 +1756,6 @@
     "13276",
     "13287",
     "13294",
-    "13317",
     "2133",
     "3451",
     "4034",
