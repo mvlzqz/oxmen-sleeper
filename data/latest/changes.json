@@ -1,43 +1,242 @@
 {
- "baseline": "2026-12-28_2104Z",
+ "baseline": "2026-12-29_1140Z",
  "first_run": false,
- "injury_baseline": "2026-12-28_2104Z",
+ "injury_baseline": "2026-12-29_1140Z",
  "injury_changes": [
   {
    "body_part": null,
    "from": "Questionable",
-   "mine": false,
-   "owner": "pauliv8811",
-   "player": "Amon-Ra St. Brown",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Garrett Wilson",
    "to": null
   },
   {
-   "body_part": "Hand",
-   "from": null,
-   "mine": false,
-   "owner": "pauliv8811",
-   "player": "J.J. McCarthy",
+   "body_part": "Achilles",
+   "from": "Out",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Mike Evans",
    "to": "Questionable"
   },
   {
-   "body_part": "Hip",
-   "from": null,
+   "body_part": null,
+   "from": "Questionable",
    "mine": false,
-   "owner": "chopkins30",
-   "player": "Jahmyr Gibbs",
-   "to": "Questionable"
+   "owner": "brendonferreira",
+   "player": "Anthony Richardson Sr.",
+   "to": null
   },
   {
    "body_part": "Knee",
+   "from": "Out",
+   "mine": false,
+   "owner": "erictheleghel",
+   "player": "Bijan Robinson",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Ankle",
+   "from": "Out",
+   "mine": false,
+   "owner": "chopkins30",
+   "player": "Carnell Tate",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Out",
+   "mine": false,
+   "owner": "TheDudePlayingADude",
+   "player": "Chase Brown",
+   "to": null
+  },
+  {
+   "body_part": "Shoulder",
+   "from": "Out",
+   "mine": false,
+   "owner": "NikoGs",
+   "player": "Deebo Samuel Sr.",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "dleach16",
+   "player": "Denzel Boston",
+   "to": null
+  },
+  {
+   "body_part": "Concussion",
+   "from": "Out",
+   "mine": false,
+   "owner": "wmont",
+   "player": "Drake London",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Thumb",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "pauliv8811",
+   "player": "J.J. McCarthy",
+   "to": "Out"
+  },
+  {
+   "body_part": "Knee",
+   "from": "Out",
+   "mine": false,
+   "owner": "dleach16",
+   "player": "Pat Freiermuth",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Illness",
    "from": null,
    "mine": false,
-   "owner": "nusskyle",
-   "player": "Samaje Perine",
+   "owner": "wmont",
+   "player": "Stefon Diggs",
+   "to": "Questionable"
+  },
+  {
+   "body_part": "Oblique",
+   "from": "Out",
+   "mine": false,
+   "owner": "wmont",
+   "player": "Will Shipley",
+   "to": "Questionable"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "phile2211",
+   "player": "Woody Marks",
+   "to": null
+  },
+  {
+   "body_part": "Concussion",
+   "from": "Out",
+   "mine": false,
+   "owner": "kitano",
+   "player": "Zach Charbonnet",
    "to": "Questionable"
   }
  ],
- "my_team_changed": false,
- "rosters": [],
- "since": "2026-12-28T21:04:45+00:00",
- "waiver_moves": []
+ "my_team_changed": true,
+ "rosters": [
+  {
+   "added": [
+    "CLE DEF"
+   ],
+   "dropped": [
+    "CIN DEF"
+   ],
+   "moved_to_ir": [],
+   "owner": "coltierney",
+   "roster_id": 1
+  },
+  {
+   "added": [
+    "Justin Tucker",
+    "Kyle Pitts Sr."
+   ],
+   "dropped": [
+    "Mike Washington Jr.",
+    "Dalton Schultz",
+    "Joey Slye"
+   ],
+   "moved_to_ir": [],
+   "owner": "kitano",
+   "roster_id": 4
+  },
+  {
+   "added": [
+    "Bucky Irving"
+   ],
+   "dropped": [
+    "J.K. Dobbins"
+   ],
+   "moved_to_ir": [],
+   "owner": "pauliv8811",
+   "roster_id": 9
+  },
+  {
+   "added": [
+    "BUF DEF"
+   ],
+   "dropped": [
+    "LAC DEF"
+   ],
+   "moved_to_ir": [
+    "Mike Evans"
+   ],
+   "owner": "mvlzqz",
+   "roster_id": 10
+  }
+ ],
+ "since": "2026-12-29T11:40:22+00:00",
+ "waiver_moves": [
+  {
+   "from": 7,
+   "owner": "coltierney",
+   "to": 13
+  },
+  {
+   "from": 10,
+   "owner": "nusskyle",
+   "to": 7
+  },
+  {
+   "from": 12,
+   "owner": "PawtucketPatriot",
+   "to": 9
+  },
+  {
+   "from": 13,
+   "owner": "kitano",
+   "to": 14
+  },
+  {
+   "from": 8,
+   "owner": "brendonferreira",
+   "to": 5
+  },
+  {
+   "from": 4,
+   "owner": "TheDudePlayingADude",
+   "to": 3
+  },
+  {
+   "from": 9,
+   "owner": "dleach16",
+   "to": 6
+  },
+  {
+   "from": 11,
+   "owner": "NikoGs",
+   "to": 8
+  },
+  {
+   "from": 6,
+   "owner": "pauliv8811",
+   "to": 12
+  },
+  {
+   "from": 3,
+   "owner": "mvlzqz",
+   "to": 11
+  },
+  {
+   "from": 5,
+   "owner": "phile2211",
+   "to": 4
+  },
+  {
+   "from": 14,
+   "owner": "chopkins30",
+   "to": 10
+  }
+ ]
 }
