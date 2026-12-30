@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T11:40:19+00:00",
+ "fetched_at": "2026-12-30T17:56:48+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -41,6 +41,24 @@
     "team": "CLE"
    },
    {
+    "id": "2216",
+    "inj": "Questionable (Achilles)",
+    "name": "Mike Evans",
+    "pos": "WR",
+    "season": {
+     "gp": 11.0,
+     "off_snp": 386.0,
+     "pts_ppr": 145.6,
+     "rec": 45.0,
+     "rec_td": 4.0,
+     "rec_tgt": 70.0,
+     "rec_yd": 746.0,
+     "snap_pct": 57,
+     "tm_off_snp": 679.0
+    },
+    "team": "SF"
+   },
+   {
     "id": "9758",
     "name": "C.J. Stroud",
     "pos": "QB",
@@ -59,16 +77,6 @@
      "tm_off_snp": 1013.0
     },
     "team": "HOU"
-   },
-   {
-    "id": "BUF",
-    "name": "BUF DEF",
-    "pos": "DEF",
-    "season": {
-     "gp": 15.0,
-     "pts_ppr": 92.0
-    },
-    "team": "BUF"
    }
   ],
   "ir": [
@@ -94,24 +102,6 @@
     },
     "status": "Inactive",
     "team": "ARI"
-   },
-   {
-    "id": "2216",
-    "inj": "Questionable (Achilles)",
-    "name": "Mike Evans",
-    "pos": "WR",
-    "season": {
-     "gp": 11.0,
-     "off_snp": 386.0,
-     "pts_ppr": 145.6,
-     "rec": 45.0,
-     "rec_td": 4.0,
-     "rec_tgt": 70.0,
-     "rec_yd": 746.0,
-     "snap_pct": 57,
-     "tm_off_snp": 679.0
-    },
-    "team": "SF"
    }
   ],
   "lineup": [
@@ -266,13 +256,18 @@
     "team": "MIN"
    },
    {
-    "empty": true,
-    "slot": "DEF"
+    "id": "BUF",
+    "name": "BUF DEF",
+    "pos": "DEF",
+    "season": {
+     "gp": 15.0,
+     "pts_ppr": 92.0
+    },
+    "slot": "DEF",
+    "team": "BUF"
    }
   ],
-  "lineup_flags": [
-   "DEF slot is EMPTY"
-  ],
+  "lineup_flags": [],
   "owner": "mvlzqz",
   "owner_id": "1134465499829592064",
   "pa": 1591.34,
@@ -994,27 +989,6 @@
      "team": "CIN"
     },
     {
-     "id": "12490",
-     "name": "Bhayshul Tuten",
-     "pos": "RB",
-     "season": {
-      "gp": 13.0,
-      "off_snp": 439.0,
-      "pts_ppr": 195.1,
-      "rec": 22.0,
-      "rec_td": 3.0,
-      "rec_tgt": 26.0,
-      "rec_yd": 225.0,
-      "rush_att": 214.0,
-      "rush_td": 8.0,
-      "rush_yd": 846.0,
-      "snap_pct": 53,
-      "tm_off_snp": 833.0
-     },
-     "slot": "RB",
-     "team": "JAX"
-    },
-    {
      "id": "8138",
      "name": "James Cook III",
      "pos": "RB",
@@ -1034,6 +1008,26 @@
      },
      "slot": "RB",
      "team": "BUF"
+    },
+    {
+     "id": "9506",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 127.0,
+      "pts_ppr": 67.5,
+      "rec": 4.0,
+      "rec_tgt": 7.0,
+      "rec_yd": 13.0,
+      "rush_att": 70.0,
+      "rush_td": 5.0,
+      "rush_yd": 322.0,
+      "snap_pct": 14,
+      "tm_off_snp": 889.0
+     },
+     "slot": "RB",
+     "team": "TB"
     },
     {
      "id": "9488",
@@ -1098,24 +1092,25 @@
      "team": "LV"
     },
     {
-     "id": "9506",
-     "name": "Sean Tucker",
+     "id": "12490",
+     "name": "Bhayshul Tuten",
      "pos": "RB",
      "season": {
       "gp": 13.0,
-      "off_snp": 127.0,
-      "pts_ppr": 67.5,
-      "rec": 4.0,
-      "rec_tgt": 7.0,
-      "rec_yd": 13.0,
-      "rush_att": 70.0,
-      "rush_td": 5.0,
-      "rush_yd": 322.0,
-      "snap_pct": 14,
-      "tm_off_snp": 889.0
+      "off_snp": 439.0,
+      "pts_ppr": 195.1,
+      "rec": 22.0,
+      "rec_td": 3.0,
+      "rec_tgt": 26.0,
+      "rec_yd": 225.0,
+      "rush_att": 214.0,
+      "rush_td": 8.0,
+      "rush_yd": 846.0,
+      "snap_pct": 53,
+      "tm_off_snp": 833.0
      },
      "slot": "FLEX",
-     "team": "TB"
+     "team": "JAX"
     },
     {
      "id": "7042",
@@ -1170,24 +1165,23 @@
   {
    "bench": [
     {
-     "id": "11655",
-     "name": "Tyrone Tracy Jr.",
+     "id": "12495",
+     "name": "Ollie Gordon II",
      "pos": "RB",
      "season": {
-      "gp": 10.0,
-      "off_snp": 160.0,
-      "pts_ppr": 54.0,
-      "rec": 9.0,
-      "rec_td": 1.0,
-      "rec_tgt": 12.0,
-      "rec_yd": 84.0,
-      "rush_att": 45.0,
-      "rush_td": 3.0,
-      "rush_yd": 146.0,
-      "snap_pct": 24,
-      "tm_off_snp": 672.0
+      "gp": 13.0,
+      "off_snp": 505.0,
+      "pts_ppr": 143.5,
+      "rec": 25.0,
+      "rec_tgt": 31.0,
+      "rec_yd": 118.0,
+      "rush_att": 177.0,
+      "rush_td": 5.0,
+      "rush_yd": 767.0,
+      "snap_pct": 61,
+      "tm_off_snp": 833.0
      },
-     "team": "NYG"
+     "team": "MIA"
     },
     {
      "id": "13281",
@@ -1276,26 +1270,25 @@
    ],
    "lineup": [
     {
-     "id": "6797",
-     "name": "Justin Herbert",
+     "id": "2306",
+     "name": "Jameis Winston",
      "pos": "QB",
      "season": {
       "gp": 14.0,
-      "off_snp": 887.0,
-      "pass_att": 404.0,
-      "pass_int": 14.0,
-      "pass_td": 14.0,
-      "pass_yd": 2816.0,
-      "pts_ppr": 213.24,
-      "rec_tgt": 1.0,
-      "rush_att": 67.0,
+      "off_snp": 355.0,
+      "pass_att": 171.0,
+      "pass_int": 6.0,
+      "pass_td": 8.0,
+      "pass_yd": 1054.0,
+      "pts_ppr": 97.66,
+      "rush_att": 29.0,
       "rush_td": 4.0,
-      "rush_yd": 366.0,
-      "snap_pct": 98,
-      "tm_off_snp": 902.0
+      "rush_yd": 75.0,
+      "snap_pct": 36,
+      "tm_off_snp": 993.0
      },
      "slot": "QB",
-     "team": "LAC"
+     "team": "NYG"
     },
     {
      "id": "3198",
@@ -1321,24 +1314,25 @@
      "team": "BAL"
     },
     {
-     "id": "12495",
-     "name": "Ollie Gordon II",
+     "id": "11655",
+     "name": "Tyrone Tracy Jr.",
      "pos": "RB",
      "season": {
-      "gp": 13.0,
-      "off_snp": 505.0,
-      "pts_ppr": 143.5,
-      "rec": 25.0,
-      "rec_tgt": 31.0,
-      "rec_yd": 118.0,
-      "rush_att": 177.0,
-      "rush_td": 5.0,
-      "rush_yd": 767.0,
-      "snap_pct": 61,
-      "tm_off_snp": 833.0
+      "gp": 10.0,
+      "off_snp": 160.0,
+      "pts_ppr": 54.0,
+      "rec": 9.0,
+      "rec_td": 1.0,
+      "rec_tgt": 12.0,
+      "rec_yd": 84.0,
+      "rush_att": 45.0,
+      "rush_td": 3.0,
+      "rush_yd": 146.0,
+      "snap_pct": 24,
+      "tm_off_snp": 672.0
      },
      "slot": "RB",
-     "team": "MIA"
+     "team": "NYG"
     },
     {
      "id": "8137",
@@ -1429,15 +1423,15 @@
      "team": "KC"
     },
     {
-     "id": "BAL",
-     "name": "BAL DEF",
+     "id": "TEN",
+     "name": "TEN DEF",
      "pos": "DEF",
      "season": {
       "gp": 15.0,
-      "pts_ppr": 93.0
+      "pts_ppr": 67.0
      },
      "slot": "DEF",
-     "team": "BAL"
+     "team": "TEN"
     }
    ],
    "lineup_flags": [],
@@ -1454,12 +1448,12 @@
     "13281",
     "13337",
     "1479",
+    "2306",
     "3198",
-    "6797",
     "7553",
     "8137",
     "9753",
-    "BAL"
+    "TEN"
    ],
    "record": "4-10",
    "roster_id": 4,
@@ -2957,6 +2951,24 @@
      "team": "CLE"
     },
     {
+     "id": "2216",
+     "inj": "Questionable (Achilles)",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "season": {
+      "gp": 11.0,
+      "off_snp": 386.0,
+      "pts_ppr": 145.6,
+      "rec": 45.0,
+      "rec_td": 4.0,
+      "rec_tgt": 70.0,
+      "rec_yd": 746.0,
+      "snap_pct": 57,
+      "tm_off_snp": 679.0
+     },
+     "team": "SF"
+    },
+    {
      "id": "9758",
      "name": "C.J. Stroud",
      "pos": "QB",
@@ -2975,16 +2987,6 @@
       "tm_off_snp": 1013.0
      },
      "team": "HOU"
-    },
-    {
-     "id": "BUF",
-     "name": "BUF DEF",
-     "pos": "DEF",
-     "season": {
-      "gp": 15.0,
-      "pts_ppr": 92.0
-     },
-     "team": "BUF"
     }
    ],
    "ir": [
@@ -3010,24 +3012,6 @@
      },
      "status": "Inactive",
      "team": "ARI"
-    },
-    {
-     "id": "2216",
-     "inj": "Questionable (Achilles)",
-     "name": "Mike Evans",
-     "pos": "WR",
-     "season": {
-      "gp": 11.0,
-      "off_snp": 386.0,
-      "pts_ppr": 145.6,
-      "rec": 45.0,
-      "rec_td": 4.0,
-      "rec_tgt": 70.0,
-      "rec_yd": 746.0,
-      "snap_pct": 57,
-      "tm_off_snp": 679.0
-     },
-     "team": "SF"
     }
    ],
    "lineup": [
@@ -3182,13 +3166,18 @@
      "team": "MIN"
     },
     {
-     "empty": true,
-     "slot": "DEF"
+     "id": "BUF",
+     "name": "BUF DEF",
+     "pos": "DEF",
+     "season": {
+      "gp": 15.0,
+      "pts_ppr": 92.0
+     },
+     "slot": "DEF",
+     "team": "BUF"
     }
    ],
-   "lineup_flags": [
-    "DEF slot is EMPTY"
-   ],
+   "lineup_flags": [],
    "owner": "mvlzqz",
    "owner_id": "1134465499829592064",
    "pa": 1591.34,
@@ -4171,9 +4160,7 @@
       "tm_off_snp": 685.0
      },
      "team": "WAS"
-    }
-   ],
-   "ir": [
+    },
     {
      "id": "13279",
      "inj": "Questionable (Ankle)",
@@ -4193,6 +4180,7 @@
      "team": "TEN"
     }
    ],
+   "ir": [],
    "lineup": [
     {
      "id": "8183",
