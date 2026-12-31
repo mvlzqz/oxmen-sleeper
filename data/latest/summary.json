@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T11:40:17+00:00",
+ "fetched_at": "2026-12-31T18:04:32+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -2322,51 +2322,48 @@
   {
    "bench": [
     {
-     "id": "11539",
-     "name": "Jake Bates",
-     "pos": "K",
-     "season": {
-      "gp": 15.0,
-      "pts_ppr": 132.0,
-      "tm_off_snp": 998.0
-     },
-     "team": "DET"
-    },
-    {
-     "id": "11628",
-     "name": "Marvin Harrison Jr.",
-     "pos": "WR",
-     "season": {
-      "gp": 12.0,
-      "off_snp": 492.0,
-      "pts_ppr": 105.8,
-      "rec": 34.0,
-      "rec_td": 5.0,
-      "rec_tgt": 55.0,
-      "rec_yd": 418.0,
-      "snap_pct": 60,
-      "tm_off_snp": 824.0
-     },
-     "team": "HOU"
-    },
-    {
-     "id": "4943",
-     "name": "Sam Darnold",
+     "id": "11562",
+     "name": "Spencer Rattler",
      "pos": "QB",
      "season": {
-      "gp": 12.0,
-      "off_snp": 705.0,
-      "pass_att": 321.0,
-      "pass_int": 11.0,
-      "pass_td": 20.0,
-      "pass_yd": 2454.0,
-      "pts_ppr": 181.96,
-      "rush_att": 17.0,
-      "rush_yd": 108.0,
-      "snap_pct": 93,
-      "tm_off_snp": 760.0
+      "gp": 6.0,
+      "off_snp": 267.0,
+      "pass_att": 122.0,
+      "pass_int": 4.0,
+      "pass_td": 8.0,
+      "pass_yd": 975.0,
+      "pts_ppr": 86.3,
+      "rec": 1.0,
+      "rec_tgt": 1.0,
+      "rec_yd": -2.0,
+      "rush_att": 13.0,
+      "rush_td": 2.0,
+      "rush_yd": 65.0,
+      "snap_pct": 26,
+      "tm_off_snp": 1017.0
      },
-     "team": "SEA"
+     "team": "NO"
+    },
+    {
+     "id": "12514",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "season": {
+      "gp": 13.0,
+      "off_snp": 746.0,
+      "pass_att": 1.0,
+      "pts_ppr": 148.8,
+      "rec": 60.0,
+      "rec_td": 4.0,
+      "rec_tgt": 93.0,
+      "rec_yd": 576.0,
+      "rush_att": 3.0,
+      "rush_td": 1.0,
+      "rush_yd": 12.0,
+      "snap_pct": 83,
+      "tm_off_snp": 897.0
+     },
+     "team": "TB"
     },
     {
      "id": "5872",
@@ -2408,16 +2405,6 @@
       "tm_off_snp": 682.0
      },
      "team": "NYJ"
-    },
-    {
-     "id": "DET",
-     "name": "DET DEF",
-     "pos": "DEF",
-     "season": {
-      "gp": 15.0,
-      "pts_ppr": 111.0
-     },
-     "team": "DET"
     }
    ],
    "ir": [
@@ -2466,28 +2453,24 @@
    ],
    "lineup": [
     {
-     "id": "11562",
-     "name": "Spencer Rattler",
+     "id": "4943",
+     "name": "Sam Darnold",
      "pos": "QB",
      "season": {
-      "gp": 6.0,
-      "off_snp": 267.0,
-      "pass_att": 122.0,
-      "pass_int": 4.0,
-      "pass_td": 8.0,
-      "pass_yd": 975.0,
-      "pts_ppr": 86.3,
-      "rec": 1.0,
-      "rec_tgt": 1.0,
-      "rec_yd": -2.0,
-      "rush_att": 13.0,
-      "rush_td": 2.0,
-      "rush_yd": 65.0,
-      "snap_pct": 26,
-      "tm_off_snp": 1017.0
+      "gp": 12.0,
+      "off_snp": 705.0,
+      "pass_att": 321.0,
+      "pass_int": 11.0,
+      "pass_td": 20.0,
+      "pass_yd": 2454.0,
+      "pts_ppr": 181.96,
+      "rush_att": 17.0,
+      "rush_yd": 108.0,
+      "snap_pct": 93,
+      "tm_off_snp": 760.0
      },
      "slot": "QB",
-     "team": "NO"
+     "team": "SEA"
     },
     {
      "id": "6790",
@@ -2553,26 +2536,22 @@
      "team": "BUF"
     },
     {
-     "id": "12514",
-     "name": "Emeka Egbuka",
+     "id": "11628",
+     "name": "Marvin Harrison Jr.",
      "pos": "WR",
      "season": {
-      "gp": 13.0,
-      "off_snp": 746.0,
-      "pass_att": 1.0,
-      "pts_ppr": 148.8,
-      "rec": 60.0,
-      "rec_td": 4.0,
-      "rec_tgt": 93.0,
-      "rec_yd": 576.0,
-      "rush_att": 3.0,
-      "rush_td": 1.0,
-      "rush_yd": 12.0,
-      "snap_pct": 83,
-      "tm_off_snp": 897.0
+      "gp": 12.0,
+      "off_snp": 492.0,
+      "pts_ppr": 105.8,
+      "rec": 34.0,
+      "rec_td": 5.0,
+      "rec_tgt": 55.0,
+      "rec_yd": 418.0,
+      "snap_pct": 60,
+      "tm_off_snp": 824.0
      },
      "slot": "WR",
-     "team": "TB"
+     "team": "HOU"
     },
     {
      "id": "12502",
@@ -2614,18 +2593,31 @@
      "team": "ARI"
     },
     {
-     "empty": true,
-     "slot": "K"
+     "id": "11539",
+     "name": "Jake Bates",
+     "pos": "K",
+     "season": {
+      "gp": 15.0,
+      "pts_ppr": 132.0,
+      "tm_off_snp": 998.0
+     },
+     "slot": "K",
+     "team": "DET"
     },
     {
-     "empty": true,
-     "slot": "DEF"
+     "id": "LV",
+     "name": "LV DEF",
+     "pos": "DEF",
+     "season": {
+      "gp": 15.0,
+      "pts_ppr": 101.0
+     },
+     "slot": "DEF",
+     "team": "LV"
     }
    ],
    "lineup_flags": [
-    "WR DJ Moore is Questionable (Knee)",
-    "K slot is EMPTY",
-    "DEF slot is EMPTY"
+    "WR DJ Moore is Questionable (Knee)"
    ],
    "owner": "NikoGs",
    "owner_id": "1130659599352180736",
@@ -2646,7 +2638,7 @@
     "6790",
     "8132",
     "8155",
-    "DET"
+    "LV"
    ],
    "record": "5-9",
    "roster_id": 8,
@@ -3490,7 +3482,7 @@
    "record": "12-2",
    "roster_id": 11,
    "taxi": [],
-   "team_name": "Jed York ",
+   "team_name": "Robert “Sully” Kraft ",
    "waiver_position": 1
   },
   {
