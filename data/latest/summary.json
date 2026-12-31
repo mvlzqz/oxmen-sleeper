@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T17:56:48+00:00",
+ "fetched_at": "2026-12-31T11:40:17+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -610,7 +610,6 @@
     },
     {
      "id": "4147",
-     "inj": "Questionable (Knee)",
      "name": "Samaje Perine",
      "pos": "RB",
      "season": {
@@ -897,6 +896,7 @@
    "bench": [
     {
      "id": "11435",
+     "inj": "Questionable (Shoulder)",
      "name": "Emanuel Wilson",
      "pos": "RB",
      "season": {
@@ -1166,6 +1166,7 @@
    "bench": [
     {
      "id": "12495",
+     "inj": "Questionable (Ankle)",
      "name": "Ollie Gordon II",
      "pos": "RB",
      "season": {
@@ -1376,6 +1377,7 @@
     },
     {
      "id": "7553",
+     "inj": "Questionable (Foot)",
      "name": "Kyle Pitts Sr.",
      "pos": "TE",
      "season": {
@@ -1434,7 +1436,9 @@
      "team": "TEN"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "TE Kyle Pitts Sr. is Questionable (Foot)"
+   ],
    "owner": "kitano",
    "owner_id": "473949092301500416",
    "pa": 1572.22,
@@ -1587,6 +1591,7 @@
     },
     {
      "id": "7611",
+     "inj": "Questionable (Knee)",
      "name": "Rhamondre Stevenson",
      "pos": "RB",
      "season": {
@@ -1667,6 +1672,7 @@
     },
     {
      "id": "8130",
+     "inj": "Questionable (Knee)",
      "name": "Trey McBride",
      "pos": "TE",
      "season": {
@@ -1730,7 +1736,10 @@
      "team": "JAX"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "RB Rhamondre Stevenson is Questionable (Knee)",
+    "TE Trey McBride is Questionable (Knee)"
+   ],
    "owner": "brendonferreira",
    "owner_id": "1129841310569099264",
    "pa": 1597.58,
@@ -1777,42 +1786,42 @@
      "team": "ARI"
     },
     {
-     "id": "13301",
-     "name": "Antonio Williams",
-     "pos": "WR",
-     "season": {
-      "gp": 13.0,
-      "off_snp": 550.0,
-      "pass_att": 1.0,
-      "pts_ppr": 136.9,
-      "rec": 50.0,
-      "rec_td": 4.0,
-      "rec_tgt": 67.0,
-      "rec_yd": 629.0,
-      "snap_pct": 66,
-      "tm_off_snp": 833.0
-     },
-     "team": "WAS"
-    },
-    {
-     "id": "9224",
-     "name": "Chase Brown",
+     "id": "13414",
+     "name": "Kaelon Black",
      "pos": "RB",
      "season": {
-      "gp": 14.0,
-      "off_snp": 624.0,
-      "pts_ppr": 184.7,
-      "rec": 63.0,
-      "rec_td": 2.0,
-      "rec_tgt": 77.0,
-      "rec_yd": 349.0,
-      "rush_att": 165.0,
-      "rush_td": 2.0,
-      "rush_yd": 668.0,
-      "snap_pct": 69,
-      "tm_off_snp": 900.0
+      "gp": 15.0,
+      "off_snp": 250.0,
+      "pts_ppr": 82.6,
+      "rec": 8.0,
+      "rec_tgt": 12.0,
+      "rec_yd": 36.0,
+      "rush_att": 112.0,
+      "rush_td": 4.0,
+      "rush_yd": 490.0,
+      "snap_pct": 27,
+      "tm_off_snp": 939.0
      },
-     "team": "CIN"
+     "team": "SF"
+    },
+    {
+     "id": "8408",
+     "name": "Jordan Mason",
+     "pos": "RB",
+     "season": {
+      "gp": 11.0,
+      "off_snp": 303.0,
+      "pts_ppr": 85.8,
+      "rec": 8.0,
+      "rec_tgt": 14.0,
+      "rec_yd": 30.0,
+      "rush_att": 127.0,
+      "rush_td": 4.0,
+      "rush_yd": 508.0,
+      "snap_pct": 43,
+      "tm_off_snp": 706.0
+     },
+     "team": "MIN"
     }
    ],
    "ir": [
@@ -1861,47 +1870,50 @@
      "team": "GB"
     },
     {
-     "id": "8408",
-     "name": "Jordan Mason",
-     "pos": "RB",
-     "season": {
-      "gp": 11.0,
-      "off_snp": 303.0,
-      "pts_ppr": 85.8,
-      "rec": 8.0,
-      "rec_tgt": 14.0,
-      "rec_yd": 30.0,
-      "rush_att": 127.0,
-      "rush_td": 4.0,
-      "rush_yd": 508.0,
-      "snap_pct": 43,
-      "tm_off_snp": 706.0
-     },
-     "slot": "RB",
-     "team": "MIN"
-    },
-    {
-     "id": "13414",
-     "name": "Kaelon Black",
+     "id": "8228",
+     "name": "Jaylen Warren",
      "pos": "RB",
      "season": {
       "gp": 15.0,
-      "off_snp": 250.0,
-      "pts_ppr": 82.6,
-      "rec": 8.0,
-      "rec_tgt": 12.0,
-      "rec_yd": 36.0,
-      "rush_att": 112.0,
-      "rush_td": 4.0,
-      "rush_yd": 490.0,
-      "snap_pct": 27,
-      "tm_off_snp": 939.0
+      "off_snp": 644.0,
+      "pts_ppr": 190.5,
+      "rec": 42.0,
+      "rec_td": 1.0,
+      "rec_tgt": 58.0,
+      "rec_yd": 385.0,
+      "rush_att": 212.0,
+      "rush_td": 2.0,
+      "rush_yd": 940.0,
+      "snap_pct": 66,
+      "tm_off_snp": 972.0
      },
      "slot": "RB",
-     "team": "SF"
+     "team": "PIT"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "season": {
+      "gp": 14.0,
+      "off_snp": 624.0,
+      "pts_ppr": 184.7,
+      "rec": 63.0,
+      "rec_td": 2.0,
+      "rec_tgt": 77.0,
+      "rec_yd": 349.0,
+      "rush_att": 165.0,
+      "rush_td": 2.0,
+      "rush_yd": 668.0,
+      "snap_pct": 69,
+      "tm_off_snp": 900.0
+     },
+     "slot": "RB",
+     "team": "CIN"
     },
     {
      "id": "7525",
+     "inj": "Questionable (Calf)",
      "name": "DeVonta Smith",
      "pos": "WR",
      "season": {
@@ -1960,25 +1972,23 @@
      "team": "KC"
     },
     {
-     "id": "8228",
-     "name": "Jaylen Warren",
-     "pos": "RB",
+     "id": "13301",
+     "name": "Antonio Williams",
+     "pos": "WR",
      "season": {
-      "gp": 15.0,
-      "off_snp": 644.0,
-      "pts_ppr": 190.5,
-      "rec": 42.0,
-      "rec_td": 1.0,
-      "rec_tgt": 58.0,
-      "rec_yd": 385.0,
-      "rush_att": 212.0,
-      "rush_td": 2.0,
-      "rush_yd": 940.0,
+      "gp": 13.0,
+      "off_snp": 550.0,
+      "pass_att": 1.0,
+      "pts_ppr": 136.9,
+      "rec": 50.0,
+      "rec_td": 4.0,
+      "rec_tgt": 67.0,
+      "rec_yd": 629.0,
       "snap_pct": 66,
-      "tm_off_snp": 972.0
+      "tm_off_snp": 833.0
      },
      "slot": "FLEX",
-     "team": "PIT"
+     "team": "WAS"
     },
     {
      "id": "7839",
@@ -2004,7 +2014,9 @@
      "team": "WAS"
     }
    ],
-   "lineup_flags": [],
+   "lineup_flags": [
+    "WR DeVonta Smith is Questionable (Calf)"
+   ],
    "owner": "TheDudePlayingADude",
    "owner_id": "1129893647417270272",
    "pa": 1516.72,
@@ -3276,7 +3288,6 @@
    "ir": [
     {
      "id": "9509",
-     "inj": "Questionable (Knee)",
      "name": "Bijan Robinson",
      "pos": "RB",
      "season": {
@@ -3801,6 +3812,44 @@
   {
    "bench": [
     {
+     "id": "11729",
+     "inj": "Questionable (Ribs)",
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "season": {
+      "gp": 14.0,
+      "off_snp": 257.0,
+      "pts_ppr": 56.0,
+      "rec": 17.0,
+      "rec_tgt": 20.0,
+      "rec_yd": 113.0,
+      "rush_att": 62.0,
+      "rush_yd": 277.0,
+      "snap_pct": 27,
+      "tm_off_snp": 941.0
+     },
+     "team": "DET"
+    },
+    {
+     "id": "12482",
+     "name": "Savion Williams",
+     "pos": "WR",
+     "season": {
+      "gp": 10.0,
+      "off_snp": 365.0,
+      "pts_ppr": 86.1,
+      "rec": 29.0,
+      "rec_td": 2.0,
+      "rec_tgt": 38.0,
+      "rec_yd": 359.0,
+      "rush_att": 14.0,
+      "rush_yd": 92.0,
+      "snap_pct": 57,
+      "tm_off_snp": 637.0
+     },
+     "team": "GB"
+    },
+    {
      "id": "13424",
      "name": "Seth McGowan",
      "pos": "RB",
@@ -3839,7 +3888,9 @@
       "tm_off_snp": 998.0
      },
      "team": "DET"
-    },
+    }
+   ],
+   "ir": [
     {
      "id": "5892",
      "inj": "IR (Foot)",
@@ -3862,28 +3913,6 @@
      "status": "Inactive",
      "team": "HOU"
     },
-    {
-     "id": "6130",
-     "name": "Devin Singletary",
-     "pos": "RB",
-     "season": {
-      "gp": 12.0,
-      "off_snp": 249.0,
-      "pts_ppr": 58.1,
-      "rec": 13.0,
-      "rec_td": 2.0,
-      "rec_tgt": 16.0,
-      "rec_yd": 79.0,
-      "rush_att": 63.0,
-      "rush_td": 1.0,
-      "rush_yd": 192.0,
-      "snap_pct": 32,
-      "tm_off_snp": 773.0
-     },
-     "team": "NYG"
-    }
-   ],
-   "ir": [
     {
      "id": "9493",
      "inj": "IR (Knee - MCL)",
@@ -3954,6 +3983,7 @@
     },
     {
      "id": "11579",
+     "inj": "Questionable (Illness)",
      "name": "Audric Estime",
      "pos": "RB",
      "season": {
@@ -4074,6 +4104,7 @@
     }
    ],
    "lineup_flags": [
+    "RB Audric Estime is Questionable (Illness)",
     "TE Dalton Kincaid is Questionable (Leg)"
    ],
    "owner": "phile2211",
@@ -4084,14 +4115,15 @@
     "10236",
     "11560",
     "11579",
+    "11729",
     "12474",
+    "12482",
     "13424",
     "3163",
     "4039",
     "5189",
     "5846",
     "5892",
-    "6130",
     "9493",
     "9754",
     "SEA"
@@ -4205,7 +4237,6 @@
     },
     {
      "id": "9221",
-     "inj": "Questionable (Hip)",
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "season": {
@@ -4350,9 +4381,7 @@
      "team": "CHI"
     }
    ],
-   "lineup_flags": [
-    "RB Jahmyr Gibbs is Questionable (Hip)"
-   ],
+   "lineup_flags": [],
    "owner": "chopkins30",
    "owner_id": "1258779579946897408",
    "pa": 1718.86,
