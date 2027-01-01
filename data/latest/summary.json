@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T11:40:18+00:00",
+ "fetched_at": "2027-01-01T18:27:18+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -749,7 +749,7 @@
     },
     {
      "id": "6786",
-     "inj": "Questionable (Shoulder)",
+     "inj": "Doubtful (Concussion)",
      "name": "CeeDee Lamb",
      "pos": "WR",
      "season": {
@@ -854,7 +854,7 @@
     }
    ],
    "lineup_flags": [
-    "WR CeeDee Lamb is Questionable (Shoulder)"
+    "WR CeeDee Lamb is Doubtful (Concussion)"
    ],
    "owner": "nusskyle",
    "owner_id": "1129838942104412160",
@@ -1366,7 +1366,6 @@
     },
     {
      "id": "7553",
-     "inj": "Questionable (Foot)",
      "name": "Kyle Pitts Sr.",
      "pos": "TE",
      "season": {
@@ -1425,9 +1424,7 @@
      "team": "TEN"
     }
    ],
-   "lineup_flags": [
-    "TE Kyle Pitts Sr. is Questionable (Foot)"
-   ],
+   "lineup_flags": [],
    "owner": "kitano",
    "owner_id": "473949092301500416",
    "pa": 1572.22,
@@ -1476,23 +1473,6 @@
      "team": "CLE"
     },
     {
-     "id": "13276",
-     "name": "Omar Cooper Jr.",
-     "pos": "WR",
-     "season": {
-      "gp": 9.0,
-      "off_snp": 332.0,
-      "pts_ppr": 86.1,
-      "rec": 28.0,
-      "rec_td": 3.0,
-      "rec_tgt": 34.0,
-      "rec_yd": 401.0,
-      "snap_pct": 54,
-      "tm_off_snp": 613.0
-     },
-     "team": "NYJ"
-    },
-    {
      "id": "13294",
      "name": "Makai Lemon",
      "pos": "WR",
@@ -1510,6 +1490,27 @@
       "tm_off_snp": 906.0
      },
      "team": "PHI"
+    },
+    {
+     "id": "4034",
+     "inj": "Doubtful (Abdomen)",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "season": {
+      "gp": 15.0,
+      "off_snp": 668.0,
+      "pts_ppr": 322.6,
+      "rec": 67.0,
+      "rec_td": 6.0,
+      "rec_tgt": 84.0,
+      "rec_yd": 690.0,
+      "rush_att": 196.0,
+      "rush_td": 11.0,
+      "rush_yd": 846.0,
+      "snap_pct": 71,
+      "tm_off_snp": 939.0
+     },
+     "team": "SF"
     },
     {
      "id": "9229",
@@ -1601,26 +1602,25 @@
      "team": "NE"
     },
     {
-     "id": "4034",
-     "inj": "Doubtful (Abdomen)",
-     "name": "Christian McCaffrey",
+     "id": "13287",
+     "name": "Jeremiyah Love",
      "pos": "RB",
      "season": {
-      "gp": 15.0,
-      "off_snp": 668.0,
-      "pts_ppr": 322.6,
-      "rec": 67.0,
-      "rec_td": 6.0,
-      "rec_tgt": 84.0,
-      "rec_yd": 690.0,
-      "rush_att": 196.0,
-      "rush_td": 11.0,
-      "rush_yd": 846.0,
-      "snap_pct": 71,
-      "tm_off_snp": 939.0
+      "gp": 7.0,
+      "off_snp": 219.0,
+      "pts_ppr": 67.2,
+      "rec": 14.0,
+      "rec_td": 1.0,
+      "rec_tgt": 17.0,
+      "rec_yd": 78.0,
+      "rush_att": 89.0,
+      "rush_td": 1.0,
+      "rush_yd": 334.0,
+      "snap_pct": 44,
+      "tm_off_snp": 494.0
      },
      "slot": "RB",
-     "team": "SF"
+     "team": "ARI"
     },
     {
      "id": "8144",
@@ -1682,25 +1682,22 @@
      "team": "ARI"
     },
     {
-     "id": "13287",
-     "name": "Jeremiyah Love",
-     "pos": "RB",
+     "id": "13276",
+     "name": "Omar Cooper Jr.",
+     "pos": "WR",
      "season": {
-      "gp": 7.0,
-      "off_snp": 219.0,
-      "pts_ppr": 67.2,
-      "rec": 14.0,
-      "rec_td": 1.0,
-      "rec_tgt": 17.0,
-      "rec_yd": 78.0,
-      "rush_att": 89.0,
-      "rush_td": 1.0,
-      "rush_yd": 334.0,
-      "snap_pct": 44,
-      "tm_off_snp": 494.0
+      "gp": 9.0,
+      "off_snp": 332.0,
+      "pts_ppr": 86.1,
+      "rec": 28.0,
+      "rec_td": 3.0,
+      "rec_tgt": 34.0,
+      "rec_yd": 401.0,
+      "snap_pct": 54,
+      "tm_off_snp": 613.0
      },
      "slot": "FLEX",
-     "team": "ARI"
+     "team": "NYJ"
     },
     {
      "id": "3451",
@@ -1728,7 +1725,6 @@
    ],
    "lineup_flags": [
     "RB Rhamondre Stevenson is Questionable (Knee)",
-    "RB Christian McCaffrey is Doubtful (Abdomen)",
     "TE Trey McBride is Questionable (Knee)"
    ],
    "owner": "brendonferreira",
@@ -3695,7 +3691,6 @@
     },
     {
      "id": "8112",
-     "inj": "Questionable (Concussion)",
      "name": "Drake London",
      "pos": "WR",
      "season": {
@@ -3740,8 +3735,7 @@
    ],
    "lineup_flags": [
     "RB Saquon Barkley is IR (Neck)",
-    "WR Stefon Diggs is Questionable (Illness)",
-    "FLEX Drake London is Questionable (Concussion)"
+    "WR Stefon Diggs is Questionable (Illness)"
    ],
    "owner": "wmont",
    "owner_id": "1135271814399246336",
@@ -4155,10 +4149,12 @@
       "tm_off_snp": 685.0
      },
      "team": "WAS"
-    },
+    }
+   ],
+   "ir": [
     {
      "id": "13279",
-     "inj": "Questionable (Ankle)",
+     "inj": "Out (Ankle)",
      "name": "Carnell Tate",
      "pos": "WR",
      "season": {
@@ -4175,7 +4171,6 @@
      "team": "TEN"
     }
    ],
-   "ir": [],
    "lineup": [
     {
      "id": "8183",
