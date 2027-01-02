@@ -1,8 +1,16 @@
 {
- "baseline": "2026-12-31_1804Z",
+ "baseline": "2027-01-01_1140Z",
  "first_run": false,
- "injury_baseline": "2026-12-31_1804Z",
+ "injury_baseline": "2027-01-01_1140Z",
  "injury_changes": [
+  {
+   "body_part": "Achilles",
+   "from": "Questionable",
+   "mine": true,
+   "owner": "mvlzqz",
+   "player": "Mike Evans",
+   "to": "Out"
+  },
   {
    "body_part": "Ankle",
    "from": "Questionable",
@@ -21,19 +29,43 @@
   },
   {
    "body_part": "Abdomen",
-   "from": null,
+   "from": "Doubtful",
    "mine": false,
    "owner": "brendonferreira",
    "player": "Christian McCaffrey",
-   "to": "Doubtful"
+   "to": "Out"
   },
   {
-   "body_part": "Hamstring",
-   "from": null,
+   "body_part": "Knee",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "NikoGs",
+   "player": "DJ Moore",
+   "to": "Out"
+  },
+  {
+   "body_part": "Calf",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "TheDudePlayingADude",
+   "player": "DeVonta Smith",
+   "to": "Out"
+  },
+  {
+   "body_part": "Shoulder",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "NikoGs",
+   "player": "Deebo Samuel Sr.",
+   "to": "Out"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
    "mine": false,
    "owner": "dleach16",
    "player": "Denzel Boston",
-   "to": "Questionable"
+   "to": null
   },
   {
    "body_part": null,
@@ -47,30 +79,6 @@
    "body_part": null,
    "from": "Questionable",
    "mine": false,
-   "owner": "PawtucketPatriot",
-   "player": "Emanuel Wilson",
-   "to": null
-  },
-  {
-   "body_part": "Ankle",
-   "from": null,
-   "mine": false,
-   "owner": "chopkins30",
-   "player": "Jahmyr Gibbs",
-   "to": "Questionable"
-  },
-  {
-   "body_part": "Quadriceps",
-   "from": null,
-   "mine": false,
-   "owner": "NikoGs",
-   "player": "Josh Jacobs",
-   "to": "Questionable"
-  },
-  {
-   "body_part": null,
-   "from": "Questionable",
-   "mine": false,
    "owner": "kitano",
    "player": "Kyle Pitts Sr.",
    "to": null
@@ -79,47 +87,57 @@
    "body_part": null,
    "from": "Questionable",
    "mine": false,
-   "owner": "kitano",
-   "player": "Ollie Gordon II",
+   "owner": "dleach16",
+   "player": "Pat Freiermuth",
    "to": null
   },
   {
-   "body_part": "Ankle",
-   "from": null,
+   "body_part": null,
+   "from": "Questionable",
    "mine": false,
-   "owner": "phile2211",
-   "player": "Woody Marks",
-   "to": "Questionable"
+   "owner": "brendonferreira",
+   "player": "Trey McBride",
+   "to": null
+  },
+  {
+   "body_part": "Abdomen",
+   "from": "Questionable",
+   "mine": false,
+   "owner": "wmont",
+   "player": "Will Shipley",
+   "to": "Out"
+  },
+  {
+   "body_part": null,
+   "from": "Questionable",
+   "mine": false,
+   "owner": "kitano",
+   "player": "Zach Charbonnet",
+   "to": null
   }
  ],
  "my_team_changed": true,
  "rosters": [
   {
-   "added": [
-    "PIT DEF"
-   ],
+   "added": [],
    "dropped": [
-    "Raheim Sanders"
+    "J.J. McCarthy",
+    "Jason Myers"
    ],
    "moved_to_ir": [],
-   "owner": "mvlzqz",
-   "roster_id": 10
+   "owner": "pauliv8811",
+   "roster_id": 9
   },
   {
    "added": [
+    "Ted Hurst III",
+    "Alec Pierce"
+   ],
+   "dropped": [],
+   "moved_to_ir": [
     "Ricky Pearsall",
-    "TreVeyon Henderson",
-    "Jadarian Price",
-    "Rico Dowdle"
+    "Jadarian Price"
    ],
-   "dropped": [
-    "Ladd McConkey",
-    "Kirk Cousins",
-    "Malachi Fields",
-    "Brenton Strange",
-    "HOU DEF"
-   ],
-   "moved_to_ir": [],
    "owner": "erictheleghel",
    "roster_id": 11
   },
@@ -133,6 +151,6 @@
    "roster_id": 14
   }
  ],
- "since": "2026-12-31T18:04:32+00:00",
+ "since": "2027-01-01T11:40:18+00:00",
  "waiver_moves": []
 }

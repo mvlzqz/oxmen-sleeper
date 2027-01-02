@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:27:18+00:00",
+ "fetched_at": "2027-01-02T11:40:13+00:00",
  "league": "Oxmen",
  "my_roster_id": 10,
  "my_team": {
@@ -23,7 +23,7 @@
    },
    {
     "id": "2216",
-    "inj": "Questionable (Achilles)",
+    "inj": "Out (Achilles)",
     "name": "Mike Evans",
     "pos": "WR",
     "season": {
@@ -497,7 +497,7 @@
      "pos": "RB",
      "season": {
       "gp": 16.0,
-      "off_snp": 439.0,
+      "off_snp": 467.0,
       "pts_ppr": 160.2,
       "rec": 47.0,
       "rec_tgt": 61.0,
@@ -506,7 +506,7 @@
       "rush_td": 4.0,
       "rush_yd": 608.0,
       "snap_pct": 46,
-      "tm_off_snp": 958.0
+      "tm_off_snp": 1023.0
      },
      "slot": "FLEX",
      "team": "BAL"
@@ -605,7 +605,7 @@
      "pos": "RB",
      "season": {
       "gp": 16.0,
-      "off_snp": 370.0,
+      "off_snp": 410.0,
       "pts_ppr": 129.4,
       "rec": 25.0,
       "rec_td": 2.0,
@@ -615,7 +615,7 @@
       "rush_td": 4.0,
       "rush_yd": 478.0,
       "snap_pct": 39,
-      "tm_off_snp": 961.0
+      "tm_off_snp": 1038.0
      },
      "team": "CIN"
     },
@@ -963,7 +963,7 @@
      "pos": "QB",
      "season": {
       "gp": 16.0,
-      "off_snp": 936.0,
+      "off_snp": 1013.0,
       "pass_att": 595.0,
       "pass_int": 8.0,
       "pass_td": 40.0,
@@ -972,8 +972,8 @@
       "rush_att": 44.0,
       "rush_td": 5.0,
       "rush_yd": 148.0,
-      "snap_pct": 97,
-      "tm_off_snp": 961.0
+      "snap_pct": 98,
+      "tm_off_snp": 1038.0
      },
      "slot": "QB",
      "team": "CIN"
@@ -1214,25 +1214,21 @@
      "team": "KC"
     },
     {
-     "id": "9753",
-     "inj": "Questionable (Concussion)",
-     "name": "Zach Charbonnet",
-     "pos": "RB",
+     "id": "1479",
+     "name": "Keenan Allen",
+     "pos": "WR",
      "season": {
-      "gp": 7.0,
-      "off_snp": 244.0,
-      "pts_ppr": 86.0,
-      "rec": 12.0,
-      "rec_td": 1.0,
-      "rec_tgt": 15.0,
-      "rec_yd": 72.0,
-      "rush_att": 113.0,
-      "rush_td": 2.0,
-      "rush_yd": 488.0,
-      "snap_pct": 57,
-      "tm_off_snp": 428.0
+      "gp": 15.0,
+      "off_snp": 563.0,
+      "pts_ppr": 149.3,
+      "rec": 69.0,
+      "rec_td": 2.0,
+      "rec_tgt": 93.0,
+      "rec_yd": 683.0,
+      "snap_pct": 58,
+      "tm_off_snp": 968.0
      },
-     "team": "SEA"
+     "team": "SF"
     }
    ],
    "ir": [
@@ -1286,7 +1282,7 @@
      "pos": "RB",
      "season": {
       "gp": 16.0,
-      "off_snp": 519.0,
+      "off_snp": 556.0,
       "pass_att": 1.0,
       "pass_yd": -3.0,
       "pts_ppr": 237.08,
@@ -1298,31 +1294,31 @@
       "rush_td": 15.0,
       "rush_yd": 1075.0,
       "snap_pct": 54,
-      "tm_off_snp": 958.0
+      "tm_off_snp": 1023.0
      },
      "slot": "RB",
      "team": "BAL"
     },
     {
-     "id": "11655",
-     "name": "Tyrone Tracy Jr.",
+     "id": "9753",
+     "name": "Zach Charbonnet",
      "pos": "RB",
      "season": {
-      "gp": 10.0,
-      "off_snp": 160.0,
-      "pts_ppr": 54.0,
-      "rec": 9.0,
+      "gp": 7.0,
+      "off_snp": 244.0,
+      "pts_ppr": 86.0,
+      "rec": 12.0,
       "rec_td": 1.0,
-      "rec_tgt": 12.0,
-      "rec_yd": 84.0,
-      "rush_att": 45.0,
-      "rush_td": 3.0,
-      "rush_yd": 146.0,
-      "snap_pct": 24,
-      "tm_off_snp": 672.0
+      "rec_tgt": 15.0,
+      "rec_yd": 72.0,
+      "rush_att": 113.0,
+      "rush_td": 2.0,
+      "rush_yd": 488.0,
+      "snap_pct": 57,
+      "tm_off_snp": 428.0
      },
      "slot": "RB",
-     "team": "NYG"
+     "team": "SEA"
     },
     {
      "id": "8137",
@@ -1383,22 +1379,25 @@
      "team": "ATL"
     },
     {
-     "id": "1479",
-     "name": "Keenan Allen",
-     "pos": "WR",
+     "id": "11655",
+     "name": "Tyrone Tracy Jr.",
+     "pos": "RB",
      "season": {
-      "gp": 15.0,
-      "off_snp": 563.0,
-      "pts_ppr": 149.3,
-      "rec": 69.0,
-      "rec_td": 2.0,
-      "rec_tgt": 93.0,
-      "rec_yd": 683.0,
-      "snap_pct": 58,
-      "tm_off_snp": 968.0
+      "gp": 10.0,
+      "off_snp": 160.0,
+      "pts_ppr": 54.0,
+      "rec": 9.0,
+      "rec_td": 1.0,
+      "rec_tgt": 12.0,
+      "rec_yd": 84.0,
+      "rush_att": 45.0,
+      "rush_td": 3.0,
+      "rush_yd": 146.0,
+      "snap_pct": 24,
+      "tm_off_snp": 672.0
      },
      "slot": "FLEX",
-     "team": "SF"
+     "team": "NYG"
     },
     {
      "id": "1264",
@@ -1493,7 +1492,7 @@
     },
     {
      "id": "4034",
-     "inj": "Doubtful (Abdomen)",
+     "inj": "Out (Abdomen)",
      "name": "Christian McCaffrey",
      "pos": "RB",
      "season": {
@@ -1662,7 +1661,6 @@
     },
     {
      "id": "8130",
-     "inj": "Questionable (Knee)",
      "name": "Trey McBride",
      "pos": "TE",
      "season": {
@@ -1724,8 +1722,7 @@
     }
    ],
    "lineup_flags": [
-    "RB Rhamondre Stevenson is Questionable (Knee)",
-    "TE Trey McBride is Questionable (Knee)"
+    "RB Rhamondre Stevenson is Questionable (Knee)"
    ],
    "owner": "brendonferreira",
    "owner_id": "1129841310569099264",
@@ -1883,7 +1880,7 @@
      "pos": "RB",
      "season": {
       "gp": 15.0,
-      "off_snp": 624.0,
+      "off_snp": 670.0,
       "pts_ppr": 193.9,
       "rec": 68.0,
       "rec_td": 2.0,
@@ -1893,14 +1890,14 @@
       "rush_td": 2.0,
       "rush_yd": 680.0,
       "snap_pct": 69,
-      "tm_off_snp": 900.0
+      "tm_off_snp": 977.0
      },
      "slot": "RB",
      "team": "CIN"
     },
     {
      "id": "7525",
-     "inj": "Questionable (Calf)",
+     "inj": "Out (Calf)",
      "name": "DeVonta Smith",
      "pos": "WR",
      "season": {
@@ -1984,7 +1981,7 @@
      "season": {
       "gp": 16.0,
       "pts_ppr": 162.0,
-      "tm_off_snp": 961.0
+      "tm_off_snp": 1038.0
      },
      "slot": "K",
      "team": "CIN"
@@ -2002,7 +1999,7 @@
     }
    ],
    "lineup_flags": [
-    "WR DeVonta Smith is Questionable (Calf)"
+    "WR DeVonta Smith is Out (Calf)"
    ],
    "owner": "TheDudePlayingADude",
    "owner_id": "1129893647417270272",
@@ -2070,7 +2067,6 @@
     },
     {
      "id": "13346",
-     "inj": "Questionable (Hamstring)",
      "name": "Denzel Boston",
      "pos": "WR",
      "season": {
@@ -2215,7 +2211,6 @@
     },
     {
      "id": "7600",
-     "inj": "Questionable (Knee)",
      "name": "Pat Freiermuth",
      "pos": "TE",
      "season": {
@@ -2279,9 +2274,7 @@
      "team": "KC"
     }
    ],
-   "lineup_flags": [
-    "TE Pat Freiermuth is Questionable (Knee)"
-   ],
+   "lineup_flags": [],
    "owner": "dleach16",
    "owner_id": "1130197213680058368",
    "pa": 1473.74,
@@ -2355,7 +2348,7 @@
     },
     {
      "id": "5872",
-     "inj": "Questionable (Shoulder)",
+     "inj": "Out (Shoulder)",
      "name": "Deebo Samuel Sr.",
      "pos": "WR",
      "season": {
@@ -2505,7 +2498,7 @@
     },
     {
      "id": "4983",
-     "inj": "Questionable (Knee)",
+     "inj": "Out (Knee)",
      "name": "DJ Moore",
      "pos": "WR",
      "season": {
@@ -2607,7 +2600,7 @@
    ],
    "lineup_flags": [
     "RB Josh Jacobs is Questionable (Quadriceps)",
-    "WR DJ Moore is Questionable (Knee)"
+    "WR DJ Moore is Out (Knee)"
    ],
    "owner": "NikoGs",
    "owner_id": "1130659599352180736",
@@ -2717,25 +2710,8 @@
    "ir": [],
    "lineup": [
     {
-     "id": "11565",
-     "inj": "Out (Thumb)",
-     "name": "J.J. McCarthy",
-     "pos": "QB",
-     "season": {
-      "gp": 11.0,
-      "off_snp": 562.0,
-      "pass_att": 275.0,
-      "pass_int": 6.0,
-      "pass_td": 9.0,
-      "pass_yd": 2075.0,
-      "pts_ppr": 130.4,
-      "rush_att": 38.0,
-      "rush_yd": 154.0,
-      "snap_pct": 66,
-      "tm_off_snp": 854.0
-     },
-     "slot": "QB",
-     "team": "NYG"
+     "empty": true,
+     "slot": "QB"
     },
     {
      "id": "7543",
@@ -2855,16 +2831,8 @@
      "team": "TEN"
     },
     {
-     "id": "2747",
-     "name": "Jason Myers",
-     "pos": "K",
-     "season": {
-      "gp": 15.0,
-      "pts_ppr": 126.0,
-      "tm_off_snp": 954.0
-     },
-     "slot": "K",
-     "team": "SEA"
+     "empty": true,
+     "slot": "K"
     },
     {
      "id": "TB",
@@ -2879,21 +2847,20 @@
     }
    ],
    "lineup_flags": [
-    "QB J.J. McCarthy is Out (Thumb)"
+    "QB slot is EMPTY",
+    "K slot is EMPTY"
    ],
    "owner": "pauliv8811",
    "owner_id": "925598304476426240",
    "pa": 1471.78,
    "pf": 1519.44,
    "player_ids": [
-    "11565",
     "11584",
     "12499",
     "12517",
     "12526",
     "12787",
     "13311",
-    "2747",
     "5844",
     "7543",
     "7547",
@@ -2927,7 +2894,7 @@
     },
     {
      "id": "2216",
-     "inj": "Questionable (Achilles)",
+     "inj": "Out (Achilles)",
      "name": "Mike Evans",
      "pos": "WR",
      "season": {
@@ -3192,14 +3159,6 @@
   {
    "bench": [
     {
-     "id": "11638",
-     "inj": "IR (Knee - PCL)",
-     "name": "Ricky Pearsall",
-     "pos": "WR",
-     "status": "Inactive",
-     "team": "SF"
-    },
-    {
      "id": "12529",
      "inj": "IR (Illness)",
      "name": "TreVeyon Henderson",
@@ -3221,25 +3180,21 @@
      "team": "NE"
     },
     {
-     "id": "13286",
-     "inj": "IR (Knee - ACL)",
-     "name": "Jadarian Price",
-     "pos": "RB",
+     "id": "13317",
+     "name": "Ted Hurst III",
+     "pos": "WR",
      "season": {
-      "gp": 7.0,
-      "off_snp": 159.0,
-      "pts_ppr": 47.3,
-      "rec": 12.0,
-      "rec_tgt": 17.0,
-      "rec_yd": 98.0,
-      "rush_att": 64.0,
-      "rush_td": 1.0,
-      "rush_yd": 235.0,
-      "snap_pct": 36,
-      "tm_off_snp": 441.0
+      "gp": 15.0,
+      "off_snp": 593.0,
+      "pts_ppr": 109.2,
+      "rec": 35.0,
+      "rec_td": 5.0,
+      "rec_tgt": 64.0,
+      "rec_yd": 462.0,
+      "snap_pct": 58,
+      "tm_off_snp": 1020.0
      },
-     "status": "Inactive",
-     "team": "SEA"
+     "team": "TB"
     },
     {
      "id": "7021",
@@ -3259,9 +3214,57 @@
       "tm_off_snp": 778.0
      },
      "team": "PIT"
+    },
+    {
+     "id": "8142",
+     "inj": "IR (Heel)",
+     "name": "Alec Pierce",
+     "pos": "WR",
+     "season": {
+      "gp": 2.0,
+      "off_snp": 49.0,
+      "pts_ppr": 12.2,
+      "rec": 5.0,
+      "rec_tgt": 7.0,
+      "rec_yd": 72.0,
+      "snap_pct": 41,
+      "tm_off_snp": 119.0
+     },
+     "status": "Inactive",
+     "team": "IND"
     }
    ],
-   "ir": [],
+   "ir": [
+    {
+     "id": "11638",
+     "inj": "IR (Knee - PCL)",
+     "name": "Ricky Pearsall",
+     "pos": "WR",
+     "status": "Inactive",
+     "team": "SF"
+    },
+    {
+     "id": "13286",
+     "inj": "IR (Knee - ACL)",
+     "name": "Jadarian Price",
+     "pos": "RB",
+     "season": {
+      "gp": 7.0,
+      "off_snp": 159.0,
+      "pts_ppr": 47.3,
+      "rec": 12.0,
+      "rec_tgt": 17.0,
+      "rec_yd": 98.0,
+      "rush_att": 64.0,
+      "rush_td": 1.0,
+      "rush_yd": 235.0,
+      "snap_pct": 36,
+      "tm_off_snp": 441.0
+     },
+     "status": "Inactive",
+     "team": "SEA"
+    }
+   ],
    "lineup": [
     {
      "id": "4046",
@@ -3331,14 +3334,14 @@
      "pos": "WR",
      "season": {
       "gp": 16.0,
-      "off_snp": 808.0,
+      "off_snp": 883.0,
       "pts_ppr": 338.2,
       "rec": 115.0,
       "rec_td": 12.0,
       "rec_tgt": 173.0,
       "rec_yd": 1512.0,
-      "snap_pct": 84,
-      "tm_off_snp": 961.0
+      "snap_pct": 85,
+      "tm_off_snp": 1038.0
      },
      "slot": "WR",
      "team": "CIN"
@@ -3349,14 +3352,14 @@
      "pos": "WR",
      "season": {
       "gp": 14.0,
-      "off_snp": 653.0,
+      "off_snp": 725.0,
       "pts_ppr": 237.8,
       "rec": 72.0,
       "rec_td": 9.0,
       "rec_tgt": 105.0,
       "rec_yd": 1118.0,
-      "snap_pct": 79,
-      "tm_off_snp": 827.0
+      "snap_pct": 80,
+      "tm_off_snp": 904.0
      },
      "slot": "WR",
      "team": "CIN"
@@ -3434,6 +3437,7 @@
     "11786",
     "12529",
     "13286",
+    "13317",
     "13345",
     "4046",
     "4217",
@@ -3441,6 +3445,7 @@
     "7021",
     "7564",
     "7594",
+    "8142",
     "9509",
     "DEN"
    ],
@@ -3454,7 +3459,7 @@
    "bench": [
     {
      "id": "11577",
-     "inj": "Questionable (Oblique)",
+     "inj": "Out (Abdomen)",
      "name": "Will Shipley",
      "pos": "RB",
      "season": {
@@ -3786,25 +3791,6 @@
      "team": "DET"
     },
     {
-     "id": "12482",
-     "name": "Savion Williams",
-     "pos": "WR",
-     "season": {
-      "gp": 10.0,
-      "off_snp": 365.0,
-      "pts_ppr": 86.1,
-      "rec": 29.0,
-      "rec_td": 2.0,
-      "rec_tgt": 38.0,
-      "rec_yd": 359.0,
-      "rush_att": 14.0,
-      "rush_yd": 92.0,
-      "snap_pct": 57,
-      "tm_off_snp": 637.0
-     },
-     "team": "GB"
-    },
-    {
      "id": "13424",
      "name": "Seth McGowan",
      "pos": "RB",
@@ -3843,6 +3829,23 @@
       "tm_off_snp": 998.0
      },
      "team": "DET"
+    },
+    {
+     "id": "4039",
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "season": {
+      "gp": 15.0,
+      "off_snp": 616.0,
+      "pts_ppr": 110.2,
+      "rec": 36.0,
+      "rec_td": 6.0,
+      "rec_tgt": 52.0,
+      "rec_yd": 382.0,
+      "snap_pct": 65,
+      "tm_off_snp": 954.0
+     },
+     "team": "SEA"
     }
    ],
    "ir": [
@@ -3959,22 +3962,24 @@
      "team": "NO"
     },
     {
-     "id": "4039",
-     "name": "Cooper Kupp",
+     "id": "12482",
+     "name": "Savion Williams",
      "pos": "WR",
      "season": {
-      "gp": 15.0,
-      "off_snp": 616.0,
-      "pts_ppr": 110.2,
-      "rec": 36.0,
-      "rec_td": 6.0,
-      "rec_tgt": 52.0,
-      "rec_yd": 382.0,
-      "snap_pct": 65,
-      "tm_off_snp": 954.0
+      "gp": 10.0,
+      "off_snp": 365.0,
+      "pts_ppr": 86.1,
+      "rec": 29.0,
+      "rec_td": 2.0,
+      "rec_tgt": 38.0,
+      "rec_yd": 359.0,
+      "rush_att": 14.0,
+      "rush_yd": 92.0,
+      "snap_pct": 57,
+      "tm_off_snp": 637.0
      },
      "slot": "WR",
-     "team": "SEA"
+     "team": "GB"
     },
     {
      "id": "5846",
@@ -4241,7 +4246,7 @@
      "pos": "WR",
      "season": {
       "gp": 15.0,
-      "off_snp": 671.0,
+      "off_snp": 728.0,
       "pts_ppr": 240.3,
       "rec": 84.0,
       "rec_td": 5.0,
@@ -4250,7 +4255,7 @@
       "rush_att": 11.0,
       "rush_yd": 81.0,
       "snap_pct": 75,
-      "tm_off_snp": 900.0
+      "tm_off_snp": 965.0
      },
      "slot": "WR",
      "team": "BAL"
